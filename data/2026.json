@@ -1,5 +1,24 @@
 [
   {
+    "vote_id": "137269",
+    "date": "2026-10-30",
+    "session": "12. sjednica",
+    "title": "prijedlog zakona o zastupanju u području prava industrijskog vlasništva, prvo čitanje, p.z.e. br. 358",
+    "summary": null,
+    "proposer_type": "vlada",
+    "proposer_name": "vlada republike hrvatske",
+    "proposer_color": null,
+    "result": "prihvaceno",
+    "tally": {
+      "za": 0,
+      "protiv": 0,
+      "suzdrzani": 0,
+      "odsutni": 0
+    },
+    "by_club": [],
+    "by_mp": []
+  },
+  {
     "vote_id": "137268",
     "date": "2026-10-30",
     "session": "12. sjednica",
