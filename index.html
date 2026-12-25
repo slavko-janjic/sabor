@@ -187,8 +187,6 @@
   .main-nav .nav-link:last-child { border-right: 1px solid var(--gray-2); }
   .nav-link:hover { color: var(--fg); background: var(--gray-1); }
   .nav-link.active, .nav-link.active:hover { color: var(--bg); background: var(--fg); }
-  .nav-link--disabled, .nav-link:disabled { color: var(--gray-4); opacity: 0.7; font-weight: 400; cursor: default; }
-  .nav-link--disabled:hover { color: var(--gray-4); background: transparent; }
 
   .app { max-width: var(--maxw); margin: 0 auto; padding: 32px var(--page-pad-x) var(--page-pad-bottom); }
 
@@ -457,6 +455,40 @@
   .mp-card { background: var(--bg); padding: 16px 18px; }
   .mp-card-label { font-family: var(--font-mono); font-size: calc(0.625rem * var(--font-scale)); font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gray-4); margin-bottom: 9px; }
   .mp-card-value { font-family: var(--font-display); font-size: calc(1.5625rem * var(--font-scale)); font-weight: 700; letter-spacing: -0.01em; line-height: 1; }
+  .mp-card-value.mp-card-range { font-size: calc(1.125rem * var(--font-scale)); line-height: 1.25; }
+  .official-outcome { max-width: 72ch; font-size: calc(0.9375rem * var(--font-scale)); }
+  .reversed-note { margin-bottom: 24px; }
+  .source-link { display: inline-block; padding: 4px 0; margin-right: 12px; }
+  /* Taxpayer cost */
+  .cost-table { border: 1px solid var(--gray-2); }
+  .cost-row { display: flex; align-items: center; justify-content: space-between; gap: 4px 20px; padding: 12px 16px; border-bottom: 1px solid var(--gray-2); }
+  .cost-row:last-child { border-bottom: none; }
+  .cost-label { font-size: calc(0.9375rem * var(--font-scale)); font-weight: 600; }
+  .cost-note { font-size: calc(0.75rem * var(--font-scale)); color: var(--gray-4); }
+  .cost-value { font-family: var(--font-mono); font-size: calc(0.875rem * var(--font-scale)); font-weight: 700; text-align: right; }
+  .cost-total { background: var(--gray-1); }
+  /* Searchable vote lists on club pages and profiles */
+  .record-controls { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-flow: column; grid-auto-columns: auto; gap: 10px; margin-bottom: 8px; }
+  .record-note { margin: 0 0 12px; }
+  .record-row { grid-template-columns: minmax(0, 1fr) 230px; padding-top: 14px; padding-bottom: 14px; }
+  .record-row .vote-row-title { font-size: calc(0.9375rem * var(--font-scale)); }
+  .record-vote { font-size: calc(0.8125rem * var(--font-scale)); font-weight: 600; }
+  .record-broke { font-size: calc(0.75rem * var(--font-scale)); color: var(--gray-4); }
+  .group-line + .group-line { margin-top: 10px; }
+  .group-line .vote-row-counts { margin-bottom: 4px; }
+  .group-name { font-family: var(--font) !important; }
+  /* Klubovi */
+  .club-group { margin-top: 32px; border-bottom: none; padding-bottom: 0; }
+  .club-table th.sc-num, .club-table td.sc-num { width: 130px; }
+  .club-table .sc-name .club-dot, .club-title .club-dot { flex-shrink: 0; }
+  .club-title .club-dot { width: 18px; height: 18px; margin-right: 12px; }
+  .club-help { margin: 14px 0 36px; max-width: 80ch; }
+  .agree-list { list-style: none; }
+  .agree-list li { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr) auto; gap: 14px; align-items: center; min-height: 36px; font-size: calc(0.875rem * var(--font-scale)); }
+  .agree-list a { padding: 4px 0; text-decoration: none; }
+  .agree-list a:hover { text-decoration: underline; }
+  a.proposer-chip { text-decoration: none; min-height: 28px; }
+  a.proposer-chip:hover { border-color: var(--gray-4); }
   /* MP about/bio */
   .mp-header { display: flex; gap: 18px; align-items: center; }
   .mp-photo { width: 88px; height: 88px; border-radius: 8px; object-fit: cover; flex-shrink: 0; background: var(--gray-1); }
@@ -522,6 +554,19 @@
     :root { --page-pad-x: 32px; }
   }
 
+  /* Narrow screens: dense tables and filter rows stack early enough to fit 140% text */
+  @media (max-width: 760px) {
+    .record-controls { grid-template-columns: minmax(0, 1fr); grid-auto-flow: row; }
+    /* Club table: each club becomes a block, its numbers labelled underneath */
+    .club-table thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .club-table, .club-table tbody { display: block; }
+    .club-table tr { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); padding: 10px 14px; border-bottom: 1px solid var(--gray-2); }
+    .club-table tr:last-child { border-bottom: none; }
+    .club-table td.sc-name { grid-column: 1 / -1; }
+    .club-table tr td.sc-name, .club-table tr td.sc-num { display: block; width: auto; padding: 3px 0; border: none; text-align: left; white-space: normal; }
+    .club-table td.sc-num::before { content: attr(data-l) ' '; color: var(--gray-4); font-family: var(--font); }
+  }
+
   /* Mobile: swap the combined bar for stacked per-option bars */
   @media (max-width: 600px) {
     .cell-bar.cell-bar--combined { display: none; }
@@ -535,11 +580,15 @@
     .filters .f-prop { grid-column: 1 / -1; }
     .field { font-size: calc(1rem * var(--font-scale)); }   /* below 16px iOS zooms the page on focus */
     .ml-controls { grid-template-columns: minmax(0, 1fr); }
+    .record-row { grid-template-columns: minmax(0, 1fr); }
+    .agree-list li { grid-template-columns: minmax(0, 1fr) auto; }
+    .agree-list .part-bar { display: none; }
     /* At 140% three words no longer fit side by side: stack the options */
     :root[data-fontsize="xlarge"] .seg:not(#seg-fontsize) { grid-auto-flow: row; }
     :root[data-fontsize="xlarge"] .seg:not(#seg-fontsize) button { border-right: none; }
     :root[data-fontsize="xlarge"] .seg:not(#seg-fontsize) button + button { border-top: 1px solid var(--gray-2); }
     .club-pill { min-height: 36px; }
+    :root[data-fontsize="xlarge"] .cost-row { flex-direction: column; align-items: flex-start; }
     :root[data-fontsize="xlarge"] .about-row { flex-direction: column; gap: 0; }
     :root[data-fontsize="xlarge"] .mp-header { flex-direction: column; align-items: flex-start; }
     .back-btn { min-height: 44px; margin-bottom: 8px; }
@@ -576,7 +625,7 @@
     <nav class="main-nav" id="main-nav" aria-label="Glavna navigacija">
       <a class="nav-link active" data-section="glasanja" href="#/glasanja">Glasanja</a>
       <a class="nav-link" data-section="zastupnici" href="#/zastupnici">Zastupnici</a>
-      <button class="nav-link nav-link--disabled" data-section="klubovi" disabled aria-disabled="true" title="Uskoro">Klubovi</button>
+      <a class="nav-link" data-section="klubovi" href="#/klubovi">Klubovi</a>
     </nav>
     <button class="settings-btn" id="settings-btn" aria-label="Postavke i pristupačnost" title="Postavke i pristupačnost" aria-haspopup="dialog"></button>
   </div>
@@ -631,6 +680,16 @@
   <div id="mp-view" style="display:none">
     <button class="back-btn" id="mp-back-btn"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg> Natrag na zastupnike</button>
     <div id="mp-content"></div>
+  </div>
+
+  <!-- KLUBOVI SECTION + one club's page -->
+  <div id="klubovi-view" style="display:none">
+    <h2 class="sr-only" tabindex="-1" data-focus>Klubovi</h2>
+    <div id="klubovi-content"></div>
+  </div>
+  <div id="klub-view" style="display:none">
+    <button class="back-btn" id="klub-back-btn"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg> Natrag na klubove</button>
+    <div id="klub-content"></div>
   </div>
 
   <!-- Sticky return pill — appears when an MP profile is opened from a vote's seating chart -->
@@ -712,9 +771,11 @@ const VOTE_KEY = { for: 'za', against: 'protiv', abstain: 'suzdrzani', absent: '
 const SEAT_COLOR = { for: 'var(--vote-za)', against: 'var(--vote-protiv)', abstain: 'var(--vote-suzdrzani)', absent: 'var(--vote-odsutni)', 'did not vote': 'var(--vote-odsutni)' };
 const SEAT_VOTE_LABEL = { for: 'Za', against: 'Protiv', abstain: 'Suzdržan/a', absent: 'Nije glasovao/la', 'did not vote': 'Nije glasovao/la' };
 
-let votes = [];
-let expenses = null;   // per-MP 2025 work expenses (Sabor), keyed by mp_slug
-let mpInfo = null;      // per-MP scraped bio (photo, party, izborna, committees), keyed by mp_slug
+let votes = [];         // newest first, unpacked from data/site.json
+let clubs = [];         // government clubs first, then by size; seats 0 = no longer exists
+let mpList = [];        // { slug, name, g } in roster order
+let aliases = {};       // hidden duplicate vote_id → the one that is shown
+const profile = {};     // data only an MP's profile needs, fetched when the first one opens
 const ROWS_STEP = 40;            // feed page size; whole sessions are shown until this many rows
 let rowsVisible = ROWS_STEP;
 const filt = { q: '', godina: '', ishod: '', predlagatelj: '' };   // feed filters, mirrored in the URL
@@ -768,61 +829,57 @@ function matches(haystack, q) {
 // Croatian plural: 1 glasanje / 2 glasanja / 5 glasanja; 1 zastupnik / 2 zastupnika / 5 zastupnika.
 function plural(n, one, many) { return `${n} ${n % 10 === 1 && n % 100 !== 11 ? one : many}`; }
 
-// The source lowercases everything; restore the proper nouns that recur in titles.
-const PROPER = [
-  [/republi(k\w*|ci) hrvatsk/g, (_, e) => `Republi${e} Hrvatsk`],
-  [/(^|[^\p{L}])vlad(a|e|i|u|om) (?=Republi)/gu, '$1Vlad$2 '],
-  [/hrvatsk(\w+) sabor/g, 'Hrvatsk$1 sabor'],
-  [/hrvatsk(\w+) narodn(\w+) bank/g, 'Hrvatsk$1 narodn$2 bank'],
-  [/europsk(\w+) unij/g, 'Europsk$1 unij'],
-  [/domovinsk(\w+) rat/g, 'Domovinsk$1 rat'],
-  [/domovinskog pokreta/g, 'Domovinskog pokreta'],
-  [/socijaldemokratske partije hrvatske/g, 'Socijaldemokratske partije Hrvatske'],
-  [/sdp-a/g, 'SDP-a'], [/možemo!/g, 'Možemo!'], [/\(eu\)/g, '(EU)'],
-];
-function proper(s) {
-  return capitalize(PROPER.reduce((t, [re, to]) => t.replace(re, to), String(s ?? '')));
-}
-
-// Fill in proposers the fetch step misses ("predlagatelji:", "predlagateljica :",
-// "podnositelj:", and committee decisions/reports named in the title itself).
-function normalizeProposer(v) {
-  if (v.proposer_name) return;
-  const m = v.title.match(/\s*[-–]\s*(predlagatelj|podnositelj)(?:ic[ae]|i)?\s*:\s*(.+)$/i);
-  if (m) {
-    const name = m[2].trim(), low = name.toLowerCase();
-    v.title = v.title.slice(0, m.index).trim();
-    v.proposer_name = name;
-    v.is_report = m[1].toLowerCase() === 'podnositelj';   // submitted report, not a proposal
-    v.proposer_type = /^vlada/.test(low) ? 'vlada' : /klub/.test(low) ? 'klub'
-      : /^odbor/.test(low) ? 'radno_tijelo' : /zastupni/.test(low) ? 'zastupnici' : 'ostalo';
-  } else if (/^prijedlog odluke odbora za izbor, imenovanja i upravne poslove/i.test(v.title)) {
-    v.proposer_name = 'odbor za izbor, imenovanja i upravne poslove'; v.proposer_type = 'radno_tijelo';
-  } else if (/^izvješće mandatno-imunitetnog povjerenstva/i.test(v.title)) {
-    v.proposer_name = 'mandatno-imunitetno povjerenstvo'; v.proposer_type = 'radno_tijelo';
-  }
-}
-
-// An MP's slug can change with their name (1368-…-pentek → 1368-…); the numeric prefix
-// is stable. Map every variant to one slug, preferring the one our bio file knows.
-const slugByPid = new Map();
+// An MP's slug can change with their name (1368-…-pentek → 1368-…); the numeric prefix is stable.
 const pid = slug => String(slug).match(/^\d+/)?.[0] ?? slug;
+const slugByPid = new Map();
 const canonSlug = slug => slugByPid.get(pid(slug)) ?? slug;
-function normalizeRosters() {
-  for (const v of votes) for (const m of v.by_mp || []) {
-    if (!m.mp_slug) continue;
-    const p = pid(m.mp_slug);
-    if (!slugByPid.has(p) || mpInfo?.by_mp[m.mp_slug]) slugByPid.set(p, m.mp_slug);
+
+// ── Votes, unpacked from data/site.json ───────────────────────────────────────
+
+// Each roster is one character per MP. The full lists are only built for votes somebody opens.
+const ROSTER_VOTE = { z: 'for', p: 'against', s: 'abstain', n: 'absent' };
+class Vote {
+  constructor(raw, index) {
+    Object.assign(this, { vote_id: raw.id, index, date: raw.date, session: raw.session, title: raw.title,
+      proposer_type: raw.ptype, proposer_name: raw.pname, proposer_color: raw.pcolor, is_report: raw.report,
+      result: raw.result, outcome: raw.outcome, url: raw.url, reversed: raw.reversed, summary: raw.summary, roster: raw.roster || '' });
+    const [za, protiv, suzdrzani, odsutni] = raw.tally || [0, 0, 0, 0];
+    this.tally = { za, protiv, suzdrzani, odsutni: odsutni ?? 0 };
+    this.absentKnown = odsutni != null;
+    this.search = fold([raw.title, raw.pname, raw.summary].join(' '));
   }
-  for (const v of votes) {
-    const seen = new Set();
-    // Null-id entries are phantom duplicates of a real MP, so they are dropped too.
-    v.by_mp = (v.by_mp || []).filter(m => {
-      if (!m.mp_slug) return false;
-      m.mp_slug = canonSlug(m.mp_slug);
-      return !seen.has(m.mp_slug) && seen.add(m.mp_slug);
-    });
+  // Calls fn(mp, club or null, vote) for everyone on this vote's roster.
+  each(fn) {
+    for (let i = 0; i < this.roster.length; i++) {
+      const vote = ROSTER_VOTE[this.roster[i]];
+      if (vote) fn(mpList[i], clubAt(mpList[i], this.index), vote);
+    }
   }
+  get by_mp() {
+    if (!this._mps) {
+      this._mps = [];
+      this.each((m, c, vote) => this._mps.push({ mp_slug: m.slug, mp_name: m.name, club: c?.name, club_slug: c?.id, club_color: c?.color, vote }));
+    }
+    return this._mps;
+  }
+  get by_club() {
+    if (!this._clubs) {
+      const t = new Map();
+      this.each((m, c, vote) => {
+        if (!c) return;
+        if (!t.has(c)) t.set(c, { club: c.name, club_slug: c.id, club_color: c.color, bloc: c.bloc, za: 0, protiv: 0, suzdrzani: 0, odsutni: 0 });
+        t.get(c)[VOTE_KEY[vote]]++;
+      });
+      this._clubs = clubs.filter(c => t.has(c)).map(c => t.get(c));
+    }
+    return this._clubs;
+  }
+}
+// The club an MP sat in at the time of a vote (mp.clubs = [[from vote index, club index or -1], …]).
+function clubAt(mp, index) {
+  let c = -1;
+  for (const [from, club] of mp.clubs) if (from <= index) c = club;
+  return clubs[c] ?? null;
 }
 
 // Stacked tally bar, always in the order za, protiv, suzdržani, nisu glasovali.
@@ -840,8 +897,9 @@ function voteRow(v) {
   return `
     <div class="vote-row">
       <div>
-        <h3 class="vote-row-title"><a href="#/glasanje/${esc(v.vote_id)}">${esc(proper(v.title))}</a></h3>
-        ${v.proposer_name ? `<div class="vote-row-proposer">${esc(proper(v.proposer_name))}</div>` : ''}
+        <h3 class="vote-row-title"><a href="#/glasanje/${esc(v.vote_id)}">${esc(v.title)}</a></h3>
+        ${v.proposer_name ? `<div class="vote-row-proposer">${esc(v.proposer_name)}</div>` : ''}
+        ${v.reversed ? '<div class="vote-row-proposer">Glas „za” bio je za odbijanje prijedloga</div>' : ''}
       </div>
       <div class="vote-row-outcome">${outcomeMark(v.result)}${counts}</div>
     </div>`;
@@ -941,7 +999,7 @@ function showDetail(v) {
 function buildDetail(v) {
   const hasTally = tallyTotal(v.tally) > 0, hasRoster = v.by_mp.length > 0;
   const legend = `<div class="total-bar-legend" style="justify-content:center;margin-top:8px">
-        ${['za','protiv','suzdrzani','odsutni'].map(k => `
+        ${['za','protiv','suzdrzani','odsutni'].filter(k => k !== 'odsutni' || v.absentKnown).map(k => `
           <div class="legend-item">
             <span class="legend-dot" style="border-radius:50%;background:${VOTE_COLORS[k]}"></span>
             ${VOTE_LABELS[k]}: <strong>${v.tally[k]}</strong>
@@ -968,11 +1026,11 @@ function buildDetail(v) {
   return `
     <div class="detail-header">
       <div class="detail-meta">${esc(v.session)} · ${fmt(v.date)}</div>
-      <h2 class="detail-title" tabindex="-1" data-focus>${esc(proper(v.title))}</h2>
+      <h2 class="detail-title" tabindex="-1" data-focus>${esc(v.title)}</h2>
       <div class="detail-proposer-row">
         <span class="proposer-chip">
           <span class="proposer-dot" style="background:${esc(v.proposer_color || 'var(--gray-3)')}"></span>
-          ${v.proposer_name ? esc(proper(v.proposer_name)) : 'Predlagatelj nije naveden'}
+          ${v.proposer_name ? esc(v.proposer_name) : 'Predlagatelj nije naveden'}
         </span>
         <div class="detail-result-row">${badge(v.result)}</div>
       </div>
@@ -982,6 +1040,8 @@ function buildDetail(v) {
       <div class="eli5-label">AI generirani sažetak</div>
       <div class="eli5-text">${esc(v.summary)}</div>
     </div>` : ''}
+
+    ${v.reversed ? '<div class="notice reversed-note"><strong>Glas „za” ovdje znači protiv prijedloga</strong>Zastupnici su glasali o zaključku da se prijedlog ne prihvaća.</div>' : ''}
 
     <div class="section vote-section">${breakdown}</div>
 
@@ -996,6 +1056,12 @@ function buildDetail(v) {
       </div>
       <div class="ml-status" id="ml-status" role="status"></div>
       <ul class="ml-list" id="ml-list"></ul>
+    </div>` : ''}
+
+    ${v.outcome || v.url ? `<div class="section">
+      <h3 class="section-label">Službeni ishod</h3>
+      ${v.outcome ? `<p class="official-outcome">${esc(v.outcome)}</p>` : ''}
+      ${v.url ? `<div class="mp-subnote"><a class="source-link" href="${esc(v.url)}" target="_blank" rel="noopener">Stranica točke i dokumenti na sabor.hr ↗</a></div>` : ''}
     </div>` : ''}
   `;
 }
@@ -1017,7 +1083,7 @@ function renderMpList(v) {
 
 // Gender-correct vote label where the scraped bio tells us, neutral otherwise.
 function mpVoteLabel(m) {
-  const g = mpInfo?.by_mp[m.mp_slug]?.gender, k = VOTE_KEY[m.vote] ?? 'odsutni';
+  const g = mpList.find(x => x.slug === m.mp_slug)?.g, k = VOTE_KEY[m.vote] ?? 'odsutni';
   if (k === 'za') return 'Za';
   if (k === 'protiv') return 'Protiv';
   if (k === 'suzdrzani') return g === 'm' ? 'Suzdržan' : g === 'f' ? 'Suzdržana' : 'Suzdržan/a';
@@ -1258,11 +1324,13 @@ function bindDetailEvents(v) {
 //
 //   #/glasanja?q=&godina=&ishod=&predlagatelj=   #/glasanje/<vote_id>
 //   #/zastupnici                                 #/zastupnik/<mp_slug>
+//   #/klubovi                                    #/klub/<club id>
 //
 // history.state: { y: scroll offset to restore, from: previous view, vote: vote an MP was opened from }
 
 history.scrollRestoration = 'manual';
 let view = null;   // name of the view on screen
+let shownHash = '';   // profile waiting for its data
 
 function parseHash() {
   const [path, query] = location.hash.replace(/^#\/?/, '').split('?');
@@ -1285,17 +1353,18 @@ document.getElementById('skip-link').addEventListener('click', e => {
   document.getElementById('main').focus();
 });
 
+const VIEWS = { glasanja: 'list-view', glasanje: 'detail-view', zastupnici: 'zastupnici-view', zastupnik: 'mp-view',
+  klubovi: 'klubovi-view', klub: 'klub-view' };
 function render() {
   const { name, id, params } = parseHash();
   const st = history.state || {};
-  view = ['glasanje', 'zastupnici', 'zastupnik'].includes(name) ? name : 'glasanja';
-  const VIEWS = { glasanja: 'list-view', glasanje: 'detail-view', zastupnici: 'zastupnici-view', zastupnik: 'mp-view' };
+  view = Object.hasOwn(VIEWS, name) ? name : 'glasanja';
   for (const [k, el] of Object.entries(VIEWS)) {
     const node = document.getElementById(el);
     node.style.display = k === view ? 'block' : 'none';
     node.classList.toggle('view-on', k === view);
   }
-  const section = view.startsWith('zastupni') ? 'zastupnici' : 'glasanja';
+  const section = view.startsWith('zastupni') ? 'zastupnici' : view.startsWith('klub') ? 'klubovi' : 'glasanja';
   document.querySelectorAll('.nav-link').forEach(b => {
     const on = b.dataset.section === section;
     b.classList.toggle('active', on);
@@ -1317,13 +1386,26 @@ function render() {
 
   if (view === 'glasanja') renderList();
   else if (view === 'glasanje') {
-    const v = votes.find(x => x.vote_id === id);
-    if (v) { showDetail(v); title = proper(v.title); }
+    const v = votes.find(x => x.vote_id === (aliases[id] ?? id));
+    if (v) { showDetail(v); title = v.title; }
     else document.getElementById('detail-content').innerHTML = '<div class="empty-state"><strong>Glasanje nije pronađeno</strong>Možda je poveznica nepotpuna. Potražite ga u popisu svih glasanja.</div>';
   } else if (view === 'zastupnici') { renderScorecard(); title = 'Zastupnici'; }
+  else if (view === 'klubovi') { renderClubs(); title = 'Klubovi'; }
+  else if (view === 'klub') title = renderClub(id);
   else {
     const slug = canonSlug(id);
-    document.getElementById('mp-content').innerHTML = buildMpProfile(slug);
+    if (!profile.ready) {           // bios and costs load with the first profile
+      document.getElementById('mp-content').innerHTML = '<div class="section-placeholder"><h2 class="placeholder-text" tabindex="-1" data-focus>Učitavanje…</h2></div>';
+      loadProfileData().then(() => {
+        if (location.hash !== shownHash) return;
+        const refocus = document.getElementById('mp-content').contains(document.activeElement);
+        render();
+        if (refocus) document.querySelector('#mp-view [data-focus]')?.focus({ preventScroll: true });
+      });
+      shownHash = location.hash;
+      return;
+    }
+    renderMpProfile(slug);
     title = computeScorecard().find(r => r.slug === slug)?.name || 'Zastupnik';
   }
   document.title = title + ' — Sabor';
@@ -1352,6 +1434,7 @@ function backTo(name, hash) {
 }
 document.getElementById('back-btn').addEventListener('click', () => backTo('glasanja', listHash()));
 document.getElementById('mp-back-btn').addEventListener('click', () => backTo('zastupnici', '#/zastupnici'));
+document.getElementById('klub-back-btn').addEventListener('click', () => backTo('klubovi', '#/klubovi'));
 document.getElementById('mp-return-go').addEventListener('click', () => backTo('glasanje', '#/glasanje/' + history.state.vote));
 document.getElementById('mp-return-x').addEventListener('click', () => {
   history.replaceState({ ...history.state, vote: null }, '');
@@ -1377,7 +1460,7 @@ function computeScorecard() {
     for (const mp of v.by_mp) {
       if (!mp.mp_slug) continue;   // skip null-id phantom entries (a dup of the real slug)
       let r = m.get(mp.mp_slug);
-      if (!r) { r = { name: mp.mp_name, slug: mp.mp_slug, club: null, club_color: null, firstDate: v.date, lastDate: '',
+      if (!r) { r = { name: mp.mp_name, slug: mp.mp_slug, club: null, club_id: null, club_color: null, firstDate: v.date, lastDate: '',
                       seated: 0, cast: 0, za: 0, protiv: 0, suzdrzan: 0, nije: 0 }; m.set(mp.mp_slug, r); }
       if (v.date < r.firstDate) r.firstDate = v.date;
       r.seated++;
@@ -1385,7 +1468,7 @@ function computeScorecard() {
       else if (mp.vote === 'against') { r.cast++; r.protiv++; }
       else if (mp.vote === 'abstain') { r.cast++; r.suzdrzan++; }
       else r.nije++;
-      if (v.date > r.lastDate) { r.lastDate = v.date; r.name = mp.mp_name; r.club = mp.club; r.club_color = mp.club_color; }
+      if (v.date > r.lastDate) { r.lastDate = v.date; r.name = mp.mp_name; r.club = mp.club; r.club_id = mp.club_slug; r.club_color = mp.club_color; }
     }
   }
   // active = still in the latest roster; otherwise the member's term has ended.
@@ -1471,27 +1554,187 @@ document.getElementById('scorecard').addEventListener('click', e => {
   if (row) go('#/zastupnik/' + row.dataset.slug);
 });
 
-// ── MP profile (reached from a scorecard row) ──────────────────────────────────
 
-// Extra per-MP stats the scorecard doesn't compute: government-proposal support
-// and club cohesion. Single pass over the votes the MP appears in.
-function mpExtras(slug) {
-  let govCast = 0, govZa = 0, govTotal = 0, cohWith = 0, cohTotal = 0, broke = 0;
-  for (const v of votes) {
-    if (!v.by_mp) continue;
-    const e = v.by_mp.find(m => m.mp_slug === slug);
-    if (!e) continue;
-    if (v.proposer_type === 'vlada' && !v.is_report) { govTotal++; if (e.vote !== 'absent') { govCast++; if (e.vote === 'for') govZa++; } }
-    if (e.vote !== 'absent' && v.by_club) {
-      const cl = v.by_club.find(c => c.club_slug === e.club_slug);
-      if (cl) {
-        const maj = [['for', cl.za], ['against', cl.protiv], ['abstain', cl.suzdrzani]].sort((a, b) => b[1] - a[1])[0];
-        if (maj[1] > 0) { cohTotal++; if (e.vote === maj[0]) cohWith++; else broke++; }
-      }
-    }
-  }
-  return { govCast, govZa, govTotal, cohWith, cohTotal, broke };
+// ── How clubs and blocs vote ───────────────────────────────────────────────────
+
+// What most of a group voted for: za / protiv / suzdrzani, or null when nobody voted or it's a tie.
+function position(t) {
+  const [a, b] = ['za', 'protiv', 'suzdrzani'].map(k => [k, t[k]]).sort((x, y) => y[1] - x[1]);
+  return a[1] > b[1] ? a[0] : null;
 }
+const POSITION_LABEL = { za: 'Za', protiv: 'Protiv', suzdrzani: 'Suzdržani' };
+
+// Per vote with a published roster: each club's position, and the two blocs' counts and positions.
+// MPs outside any club are counted in neither bloc.
+let ballotRows = null;
+function ballots() {
+  return ballotRows ??= votes.filter(v => v.roster).map(v => {
+    const sum = { vlada: { za: 0, protiv: 0, suzdrzani: 0, odsutni: 0 }, oporba: { za: 0, protiv: 0, suzdrzani: 0, odsutni: 0 } };
+    const club = new Map();
+    for (const c of v.by_club) {
+      club.set(c.club_slug, { t: c, pos: position(c) });
+      if (sum[c.bloc]) for (const k of Object.keys(sum[c.bloc])) sum[c.bloc][k] += c[k];
+    }
+    const gov = position(sum.vlada), opp = position(sum.oporba);
+    return { v, club, sum, gov, opp, split: !!gov && !!opp && gov !== opp };
+  });
+}
+
+// Share of votes on which two sides took the same position (both must have one).
+function agreement(rows, a, b) {
+  let same = 0, n = 0;
+  for (const r of rows) { const x = a(r), y = b(r); if (x && y) { n++; if (x === y) same++; } }
+  return { n, same, pct: n ? Math.round(100 * same / n) : null };
+}
+
+let clubRows = null;
+function clubStats() {
+  return clubRows ??= clubs.map(c => {
+    let cast = 0, seated = 0, withClub = 0;
+    const own = ballots().filter(b => b.club.has(c.id));
+    for (const b of own) {
+      const { t } = b.club.get(c.id), n = t.za + t.protiv + t.suzdrzani;
+      cast += n; seated += n + t.odsutni; withClub += Math.max(t.za, t.protiv, t.suzdrzani);
+    }
+    return { club: c, own, part: seated ? Math.round(100 * cast / seated) : 0, unity: cast ? Math.round(100 * withClub / cast) : 0,
+      gov: agreement(own, b => b.club.get(c.id).pos, b => b.gov) };
+  });
+}
+
+// Everything one MP voted on, newest first, next to their club's position on the same vote.
+function mpRecord(slug) {
+  const i = mpList.findIndex(m => m.slug === slug), out = [];
+  for (const b of ballots()) {
+    const vote = ROSTER_VOTE[b.v.roster[i]];
+    if (!vote) continue;
+    const club = clubAt(mpList[i], b.v.index), clubPos = club && b.club.get(club.id)?.pos, key = VOTE_KEY[vote];
+    out.push({ v: b.v, vote, key, clubPos, cast: key !== 'odsutni', broke: key !== 'odsutni' && !!clubPos && clubPos !== key });
+  }
+  return out;
+}
+function mpExtras(slug) {
+  const rec = mpRecord(slug), gov = rec.filter(r => r.cast && r.v.proposer_type === 'vlada' && !r.v.is_report), coh = rec.filter(r => r.cast && r.clubPos);
+  return { rec, govCast: gov.length, govZa: gov.filter(r => r.key === 'za').length,
+    cohTotal: coh.length, cohWith: coh.filter(r => !r.broke).length, broke: coh.filter(r => r.broke).length };
+}
+
+// ── Searchable vote lists (club pages, MP profiles) ─────────────────────────────
+
+// Search, filters and "show more" live here per page, so Back returns to the same spot.
+const recordState = new Map();
+const RECORD_STEP = 25;
+function recordShell(title, note = '') {
+  return `<div class="section record"><h3 class="section-label">${title}</h3>${note ? `<p class="mp-subnote record-note">${note}</p>` : ''}
+    <div class="record-controls"></div><div class="ml-status" role="status"></div><div class="record-list"></div></div>`;
+}
+// rows: objects with a `v`; filters: [{ key, label, options: [[value, text]], test(row, value) }]
+function mountRecord(root, key, { rows, filters = [], row }) {
+  if (!recordState.has(key)) recordState.set(key, { q: '', shown: RECORD_STEP });
+  const st = recordState.get(key), list = root.querySelector('.record-list');
+  root.querySelector('.record-controls').innerHTML =
+    `<input class="field" type="search" data-k="q" placeholder="Pretraži glasanja" aria-label="Pretraži glasanja" autocomplete="off" value="${esc(st.q)}">`
+    + filters.map(f => `<select class="field" data-k="${f.key}" aria-label="${f.label}">${f.options.map(([val, text]) =>
+      `<option value="${val}"${(st[f.key] || '') === val ? ' selected' : ''}>${text}</option>`).join('')}</select>`).join('');
+  const draw = () => {
+    const hits = rows.filter(r => (!st.q || matches(r.v.search, st.q)) && filters.every(f => !st[f.key] || f.test(r, st[f.key])));
+    const active = st.q || filters.some(f => st[f.key]);
+    root.querySelector('.ml-status').textContent = !hits.length ? 'Nema glasanja za ovu pretragu.'
+      : active ? `${hits.length} od ${plural(rows.length, 'glasanja', 'glasanja')}` : plural(hits.length, 'glasanje', 'glasanja');
+    list.innerHTML = (hits.length ? `<div class="vote-table">${hits.slice(0, st.shown).map(row).join('')}</div>` : '')
+      + (hits.length > st.shown ? `<button class="load-more" type="button">Prikaži još (${hits.length - st.shown})</button>` : '');
+    list.querySelector('.load-more')?.addEventListener('click', () => {
+      const at = st.shown;
+      st.shown += RECORD_STEP;
+      draw();
+      list.querySelectorAll('.vote-row-title a')[at]?.focus({ preventScroll: true });
+    });
+  };
+  root.querySelector('.record-controls').addEventListener('input', e => {
+    st[e.target.dataset.k] = e.target.value.trim(); st.shown = RECORD_STEP; draw();
+  });
+  draw();
+}
+function recordRow(v, side) {
+  return `<div class="vote-row record-row"><div>
+      <h4 class="vote-row-title"><a href="#/glasanje/${esc(v.vote_id)}">${esc(v.title)}</a></h4>
+      <div class="vote-row-proposer">${fmt(v.date)}${v.proposer_name ? ' · ' + esc(v.proposer_name) : ''}${v.reversed ? ' · glas „za” bio je za odbijanje prijedloga' : ''}</div>
+    </div><div class="record-side">${side}</div></div>`;
+}
+const voteDot = k => `<span class="legend-dot" style="border-radius:50%;background:${VOTE_COLORS[k]}"></span>`;
+// "Za 74 · Protiv 0 …" for one group, with its bar
+function groupLine(label, t, pos) {
+  return `<div class="group-line"><div class="vote-row-counts">${label ? `<strong class="group-name">${label}</strong> ` : ''}${pos ? POSITION_LABEL[pos].toLowerCase() : 'bez većine'} · ${t.za}/${t.protiv}/${t.suzdrzani}</div>${rowBar(t)}</div>`;
+}
+const COUNT_KEY = 'Brojevi redom: za / protiv / suzdržani.';
+
+// ── Klubovi ───────────────────────────────────────────────────────────────────
+
+const statCards = cards => `<div class="mp-dashboard">${cards.map(([l, v, cls]) =>
+  `<div class="mp-card"><div class="mp-card-label">${l}</div><div class="mp-card-value${cls ? ' ' + cls : ''}">${v}</div></div>`).join('')}</div>`;
+const pctText = p => p === null ? '—' : p + '%';
+
+function renderClubs() {
+  const rows = ballots(), splits = rows.filter(b => b.split), stats = clubStats();
+  const seats = bloc => clubs.filter(c => c.bloc === bloc).reduce((s, c) => s + c.seats, 0);
+  const sitting = votes.find(v => v.roster).by_mp.length, gov = seats('vlada'), opp = seats('oporba');
+  const table = (title, list) => `
+    <h3 class="section-label club-group">${title}</h3>
+    <table class="mp-table club-table">
+      <thead><tr><th class="sc-th">Klub</th><th class="sc-th sc-num">Zastupnika</th><th class="sc-th sc-num">Jedinstvo</th><th class="sc-th sc-num">Sudjelovanje</th><th class="sc-th sc-num">S vladajućima</th></tr></thead>
+      <tbody>${list.map(({ club: c, own, unity, part, gov: g }) => `<tr>
+        <td class="sc-name"><span class="club-dot" style="background:${esc(c.color)}"></span><a href="#/klub/${esc(c.id)}">${esc(c.name)}</a>${c.seats && own.length < rows.length / 2 ? `<span class="mp-term">od ${fmt(own.at(-1).v.date)}, ${plural(own.length, 'glasanje', 'glasanja')}</span>` : ''}</td>
+        <td class="sc-num" data-l="Zastupnika">${c.seats || '—'}</td><td class="sc-num" data-l="Jedinstvo">${unity}%</td>
+        <td class="sc-num" data-l="Sudjelovanje">${part}%</td><td class="sc-num" data-l="S vladajućima">${pctText(g.pct)}</td></tr>`).join('')}</tbody>
+    </table>`;
+  document.getElementById('klubovi-content').innerHTML = `
+    ${statCards([['Vladajući', gov], ['Oporba', opp], ['Izvan klubova', sitting - gov - opp], ['Različito glasovali', Math.round(100 * splits.length / rows.length) + '%']])}
+    <p class="mp-subnote record-note">Većina vladajućih i većina oporbe glasovale su različito na ${splits.length} od ${rows.length} glasanja s objavljenim pojedinačnim glasovima.</p>
+    ${table('Vladajuća većina', stats.filter(s => s.club.seats && s.club.bloc === 'vlada'))}
+    ${table('Oporba', stats.filter(s => s.club.seats && s.club.bloc !== 'vlada'))}
+    ${stats.some(s => !s.club.seats) ? table('Klubovi koji više ne postoje', stats.filter(s => !s.club.seats)) : ''}
+    <p class="mp-subnote club-help"><strong>Jedinstvo</strong>: koliko članova glasa isto kao većina svojeg kluba. <strong>Sudjelovanje</strong>: na koliko su glasanja članovi dali glas. <strong>S vladajućima</strong>: koliko često je većina kluba glasovala kao većina vladajućih.</p>
+    ${recordShell('Gdje su se vladajući i oporba razišli', COUNT_KEY)}`;
+  mountRecord(document.querySelector('#klubovi-content .record'), 'klubovi', {
+    rows: splits,
+    filters: [{ key: 'opp', label: 'Kako je glasovala oporba', options: [['', 'Sve razlike'], ['protiv', 'Oporba protiv'], ['suzdrzani', 'Oporba suzdržana'], ['za', 'Oporba za']], test: (r, val) => r.opp === val }],
+    row: b => recordRow(b.v, groupLine('Vladajući', b.sum.vlada, b.gov) + groupLine('Oporba', b.sum.oporba, b.opp)),
+  });
+}
+
+function renderClub(id) {
+  const el = document.getElementById('klub-content'), s = clubStats().find(x => x.club.id === pid(id ?? ''));
+  if (!s) { el.innerHTML = '<div class="empty-state"><strong>Klub nije pronađen</strong>Potražite ga u popisu klubova.</div>'; return 'Klub'; }
+  const c = s.club, pos = b => b.club.get(c.id).pos;
+  const members = computeScorecard().filter(r => r.club_id === c.id && r.active).sort((a, b) => a.name.localeCompare(b.name, 'hr'));
+  const others = clubs.filter(o => o !== c && (o.seats || !c.seats)).map(o => ({ o, a: agreement(s.own, pos, b => b.club.get(o.id)?.pos) }))
+    .filter(x => x.a.n).sort((x, y) => y.a.same / y.a.n - x.a.same / x.a.n);
+  const split = b => { const { t } = b.club.get(c.id); return [t.za, t.protiv, t.suzdrzani].filter(Boolean).length > 1; };
+  el.innerHTML = `
+    <div class="detail-header">
+      <div class="detail-meta">${c.seats ? (c.bloc === 'vlada' ? 'Vladajuća većina' : 'Oporba') : 'Klub više ne postoji'} · ${fmt(s.own.at(-1).v.date)} – ${fmt(s.own[0].v.date)}</div>
+      <h2 class="detail-title club-title" tabindex="-1" data-focus><span class="club-dot" style="background:${esc(c.color)}"></span>${esc(c.name)}</h2>
+      ${c.full ? `<div class="mp-subnote">${esc(c.full)}</div>` : ''}
+    </div>
+    ${statCards([['Zastupnika', c.seats || '—'], ['Jedinstvo', s.unity + '%'], ['Sudjelovanje', s.part + '%'], ['S vladajućima', pctText(s.gov.pct)]])}
+    <div class="section"><h3 class="section-label">Koliko često glasa isto kao drugi klubovi</h3>
+      <ul class="agree-list">${others.map(({ o, a }) => `<li><a href="#/klub/${esc(o.id)}"><span class="club-dot" style="background:${esc(o.color)}"></span>${esc(o.name)}</a>
+        <span class="part-bar" aria-hidden="true"><span style="width:${a.pct}%"></span></span><span class="part-pct" title="${a.same} od ${a.n} glasanja">${a.pct}%</span></li>`).join('')}</ul></div>
+    ${members.length ? `<div class="section"><h3 class="section-label">Članovi</h3><ul class="ml-list">${members.map(m => `<li><a href="#/zastupnik/${esc(m.slug)}">
+      <span class="ml-name">${esc(m.name)}</span><span class="ml-vote">sudjelovanje ${Math.round(m.part * 100)}%</span></a></li>`).join('')}</ul></div>` : ''}
+    ${recordShell('Kako je klub glasovao', COUNT_KEY)}`;
+  mountRecord(el.querySelector('.record'), 'klub/' + c.id, {
+    rows: s.own,
+    filters: [
+      { key: 'pos', label: 'Stav kluba', options: [['', 'Svi stavovi'], ['za', 'Za'], ['protiv', 'Protiv'], ['suzdrzani', 'Suzdržani']], test: (b, val) => pos(b) === val },
+      { key: 'only', label: 'Vrsta glasanja', options: [['', 'Sva glasanja'], ['split', 'Klub podijeljen'], ['gov', 'Drukčije od vladajućih']],
+        test: (b, val) => val === 'split' ? split(b) : !!pos(b) && !!b.gov && pos(b) !== b.gov },
+    ],
+    row: b => recordRow(b.v, groupLine('', b.club.get(c.id).t, pos(b))),
+  });
+  return c.name;
+}
+
+// ── MP profile (reached from a scorecard row) ──────────────────────────────────
 
 // Hemicycle showing where this MP sits — chamber coloured by club, their seat
 // highlighted. Uses the roster of the MP's most recent vote (works for former MPs).
@@ -1543,48 +1786,22 @@ function buildMpProfile(slug) {
   const cohPct = x.cohTotal ? Math.round(100 * x.cohWith / x.cohTotal) : null;
   const t = r.za + r.protiv + r.suzdrzan + r.nije || 1;
   const seg = (k, val) => `<span class="seg-${k}" style="width:${val / t * 100}%"></span>`;
-  const eur = n => n.toLocaleString('hr-HR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
 
-  const exp = expenses && expenses.by_mp[slug];
-  const info = mpInfo && mpInfo.by_mp[slug];
+  const cost = costOf(slug);
+  const info = profile.info?.by_mp[slug];
   // Gender-correct label picker (m / f / neutral fallback), from the scraped Rođen/Rođena.
   const gw = (m, f, neutral) => info && info.gender === 'm' ? m : info && info.gender === 'f' ? f : neutral;
-
-  // Salary estimate: osnovica €1015 × koeficijent by role. Committee chairs (6.42) come
-  // from the scraped duties; the Speaker (9.76) and the 5 current deputy speakers (7.14)
-  // aren't in that block, so they're matched by slug. Everyone else is a regular MP (5.27).
-  const placaCoef = /jandrokovic/i.test(slug) ? 9.76
-    : /(reiner|penava|radin|glasovac|jaksic)/i.test(slug) ? 7.14
-    : (info && info.duznosti && /\bPredsjednik (?!Hrvatskoga)/i.test(info.duznosti)) ? 6.42 : 5.27;
-  const placa = Math.round(1015 * placaCoef);
 
   // Dashboard: the headline stats as a hairline-bordered grid of cards.
   const cards = [
     ['Sudjelovanje', pct + '%'],
-    ['Glasovanja', r.cast + ' / ' + r.seated],
-    ['Troškovi 2025.', exp ? eur(exp.ukupno) : '—'],
+    ['Glasanja', r.cast + ' / ' + r.seated],
     ['Podrška vladi', govPct === null ? '—' : govPct + '%'],
     ['Klubska disciplina', cohPct === null ? '—' : cohPct + '%'],
-    ['Plaća (procj.)', eur(placa)],
+    ['Trošak 2025.', cost?.y2025?.total_min != null ? range(cost.y2025.total_min, cost.y2025.total_max) : '—', 'mp-card-range'],
+    ...(cost?.monthly_now ? [['Bruto plaća mjesečno', range(cost.monthly_now.gross_min, cost.monthly_now.gross_max), 'mp-card-range']] : []),
   ];
-  const dashboard = `<div class="mp-dashboard">${cards.map(([l, v]) =>
-    `<div class="mp-card"><div class="mp-card-label">${l}</div><div class="mp-card-value">${v}</div></div>`).join('')}</div>`;
-
-  // Expenses breakdown (chips) — shown lower, beside the about text.
-  let expBreakdown = '';
-  if (exp) {
-    const allTotals = Object.values(expenses.by_mp).map(e => e.ukupno);
-    const erank = allTotals.filter(tt => tt > exp.ukupno).length + 1;
-    const EXP_LABELS = { dnevnica: 'Dnevnice', auto: 'Automobil', cestarina: 'Cestarine', avion: 'Avion', javni: 'Javni prijevoz', hotel: 'Hotel', stanarina: 'Stanarina', rezije: 'Režije', odvzivot: 'Odvojeni život', sluzstan: 'Službeni stan', ostalo: 'Ostalo' };
-    const items = Object.entries(exp.breakdown).filter(([, v]) => v > 0).sort((a, b) => b[1] - a[1])
-      .map(([k, v]) => `<span class="exp-item">${EXP_LABELS[k] || k} <strong>${eur(v)}</strong></span>`).join('');
-    expBreakdown = `
-    <div class="section">
-      <h3 class="section-label">Troškovi rada 2025. — razrada</h3>
-      <div class="mp-subnote">${eur(exp.ukupno)} ukupno · ${erank}. od ${allTotals.length} po iznosu · izvor: Hrvatski sabor</div>
-      <div class="exp-breakdown">${items || '<span class="mp-subnote">Nema evidentiranih troškova.</span>'}</div>
-    </div>`;
-  }
+  const dashboard = statCards(cards);
 
   // About — scraped bio (photo is in the header; party / izborna / committees here).
   let aboutSection = '';
@@ -1607,17 +1824,17 @@ function buildMpProfile(slug) {
     <div class="detail-header mp-header">
       ${info && info.photo ? `<img class="mp-photo" src="${esc(info.photo)}" alt="${esc(r.name)}" loading="lazy">` : ''}
       <div>
-        <div class="detail-meta">${fmt(r.firstDate)} – ${fmt(r.lastDate)} · ${r.seated} glasovanja</div>
+        <div class="detail-meta">${fmt(r.firstDate)} – ${fmt(r.lastDate)} · ${plural(r.seated, 'glasanje', 'glasanja')}</div>
         <h2 class="detail-title" tabindex="-1" data-focus>${esc(r.name)}</h2>
         <div class="detail-proposer-row">
-          <span class="proposer-chip"><span class="proposer-dot" style="background:${esc(color)}"></span>${esc(club)}</span>
+          ${r.club_id ? `<a class="proposer-chip" href="#/klub/${esc(r.club_id)}">` : '<span class="proposer-chip">'}<span class="proposer-dot" style="background:${esc(color)}"></span>${esc(club)}${r.club_id ? '</a>' : '</span>'}
           ${r.active ? '' : `<span class="badge badge-nepoznato">${gw('Bivši zastupnik', 'Bivša zastupnica', 'Bivši/a zastupnik/ca')} · do ${fmt(r.lastDate)}</span>`}
         </div>
       </div>
     </div>
 
     ${dashboard}
-    <div class="mp-subnote" style="margin:-18px 0 28px">${rank}. od ${ranked.length} po sudjelovanju · plaća je bruto procjena (osnovica €1.015 × koeficijent, bez staža)</div>
+    <div class="mp-subnote" style="margin:-18px 0 28px">${rank}. od ${ranked.length} po sudjelovanju · trošak i plaća su izračun, <button class="link-btn" type="button" id="to-cost">pogledajte kako</button></div>
 
     <div class="section">
       <h3 class="section-label">Položaj u Saboru</h3>
@@ -1635,12 +1852,67 @@ function buildMpProfile(slug) {
         <div class="legend-item"><span class="legend-dot" style="background:var(--vote-suzdrzani)"></span>${gw('Suzdržan', 'Suzdržana', 'Suzdržan/a')}: <strong>${r.suzdrzan}</strong></div>
         <div class="legend-item"><span class="legend-dot" style="background:var(--vote-odsutni)"></span>${gw('Nije glasovao', 'Nije glasovala', 'Nije glasovao/la')}: <strong>${r.nije}</strong></div>
       </div>
-      ${(govPct !== null || cohPct !== null) ? `<div class="mp-subnote" style="margin-top:14px">${govPct !== null ? `Podržava <strong>${govPct}%</strong> vladinih prijedloga (ZA na ${x.govZa} od ${x.govCast})` : ''}${(govPct !== null && cohPct !== null) ? ' · ' : ''}${cohPct !== null ? `s klubom <strong>${cohPct}%</strong>, protiv ${x.broke}×` : ''}</div>` : ''}
+      ${(govPct !== null || cohPct !== null) ? `<div class="mp-subnote" style="margin-top:14px">${govPct !== null ? `Podržava <strong>${govPct}%</strong> vladinih prijedloga (ZA na ${x.govZa} od ${x.govCast})` : ''}${(govPct !== null && cohPct !== null) ? ' · ' : ''}${cohPct !== null ? `s većinom kluba glasa <strong>${cohPct}%</strong>, drukčije ${x.broke}×` : ''}</div>` : ''}
     </div>
 
+    ${buildCost(slug, cost)}
     ${aboutSection}
-    ${expBreakdown}
+    ${recordShell('Sva glasanja')}
   `;
+}
+
+const eur = n => n.toLocaleString('hr-HR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+const range = (a, b) => Math.round(a) === Math.round(b) ? eur(a) : `${Math.round(a).toLocaleString('hr-HR')} – ${eur(b)}`;
+const EXPENSE_LABELS = { dnevnica: 'Dnevnice', auto: 'Automobil', cestarina: 'Cestarine', avion: 'Avion', javni: 'Javni prijevoz', hotel: 'Hotel', stanarina: 'Stanarina', rezije: 'Režije', odvzivot: 'Odvojeni život', sluzstan: 'Službeni stan', ostalo: 'Ostalo' };
+
+// What the MP cost in 2025: published work expenses + pay and allowance worked out from the rules.
+// Method and limits: data/mp_cost.README.md
+function buildCost(slug, cost) {
+  if (!cost) return '';
+  const y = cost.y2025, now = cost.monthly_now, src = profile.cost.sources;
+  const row = (label, note, value) => `<div class="cost-row"><div><div class="cost-label">${label}</div><div class="cost-note">${note}</div></div><div class="cost-value">${value}</div></div>`;
+  const link = (href, text) => `<a class="source-link" href="${esc(href)}" target="_blank" rel="noopener">${text} ↗</a>`;
+  let table = '';
+  if (y) {
+    const chips = Object.entries(profile.expenses?.by_mp[cost.expenses_key ?? slug]?.breakdown ?? {}).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1])
+      .map(([k, n]) => `<span class="exp-item">${EXPENSE_LABELS[k] || k} <strong>${eur(n)}</strong></span>`).join('');
+    const part = y.months < 12 ? ` za ${y.months.toLocaleString('hr-HR', { maximumFractionDigits: 1 })} mj. mandata` : '';
+    table = `<div class="cost-table">
+        ${row('Plaća s doprinosom poslodavca', 'izračun prema propisima' + part, y.pay_cost_min == null ? 'nije poznato' : range(y.pay_cost_min, y.pay_cost_max))}
+        ${row('Zastupnički paušal', 'izračun, 199,10 € mjesečno' + part, y.allowance_calculated == null ? 'nije poznato' : eur(y.allowance_calculated))}
+        ${row('Troškovi rada', 'objavio Sabor, od 1. siječnja do 29. prosinca', y.expenses_published == null ? 'nije objavljeno' : eur(y.expenses_published))}
+        ${y.total_min != null ? `<div class="cost-row cost-total"><div class="cost-label">Ukupno</div><div class="cost-value">${range(y.total_min, y.total_max)}</div></div>` : ''}
+      </div>
+      ${chips ? `<div class="exp-breakdown" role="group" aria-label="Troškovi rada po vrsti">${chips}</div>` : ''}`;
+  }
+  return `
+    <div class="section" id="cost-section">
+      <h3 class="section-label" tabindex="-1">Trošak za porezne obveznike 2025.</h3>
+      ${table}
+      ${cost.gap ? `<p class="mp-subnote">${esc(cost.gap)}</p>` : ''}
+      ${y && y.pay_cost_min != null ? `<p class="mp-subnote">Izračun pokazuje što propisi predviđaju, a ne koliko je tko primio. Raspon ovisi o godinama staža, koje nisu objavljene: plaća raste do 20%.${cost.club_chair_2025_unconfirmed ? ' Raspon je širi jer nije poznato od kada ova osoba vodi klub.' : ''}</p>` : ''}
+      ${now ? `<p class="mp-subnote">Plaća za sadašnju dužnost (${esc(now.role)}): <strong>${range(now.gross_min, now.gross_max)}</strong> bruto mjesečno.</p>` : ''}
+      <p class="mp-subnote cost-sources">Izvori: ${link(src.expenses_2025, 'troškovi rada')} ${link(src.coefficients_and_seniority, 'koeficijenti')} ${link(src.base_947_18, 'osnovica')} ${link(src.employer_health_16_5, 'doprinos')}</p>
+    </div>`;
+}
+
+function renderMpProfile(slug) {
+  const el = document.getElementById('mp-content');
+  el.innerHTML = buildMpProfile(slug);
+  const root = el.querySelector('.record');
+  if (!root) return;
+  mountRecord(root, 'zastupnik/' + slug, {
+    rows: mpRecord(slug),
+    filters: [
+      { key: 'vote', label: 'Glas', options: [['', 'Svi glasovi'], ...Object.entries(VOTE_LABELS).map(([k, l]) => [k, { suzdrzani: 'Suzdržano', odsutni: 'Bez glasa' }[k] ?? l])], test: (r, val) => r.key === val },
+      { key: 'broke', label: 'Odnos prema klubu', options: [['', 'Sva glasanja'], ['1', 'Drukčije od kluba']], test: r => r.broke },
+    ],
+    row: r => recordRow(r.v, `<div class="ml-vote record-vote">${voteDot(r.key)}${mpVoteLabel({ mp_slug: slug, vote: r.vote })}</div>${r.broke ? `<div class="record-broke">Većina kluba: ${POSITION_LABEL[r.clubPos].toLowerCase()}</div>` : ''}`),
+  });
+  document.getElementById('to-cost')?.addEventListener('click', () => {
+    const h = document.querySelector('#cost-section .section-label');
+    if (h) { h.scrollIntoView(); h.focus({ preventScroll: true }); }
+  });
 }
 
 // Tap another MP's seat in the profile hemicycle → switch to their profile.
@@ -1720,26 +1992,25 @@ initSettings();
 
 // ── Bootstrap ─────────────────────────────────────────────────────────────────
 
-// Load the manifest, then pull every year file it lists and merge newest-first.
+const getJson = url => fetch(url).then(r => { if (!r.ok) throw new Error(`${url}: ${r.status}`); return r.json(); });
+
+// One compact file (scripts/build.mjs) holds every vote, club and MP.
 async function loadData() {
-  const manifest = await fetch('data/index.json').then(r => r.json());
-  const years = manifest.years.map(y => y.year);
-  const lists = await Promise.all(
-    years.map(y => fetch(`data/${y}.json`).then(r => r.json()))
-  );
-  votes = lists.flat().sort((a, b) =>
-    b.date.localeCompare(a.date) || Number(b.vote_id) - Number(a.vote_id)
-  );
-  expenses = await fetch('data/expenses_2025.json').then(r => r.json()).catch(() => null);
-  mpInfo = await fetch('data/mp_info.json').then(r => r.json()).catch(() => null);
-  normalizeRosters();
-  for (const v of votes) {
-    normalizeProposer(v);
-    v.search = fold([v.title, v.proposer_name, v.summary].join(' '));
-  }
+  const site = await getJson('data/site.json');
+  clubs = site.clubs; mpList = site.mps; aliases = site.aliases;
+  for (const m of mpList) slugByPid.set(pid(m.slug), m.slug);
+  votes = site.votes.map((raw, i) => new Vote(raw, i)).reverse();   // stored oldest first
   document.getElementById('f-godina').insertAdjacentHTML('beforeend',
-    years.map(y => `<option value="${esc(y)}">${esc(y)}.</option>`).join(''));
+    site.years.map(y => `<option value="${esc(y)}">${esc(y)}.</option>`).join(''));
   render();
+}
+
+// A profile still opens when one of these fails; it just leaves that part out.
+const costOf = slug => profile.costByPid?.get(pid(slug));   // the cost file may use an older spelling of a slug
+async function loadProfileData() {
+  const [info, cost, expenses] = await Promise.all(['mp_info', 'mp_cost', 'expenses_2025'].map(f => getJson(`data/${f}.json`).catch(e => { console.error(e); return null; })));
+  const costByPid = new Map(Object.entries(cost?.by_mp ?? {}).map(([slug, c]) => [pid(slug), c]));
+  Object.assign(profile, { info, cost, costByPid, expenses, ready: true });
 }
 
 render();   // show the right (empty) view while the data loads

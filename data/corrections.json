@@ -1,0 +1,105 @@
+{
+  "_README": "Hand-checked fixes per vote_id. duplicate_of hides a vote and forwards old links; keep stops the build from hiding it; set overrides fields. Always give the reason.",
+  "136643": {
+    "duplicate_of": "136659",
+    "reason": "Same roster as 136659; the source published it under the title of the 11 Feb 2025 request. sabor.hr lists one such vote on 14 Mar 2025."
+  },
+  "137189": {
+    "duplicate_of": "137157",
+    "reason": "Bare copy of 137157; the titles differ only by the leading 'a)'."
+  },
+  "137258": {
+    "keep": true,
+    "set": {
+      "title": "odluke o davanju suglasnosti na polugodišnje izvještaje o izvršenju financijskih planova Hrvatskih voda, Hrvatskih cesta, HZZO-a i drugih za 2026. godinu"
+    },
+    "reason": "sabor.hr: the 78/45/1 ballot was on nine decisions about public companies' and funds' financial plans, not on the budget report (137242, 78/45/0)."
+  },
+  "137257": {
+    "keep": true,
+    "set": {
+      "title": "odluke o davanju suglasnosti na izmjene financijskih planova Hrvatskih voda, Hrvatskih cesta, HZZO-a i drugih za 2026. godinu"
+    },
+    "reason": "sabor.hr: the 78/46 ballot was on nine decisions about financial plans, not on the budget revision itself (137239, 78/45)."
+  },
+  "137217": {
+    "duplicate_of": "137143",
+    "reason": "Same title, date and 94/0 tally as 137143, published without a roster; sabor.hr lists the vote once."
+  },
+  "136781": {
+    "set": {
+      "proposer_type": "radno_tijelo",
+      "proposer_name": "Odbor za izbor, imenovanja i upravne poslove"
+    },
+    "reason": "Proposer read from the official document (KLASA 021-04/25-07/44)."
+  },
+  "136855": {
+    "set": {
+      "proposer_type": "ostalo",
+      "proposer_name": "Predsjednik Hrvatskoga sabora"
+    },
+    "reason": "Proposer read from the official document: the Speaker, under Art. 41 of the Rules of Procedure."
+  },
+  "137164": {
+    "set": {
+      "proposer_type": "ostalo",
+      "proposer_name": "Predsjednik Hrvatskoga sabora"
+    },
+    "reason": "Proposer read from the official document: the Speaker, under Art. 41 of the Rules of Procedure."
+  },
+  "137157": {
+    "set": {
+      "proposer_type": "vlada",
+      "proposer_name": "Vlada Republike Hrvatske"
+    },
+    "reason": "Proposer read from the official document (Government, 14 Sep 2026)."
+  },
+  "137277": {
+    "set": {
+      "title": "Izbor suca Ustavnog suda: Goran Selanec",
+      "proposer_type": "radno_tijelo",
+      "proposer_name": "Odbor za Ustav, Poslovnik i politički sustav"
+    },
+    "reason": "The source title is only the candidate name. Proposer read from the official document of 137272."
+  },
+  "137280": {
+    "set": {
+      "title": "Izbor suca Ustavnog suda: Željko Pajalić",
+      "proposer_type": "radno_tijelo",
+      "proposer_name": "Odbor za Ustav, Poslovnik i politički sustav"
+    },
+    "reason": "The source title is only the candidate name. Proposer read from the official document of 137272."
+  },
+  "137286": {
+    "set": {
+      "title": "Izbor sutkinje Ustavnog suda: Ana Horvat Vuković",
+      "proposer_type": "radno_tijelo",
+      "proposer_name": "Odbor za Ustav, Poslovnik i politički sustav"
+    },
+    "reason": "The source title is only the candidate name. Proposer read from the official document of 137272."
+  },
+  "137287": {
+    "set": {
+      "title": "Izbor suca Ustavnog suda: Mladen Sučević",
+      "proposer_type": "radno_tijelo",
+      "proposer_name": "Odbor za Ustav, Poslovnik i politički sustav"
+    },
+    "reason": "The source title is only the candidate name. Proposer read from the official document of 137272."
+  },
+  "137300": {
+    "set": {
+      "title": "Imenovanje predsjednice Upravnog vijeća HANFE",
+      "proposer_type": "vlada",
+      "proposer_name": "Vlada Republike Hrvatske"
+    },
+    "reason": "The act page names no proposer; HANFA board members are appointed on the Government's proposal (Art. 4 of the HANFA act, quoted in 137074)."
+  },
+  "137301": {
+    "set": {
+      "title": "Razrješenje članice Upravnog vijeća HANFE",
+      "proposer_type": "vlada",
+      "proposer_name": "Vlada Republike Hrvatske"
+    },
+    "reason": "The act page names no proposer; HANFA board members are appointed on the Government's proposal (Art. 4 of the HANFA act, quoted in 137074)."
+  }
+}

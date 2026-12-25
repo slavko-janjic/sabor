@@ -1,0 +1,3981 @@
+{
+ "generated": "2026-12-25",
+ "currency": "EUR",
+ "sources": {
+  "expenses_2025": "https://www.sabor.hr/hr/press/javnost-rada/arhiva/pregled-troskova-rada-zastupnika-u-razdoblju-od-1-sijecnja-do-29-prosinca",
+  "allowance": "https://www.sabor.hr/hr/press/javnost-rada/arhiva/pregled-troskova-rada-zastupnika-u-razdoblju-od-1-sijecnja-do-29-prosinca",
+  "base_947_18": "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_07_88_1532.html",
+  "coefficients_and_seniority": "https://www.zakon.hr/z/519/zakon-o-obvezama-i-pravima-drzavnih-duznosnika",
+  "club_chair_and_pay_rules": "https://www.sabor.hr/sites/default/files/uploads/dokumenti/2025-01/Pravni%20izvori%20zastupni%C4%8Dkih%20prava%20i%20du%C5%BEnosti%20%2830.%20sije%C4%8Dnja%202025.%29.pdf",
+  "employer_health_16_5": "https://porezna-uprava.gov.hr/hr/doprinosi/4585",
+  "mandates_and_roles": "https://www.sabor.hr/hr/zastupnici/status-mandata",
+  "clubs": "https://www.sabor.hr/hr/zastupnici/klubovi-zastupnika"
+ },
+ "by_mp": {
+  "1000-marin-piletic": {
+   "name": "Marin Piletić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": null,
+   "gap": "Nije obnašao/la mandat u 2025."
+  },
+  "1001-ivana-kekin": {
+   "name": "Ivana Kekin",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 87400.12,
+    "total_max": 104402.3
+   }
+  },
+  "1004-magdalena-komes": {
+   "name": "Magdalena Komes",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 1226.64,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 73398.95,
+    "total_max": 87355.57
+   }
+  },
+  "1005-andro-krstulovic-opara": {
+   "name": "Andro Krstulović Opara",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 30845.58,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 118245.7,
+    "total_max": 135247.88
+   }
+  },
+  "1006-barbara-antolic-vupora": {
+   "name": "Barbara Antolić Vupora",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 10013.72,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 70596.52,
+    "pay_cost_max": 84715.82,
+    "total_min": 82999.44,
+    "total_max": 97118.74
+   }
+  },
+  "1007-boska-ban": {
+   "name": "Boška Ban",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 10293.73,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 72566.78,
+    "pay_cost_max": 87080.14,
+    "total_min": 85249.71,
+    "total_max": 99763.07
+   }
+  },
+  "1012-ivan-malenica": {
+   "name": "Ivan Malenica",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 10686.34,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 98086.46,
+    "total_max": 115088.64
+   }
+  },
+  "1065-jelena-milos": {
+   "name": "Jelena Miloš",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 7184.54,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 94584.66,
+    "total_max": 111586.84
+   }
+  },
+  "1141-zoran-gregurovic": {
+   "name": "Zoran Gregurović",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72172.31,
+    "total_max": 86128.93
+   }
+  },
+  "1234-sasa-ujic": {
+   "name": "Saša Đujić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 16810.59,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 94676.78,
+    "total_max": 109772.17
+   }
+  },
+  "1240-mihael-zmajlovic": {
+   "name": "Mihael Zmajlović",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 6865.91,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 79038.22,
+    "total_max": 92994.84
+   }
+  },
+  "1249-zeljko-lackovic": {
+   "name": "Željko Lacković",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 2183.76,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 102013.1,
+    "total_min": 80049.95,
+    "total_max": 106586.06,
+    "club_chair_2025_unconfirmed": true
+   }
+  },
+  "1256-zeljko-jovanovic": {
+   "name": "Željko Jovanović",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-06-14",
+    "months": 5.47,
+    "expenses_published": 5947.98,
+    "allowance_calculated": 1088.41,
+    "pay_cost_min": 38684.9,
+    "pay_cost_max": 46421.88,
+    "total_min": 45721.29,
+    "total_max": 53458.27
+   }
+  },
+  "1258-ranko-ostojic": {
+   "name": "Ranko Ostojić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 15945.99,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 103346.11,
+    "total_max": 120348.29
+   }
+  },
+  "1358-ljubica-jembrih": {
+   "name": "Ljubica Jembrih",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 2435.24,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 74607.55,
+    "total_max": 88564.17
+   }
+  },
+  "1365-dubravka-novak": {
+   "name": "Dubravka Novak",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 2476.23,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 74648.54,
+    "total_max": 88605.16
+   }
+  },
+  "1366-dalibor-paus": {
+   "name": "Dalibor Paus",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 14540.11,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 86712.42,
+    "total_max": 100669.04
+   }
+  },
+  "1367-ivan-matic": {
+   "name": "Ivan Matić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": null,
+   "gap": "Nije obnašao/la mandat u 2025."
+  },
+  "1368-jasenka-augustan": {
+   "name": "Jasenka Auguštan",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednica radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "expenses_key": "1368-jasenka-augustan-pentek",
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 7213.24,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 85079.43,
+    "total_max": 100174.82
+   }
+  },
+  "1369-josip-jurcevic": {
+   "name": "Josip Jurčević",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 72234.64,
+    "pay_cost_max": 86681.57,
+    "total_min": 74623.84,
+    "total_max": 89070.77
+   }
+  },
+  "1370-igor-peternel": {
+   "name": "Igor Peternel",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 412.24,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 70724.61,
+    "pay_cost_max": 102013.1,
+    "total_min": 73526.05,
+    "total_max": 104814.54,
+    "club_chair_2025_unconfirmed": true
+   }
+  },
+  "1371-danijela-blazanovic": {
+   "name": "Danijela Blažanović",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 809.46,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72981.77,
+    "total_max": 86938.39
+   }
+  },
+  "1372-ivica-baksa": {
+   "name": "Ivica Baksa",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 8344.48,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 102013.1,
+    "total_min": 80516.79,
+    "total_max": 112746.78,
+    "club_chair_2025_unconfirmed": true
+   }
+  },
+  "1373-armin-hodzic": {
+   "name": "Armin Hodžić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik Sabora",
+    "coefficient": 7.14,
+    "gross_min": 6762.87,
+    "gross_max": 8115.44,
+    "cost_min": 7878.74,
+    "cost_max": 9454.49
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 100.24,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72272.55,
+    "total_max": 86229.17
+   }
+  },
+  "1374-drazenka-polovic": {
+   "name": "Draženka Polović",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 9920.22,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 82092.53,
+    "total_max": 96049.15
+   }
+  },
+  "1375-loris-persuric": {
+   "name": "Loris Peršurić",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 8618.04,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 80790.35,
+    "total_max": 94746.97
+   }
+  },
+  "1376-sanja-bjezancevic": {
+   "name": "Sanja Bježančević",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 15196.25,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 72693.31,
+    "pay_cost_max": 87231.97,
+    "total_min": 90278.76,
+    "total_max": 104817.42
+   }
+  },
+  "1378-damir-biloglav": {
+   "name": "Damir Biloglav",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 12863.66,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 85035.97,
+    "total_max": 98992.59
+   }
+  },
+  "1379-viktorija-knezevic": {
+   "name": "Viktorija Knežević",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-10-14",
+    "months": 9.45,
+    "expenses_published": 7617.41,
+    "allowance_calculated": 1881.82,
+    "pay_cost_min": 54963.58,
+    "pay_cost_max": 65956.29,
+    "total_min": 64462.8,
+    "total_max": 75455.52
+   }
+  },
+  "1380-dusica-radojcic": {
+   "name": "Dušica Radojčić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 13413.2,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 100813.32,
+    "total_max": 117815.5
+   }
+  },
+  "1381-anita-curis-krok": {
+   "name": "Anita Curiš Krok",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 1976.22,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 74148.53,
+    "total_max": 88105.15
+   }
+  },
+  "1382-kresimir-cabaj": {
+   "name": "Krešimir Čabaj",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 5653.93,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 77826.24,
+    "total_max": 91782.86
+   }
+  },
+  "1383-dalibor-domitrovic": {
+   "name": "Dalibor Domitrović",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 10729.63,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 82901.94,
+    "total_max": 96858.56
+   }
+  },
+  "1384-josip-dabro": {
+   "name": "Josip Dabro",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-28",
+    "mandate_to": "2025-12-31",
+    "months": 11.13,
+    "expenses_published": 13044.26,
+    "allowance_calculated": 2215.79,
+    "pay_cost_min": 64718.2,
+    "pay_cost_max": 77661.85,
+    "total_min": 79978.25,
+    "total_max": 92921.9
+   }
+  },
+  "1385-irena-dragic": {
+   "name": "Irena Dragić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 10024.09,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 82196.4,
+    "total_max": 96153.02
+   }
+  },
+  "1386-tomislav-josic": {
+   "name": "Tomislav Josić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 501.1,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 74663.57,
+    "pay_cost_max": 89596.29,
+    "total_min": 77553.87,
+    "total_max": 92486.59
+   }
+  },
+  "1387-ivica-kukavica": {
+   "name": "Ivica Kukavica",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 17138.94,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 102013.1,
+    "total_min": 89311.25,
+    "total_max": 121541.24,
+    "club_chair_2025_unconfirmed": true
+   }
+  },
+  "1388-dubravka-lipovac-pehar": {
+   "name": "Dubravka Lipovac Pehar",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednica radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 13448.96,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 83648.93,
+    "pay_cost_max": 100378.72,
+    "total_min": 99487.09,
+    "total_max": 116216.88
+   }
+  },
+  "1389-dubravko-bilic": {
+   "name": "Dubravko Bilić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 8344.48,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 86210.67,
+    "total_max": 101306.06
+   }
+  },
+  "1390-ivan-bosancic": {
+   "name": "Ivan Bosančić",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-06-06",
+    "months": 5.2,
+    "expenses_published": 1481.34,
+    "allowance_calculated": 1035.32,
+    "pay_cost_min": 30239.35,
+    "pay_cost_max": 36287.22,
+    "total_min": 32756.01,
+    "total_max": 38803.88
+   }
+  },
+  "1391-ivan-bugarin": {
+   "name": "Ivan Bugarin",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 15789.2,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 87961.51,
+    "total_max": 101918.13
+   }
+  },
+  "1392-ivan-dabo": {
+   "name": "Ivan Dabo",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 2460.6,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 74632.91,
+    "total_max": 88589.53
+   }
+  },
+  "1393-veselko-gabricevic": {
+   "name": "Veselko Gabričević",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 12971.12,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 90837.31,
+    "total_max": 105932.7
+   }
+  },
+  "1394-zeljko-glavic": {
+   "name": "Željko Glavić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 11533.61,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 83705.92,
+    "total_max": 97662.54
+   }
+  },
+  "1395-goran-kaniski": {
+   "name": "Goran Kaniški",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72172.31,
+    "total_max": 86128.93
+   }
+  },
+  "1396-kristina-ikic-banicek": {
+   "name": "Kristina Ikić-Baniček",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 6376.18,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 93776.3,
+    "total_max": 110778.48
+   }
+  },
+  "1397-branko-kolaric": {
+   "name": "Branko Kolarić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 77866.19,
+    "total_max": 92961.58
+   }
+  },
+  "1398-marko-kricka": {
+   "name": "Marko Krička",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": null,
+   "gap": "Nije obnašao/la mandat u 2025."
+  },
+  "1399-miso-krsticevic": {
+   "name": "Mišo Krstičević",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 8474.54,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 95874.66,
+    "total_max": 112876.84
+   }
+  },
+  "1400-sandra-krpan": {
+   "name": "Sandra Krpan",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 12270.11,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 90136.3,
+    "total_max": 105231.69
+   }
+  },
+  "1401-sanda-livia-maduna": {
+   "name": "Sanda Livia Maduna",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 18477.82,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 90650.13,
+    "total_max": 104606.75
+   }
+  },
+  "1402-damir-mandic": {
+   "name": "Damir Mandić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 881.8,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 73054.11,
+    "total_max": 87010.73
+   }
+  },
+  "1403-dalibor-milan": {
+   "name": "Dalibor Milan",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 15653.78,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 87826.09,
+    "total_max": 101782.71
+   }
+  },
+  "1404-josip-ostrogovic": {
+   "name": "Josip Ostrogović",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 12369.35,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 84541.66,
+    "total_max": 98498.28
+   }
+  },
+  "1405-ivica-lukanovic": {
+   "name": "Ivica Lukanović",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-06-06",
+    "months": 5.2,
+    "expenses_published": 2928.48,
+    "allowance_calculated": 1035.32,
+    "pay_cost_min": 32690.88,
+    "pay_cost_max": 39229.05,
+    "total_min": 36654.68,
+    "total_max": 43192.85
+   }
+  },
+  "1406-miroslav-markovic": {
+   "name": "Miroslav Marković",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 7474.18,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 79646.49,
+    "total_max": 93603.11
+   }
+  },
+  "1407-ivana-markovic": {
+   "name": "Ivana Marković",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 16278.92,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 94145.11,
+    "total_max": 109240.5
+   }
+  },
+  "1408-mario-milinkovic": {
+   "name": "Mario Milinković",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 13832.76,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 74663.57,
+    "pay_cost_max": 89596.29,
+    "total_min": 90885.53,
+    "total_max": 105818.25
+   }
+  },
+  "1409-boris-pilizota": {
+   "name": "Boris Piližota",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 15787.7,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 72693.31,
+    "pay_cost_max": 102013.1,
+    "total_min": 90870.21,
+    "total_max": 120190.0,
+    "club_chair_2025_unconfirmed": true
+   }
+  },
+  "1410-ana-puz-kukuljan": {
+   "name": "Ana Puž Kukuljan",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 15981.91,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 88154.22,
+    "total_max": 102110.84
+   }
+  },
+  "1411-tonci-restovic": {
+   "name": "Tonči Restović",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 5668.54,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 77840.85,
+    "total_max": 91797.47
+   }
+  },
+  "1412-tanja-sokolic": {
+   "name": "Tanja Sokolić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 19.91,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72192.22,
+    "total_max": 86148.84
+   }
+  },
+  "1413-dario-pusic": {
+   "name": "Dario Pušić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 19070.63,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 91242.94,
+    "total_max": 105199.56
+   }
+  },
+  "1414-mate-vukusic": {
+   "name": "Mate Vukušić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 11100.6,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 83272.91,
+    "total_max": 97229.53
+   }
+  },
+  "1415-maksimilijan-simrak": {
+   "name": "Maksimilijan Šimrak",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 2254.52,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 74426.83,
+    "total_max": 88383.45
+   }
+  },
+  "1416-marija-lugaric": {
+   "name": "Marija Lugarić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 2206.2,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 89606.32,
+    "total_max": 106608.5
+   }
+  },
+  "1417-ivan-racan": {
+   "name": "Ivan Račan",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 26767.45,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 104633.64,
+    "total_max": 119729.03
+   }
+  },
+  "1418-tomislav-suta": {
+   "name": "Tomislav Šuta",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 8344.48,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 80516.79,
+    "total_max": 94473.41
+   }
+  },
+  "1419-jasna-vojnic": {
+   "name": "Jasna Vojnić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 17749.83,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 89922.14,
+    "total_max": 103878.76
+   }
+  },
+  "1420-mislav-herman": {
+   "name": "Mislav Herman",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 77866.19,
+    "total_max": 92961.58
+   }
+  },
+  "1421-tomislav-golubic": {
+   "name": "Tomislav Golubić",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-06-06",
+    "months": 5.2,
+    "expenses_published": 1184.76,
+    "allowance_calculated": 1035.32,
+    "pay_cost_min": 30239.35,
+    "pay_cost_max": 36287.22,
+    "total_min": 32459.43,
+    "total_max": 38507.3
+   }
+  },
+  "1484-ivana-mujkic": {
+   "name": "Ivana Mujkić",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-01-28",
+    "months": 0.9,
+    "expenses_published": 1411.21,
+    "allowance_calculated": 179.83,
+    "pay_cost_min": 6357.74,
+    "pay_cost_max": 7629.28,
+    "total_min": 7948.78,
+    "total_max": 9220.33
+   }
+  },
+  "1487-ante-babic": {
+   "name": "Ante Babić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 15076.75,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 87249.06,
+    "total_max": 101205.68
+   }
+  },
+  "1490-ivana-ribaric-majanovic": {
+   "name": "Ivana Ribarić Majanović",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 10487.4,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 82659.71,
+    "total_max": 96616.33
+   }
+  },
+  "1491-ivica-ledenko": {
+   "name": "Ivica Ledenko",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 15104.13,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 87276.44,
+    "total_max": 101233.06
+   }
+  },
+  "1492-ivica-mesic": {
+   "name": "Ivica Mesić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 3155.79,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 84069.42,
+    "pay_cost_max": 100883.3,
+    "total_min": 89614.41,
+    "total_max": 106428.29
+   }
+  },
+  "1493-marin-zivkovic": {
+   "name": "Marin Živković",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72172.31,
+    "total_max": 86128.93
+   }
+  },
+  "1494-anelka-salopek": {
+   "name": "Anđelka Salopek",
+   "current": true,
+   "monthly_now": null,
+   "gap": "Sabor isplaćuje samo razliku plaće; iznos nije objavljen.",
+   "gap_source": "https://www.srednja.hr/zbornica/vijesti/88379/sabor-razjasnio-sto-prima-zastupnica-i-ravnateljica-skole-oglasio-se-predsjednik-skolskog-odbora/vijest",
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 11124.32,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": null,
+    "pay_cost_max": null,
+    "total_min": null,
+    "total_max": null
+   }
+  },
+  "1495-zeljko-turk": {
+   "name": "Željko Turk",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72172.31,
+    "total_max": 86128.93
+   }
+  },
+  "1497-predrag-misic": {
+   "name": "Predrag Mišić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 5593.92,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 77766.23,
+    "total_max": 91722.85
+   }
+  },
+  "1498-petar-simic": {
+   "name": "Petar Šimić",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 8762.98,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 80935.29,
+    "total_max": 94891.91
+   }
+  },
+  "1519-denis-kralj": {
+   "name": "Denis Kralj",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-06-06",
+    "mandate_to": "2025-12-31",
+    "months": 6.83,
+    "expenses_published": 0,
+    "allowance_calculated": 1360.52,
+    "pay_cost_min": 39737.6,
+    "pay_cost_max": 47685.12,
+    "total_min": 41098.12,
+    "total_max": 49045.64
+   }
+  },
+  "1520-matej-mostarac": {
+   "name": "Matej Mostarac",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-06-06",
+    "mandate_to": "2025-12-31",
+    "months": 6.83,
+    "expenses_published": 1940.55,
+    "allowance_calculated": 1360.52,
+    "pay_cost_min": 39737.6,
+    "pay_cost_max": 47685.12,
+    "total_min": 43038.67,
+    "total_max": 50986.19
+   }
+  },
+  "1521-tomislav-zadro": {
+   "name": "Tomislav Zadro",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-06-06",
+    "mandate_to": "2025-12-31",
+    "months": 6.83,
+    "expenses_published": 198.63,
+    "allowance_calculated": 1360.52,
+    "pay_cost_min": 39737.6,
+    "pay_cost_max": 47685.12,
+    "total_min": 41296.75,
+    "total_max": 49244.27
+   }
+  },
+  "1522-ivo-zelic": {
+   "name": "Ivo Zelić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-05-23",
+    "mandate_to": "2025-12-31",
+    "months": 7.29,
+    "expenses_published": 3366.11,
+    "allowance_calculated": 1451.5,
+    "pay_cost_min": 42395.11,
+    "pay_cost_max": 50874.14,
+    "total_min": 47212.73,
+    "total_max": 55691.75
+   }
+  },
+  "1523-zlatko-komadina": {
+   "name": "Zlatko Komadina",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-06-14",
+    "mandate_to": "2025-12-31",
+    "months": 6.57,
+    "expenses_published": 5629.81,
+    "allowance_calculated": 1307.42,
+    "pay_cost_min": 45969.97,
+    "pay_cost_max": 55163.97,
+    "total_min": 52907.2,
+    "total_max": 62101.2
+   }
+  },
+  "1526-maria-blazina": {
+   "name": "Maria Blažina",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-09-26",
+    "mandate_to": "2025-12-31",
+    "months": 3.17,
+    "expenses_published": 1110.88,
+    "allowance_calculated": 630.48,
+    "pay_cost_min": 18414.99,
+    "pay_cost_max": 22097.98,
+    "total_min": 20156.35,
+    "total_max": 23839.35
+   }
+  },
+  "1527-damir-barbir": {
+   "name": "Damir Barbir",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-10-24",
+    "mandate_to": "2025-12-31",
+    "months": 2.26,
+    "expenses_published": 2070.72,
+    "allowance_calculated": 449.58,
+    "pay_cost_min": 13131.23,
+    "pay_cost_max": 15757.48,
+    "total_min": 15651.53,
+    "total_max": 18277.78
+   }
+  },
+  "1528-ivica-puljak": {
+   "name": "Ivica Puljak",
+   "current": false,
+   "gap": "Troškovi rada nisu objavljeni.",
+   "y2025": {
+    "mandate_from": "2025-10-14",
+    "mandate_to": "2025-10-24",
+    "months": 0.35,
+    "expenses_published": null,
+    "allowance_calculated": 70.65,
+    "pay_cost_min": 2063.48,
+    "pay_cost_max": 2476.17,
+    "total_min": null,
+    "total_max": null
+   }
+  },
+  "1529-martin-kordic": {
+   "name": "Martin Kordić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-11-21",
+    "mandate_to": "2025-12-31",
+    "months": 1.33,
+    "expenses_published": 693.24,
+    "allowance_calculated": 265.47,
+    "pay_cost_min": 7753.68,
+    "pay_cost_max": 9304.41,
+    "total_min": 8712.39,
+    "total_max": 10263.12
+   }
+  },
+  "1534-anteo-milos": {
+   "name": "Anteo Milos",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": null,
+   "gap": "Nije obnašao/la mandat u 2025."
+  },
+  "1539-darko-vuletic": {
+   "name": "Darko Vuletić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": null,
+   "gap": "Nije obnašao/la mandat u 2025."
+  },
+  "1542-marin-corva": {
+   "name": "Marin Corva",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": null,
+   "gap": "Nije obnašao/la mandat u 2025."
+  },
+  "1545-marija-vrhovski": {
+   "name": "Marija Vrhovski",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": null,
+   "gap": "Nije obnašao/la mandat u 2025."
+  },
+  "840-kresimir-ackar": {
+   "name": "Krešimir Ačkar",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 180,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72352.31,
+    "total_max": 86308.93
+   }
+  },
+  "842-miro-totgergeli": {
+   "name": "Miro Totgergeli",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 6000,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 83866.19,
+    "total_max": 98961.58
+   }
+  },
+  "843-nino-raspudic": {
+   "name": "Nino Raspudić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 166.37,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 102013.1,
+    "total_min": 72338.68,
+    "total_max": 104568.67,
+    "club_chair_2025_unconfirmed": true
+   }
+  },
+  "844-zdravka-busic": {
+   "name": "Zdravka Bušić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 18329.75,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 105729.87,
+    "total_max": 122732.05
+   }
+  },
+  "846-marija-selak-raspudic": {
+   "name": "Marija Selak Raspudić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 180,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72352.31,
+    "total_max": 86308.93
+   }
+  },
+  "848-predrag-stromar": {
+   "name": "Predrag Štromar",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 10369.42,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 97769.54,
+    "total_max": 114771.72
+   }
+  },
+  "849-dragana-jeckov": {
+   "name": "Dragana Jeckov",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 15359.54,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 93225.73,
+    "total_max": 108321.12
+   }
+  },
+  "851-anja-simpraga": {
+   "name": "Anja Šimpraga",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 9446.93,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 102013.1,
+    "total_min": 81619.24,
+    "total_max": 113849.23,
+    "club_chair_2025_unconfirmed": true
+   }
+  },
+  "854-miro-bulj": {
+   "name": "Miro Bulj",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 5186.44,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 92586.56,
+    "total_max": 109588.74
+   }
+  },
+  "861-josip-akic": {
+   "name": "Josip Đakić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 15172.36,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 102572.48,
+    "total_max": 119574.66
+   }
+  },
+  "862-nikola-grmoja": {
+   "name": "Nikola Grmoja",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 13576.76,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 100976.88,
+    "total_max": 117979.06
+   }
+  },
+  "864-furio-radin": {
+   "name": "Furio Radin",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 482.81,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 94544.86,
+    "pay_cost_max": 113453.83,
+    "total_min": 97416.87,
+    "total_max": 116325.84
+   }
+  },
+  "865-hrvoje-zekanovic": {
+   "name": "Hrvoje Zekanović",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 17995.3,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 95861.49,
+    "total_max": 110956.88
+   }
+  },
+  "866-marin-miletic": {
+   "name": "Marin Miletić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 5953.86,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 83820.05,
+    "total_max": 98915.44
+   }
+  },
+  "869-ivan-budalic": {
+   "name": "Ivan Budalić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 11361.96,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 83534.27,
+    "total_max": 97490.89
+   }
+  },
+  "871-mato-frankovic": {
+   "name": "Mato Franković",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 12042.25,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 84214.56,
+    "total_max": 98171.18
+   }
+  },
+  "872-veljko-kajtazi": {
+   "name": "Veljko Kajtazi",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 428.91,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 78295.1,
+    "total_max": 93390.49
+   }
+  },
+  "873-mirela-ahmetovic": {
+   "name": "Mirela Ahmetović",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 11534.7,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 98934.82,
+    "total_max": 115937.0
+   }
+  },
+  "875-dario-zurovec": {
+   "name": "Dario Zurovec",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72172.31,
+    "total_max": 86128.93
+   }
+  },
+  "877-ljubomir-kolarek": {
+   "name": "Ljubomir Kolarek",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 2969.29,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 75141.6,
+    "total_max": 89098.22
+   }
+  },
+  "878-marijana-petir": {
+   "name": "Marijana Petir",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 15018.87,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 102418.99,
+    "total_max": 119421.17
+   }
+  },
+  "880-tomislav-klaric": {
+   "name": "Tomislav Klarić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 8730.22,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 86596.41,
+    "total_max": 101691.8
+   }
+  },
+  "883-anton-kliman": {
+   "name": "Anton Kliman",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 14846.9,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 92713.09,
+    "total_max": 107808.48
+   }
+  },
+  "887-ivan-radic": {
+   "name": "Ivan Radić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 10355.8,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 82528.11,
+    "total_max": 96484.73
+   }
+  },
+  "897-pea-grbin": {
+   "name": "Peđa Grbin",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-09-26",
+    "months": 8.87,
+    "expenses_published": 8683.68,
+    "allowance_calculated": 1765.35,
+    "pay_cost_min": 63667.71,
+    "pay_cost_max": 76401.25,
+    "total_min": 74116.74,
+    "total_max": 86850.28
+   }
+  },
+  "899-darko-klasic": {
+   "name": "Darko Klasić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 102013.1,
+    "total_min": 72172.31,
+    "total_max": 104402.3,
+    "club_chair_2025_unconfirmed": true
+   }
+  },
+  "900-stipan-saslin": {
+   "name": "Stipan Šašlin",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-05-23",
+    "mandate_to": "2025-12-31",
+    "months": 7.29,
+    "expenses_published": 8273.41,
+    "allowance_calculated": 1451.5,
+    "pay_cost_min": 42395.11,
+    "pay_cost_max": 50874.14,
+    "total_min": 52120.03,
+    "total_max": 60599.05
+   }
+  },
+  "901-goran-ivanovic": {
+   "name": "Goran Ivanović",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-05-23",
+    "months": 4.74,
+    "expenses_published": 3875.03,
+    "allowance_calculated": 944.12,
+    "pay_cost_min": 27575.58,
+    "pay_cost_max": 33090.7,
+    "total_min": 32394.73,
+    "total_max": 37909.85
+   }
+  },
+  "903-sandra-bencic": {
+   "name": "Sandra Benčić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 102013.1,
+    "total_min": 72172.31,
+    "total_max": 104402.3,
+    "club_chair_2025_unconfirmed": true
+   }
+  },
+  "905-dalija-oreskovic": {
+   "name": "Dalija Orešković",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 300,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72472.31,
+    "total_max": 86428.93
+   }
+  },
+  "909-natasa-tramisak": {
+   "name": "Nataša Tramišak",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-05-23",
+    "months": 4.74,
+    "expenses_published": 3667.34,
+    "allowance_calculated": 944.12,
+    "pay_cost_min": 29810.28,
+    "pay_cost_max": 35772.33,
+    "total_min": 34421.74,
+    "total_max": 40383.79
+   }
+  },
+  "911-anka-mrak-taritas": {
+   "name": "Anka Mrak-Taritaš",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72172.31,
+    "total_max": 86128.93
+   }
+  },
+  "912-stipo-mlinaric": {
+   "name": "Stipo Mlinarić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 459.25,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 87859.37,
+    "total_max": 104861.55
+   }
+  },
+  "916-dario-hrebak": {
+   "name": "Dario Hrebak",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 7315.06,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 79487.37,
+    "total_max": 93443.99
+   }
+  },
+  "918-misel-jaksic": {
+   "name": "Mišel Jakšić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik Sabora",
+    "coefficient": 7.14,
+    "gross_min": 6762.87,
+    "gross_max": 8115.44,
+    "cost_min": 7878.74,
+    "cost_max": 9454.49
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 811.62,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 82439.11,
+    "pay_cost_max": 98926.93,
+    "total_min": 85639.93,
+    "total_max": 102127.75
+   }
+  },
+  "919-sabina-glasovac": {
+   "name": "Sabina Glasovac",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednica Sabora",
+    "coefficient": 7.14,
+    "gross_min": 6762.87,
+    "gross_max": 8115.44,
+    "cost_min": 7878.74,
+    "cost_max": 9454.49
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 8844.11,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 94544.86,
+    "pay_cost_max": 113453.83,
+    "total_min": 105778.17,
+    "total_max": 124687.14
+   }
+  },
+  "920-boris-lalovac": {
+   "name": "Boris Lalovac",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 2196.46,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 89596.58,
+    "total_max": 106598.76
+   }
+  },
+  "922-anamarija-blazevic": {
+   "name": "Anamarija Blažević",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 14679.41,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 86851.72,
+    "total_max": 100808.34
+   }
+  },
+  "925-ante-sanader": {
+   "name": "Ante Sanader",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 11274.48,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 102013.1,
+    "total_min": 83446.79,
+    "total_max": 115676.78,
+    "club_chair_2025_unconfirmed": true
+   }
+  },
+  "926-arsen-bauk": {
+   "name": "Arsen Bauk",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 12927.95,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 100328.07,
+    "total_max": 117330.25
+   }
+  },
+  "927-ante-deur": {
+   "name": "Ante Deur",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 77866.19,
+    "total_max": 92961.58
+   }
+  },
+  "928-ante-kujundzic": {
+   "name": "Ante Kujundžić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 17582.11,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 89754.42,
+    "total_max": 103711.04
+   }
+  },
+  "930-martina-vlasic-iljkic": {
+   "name": "Martina Vlašić Iljkić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 11879.24,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 89745.43,
+    "total_max": 104840.82
+   }
+  },
+  "931-bozo-petrov": {
+   "name": "Božo Petrov",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 17071.3,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 89243.61,
+    "total_max": 103200.23
+   }
+  },
+  "934-damir-bakic": {
+   "name": "Damir Bakić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 77866.19,
+    "total_max": 92961.58
+   }
+  },
+  "936-darko-sobota": {
+   "name": "Darko Sobota",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 7666.11,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 79838.42,
+    "total_max": 93795.04
+   }
+  },
+  "938-gordan-jandrokovic": {
+   "name": "Gordan Jandroković",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik Sabora",
+    "coefficient": 7.86,
+    "gross_min": 7444.83,
+    "gross_max": 8933.8,
+    "cost_min": 8673.23,
+    "cost_max": 10407.88
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 15456.89,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 104078.79,
+    "pay_cost_max": 124894.55,
+    "total_min": 121924.88,
+    "total_max": 142740.64
+   }
+  },
+  "939-ivan-penava": {
+   "name": "Ivan Penava",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 8859.05,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 94544.86,
+    "pay_cost_max": 113453.83,
+    "total_min": 105793.11,
+    "total_max": 124702.08
+   }
+  },
+  "944-krunoslav-katicic": {
+   "name": "Krunoslav Katičić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 87400.12,
+    "total_max": 104402.3
+   }
+  },
+  "945-milorad-pupovac": {
+   "name": "Milorad Pupovac",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 87400.12,
+    "total_max": 104402.3
+   }
+  },
+  "947-marijan-pavlicek": {
+   "name": "Marijan Pavliček",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-11-21",
+    "months": 10.7,
+    "expenses_published": 11717.84,
+    "allowance_calculated": 2130.37,
+    "pay_cost_min": 62223.27,
+    "pay_cost_max": 74667.93,
+    "total_min": 76071.48,
+    "total_max": 88516.14
+   }
+  },
+  "948-marijana-puljak": {
+   "name": "Marijana Puljak",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 14459.07,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 102013.1,
+    "total_min": 86631.38,
+    "total_max": 118861.37,
+    "club_chair_2025_unconfirmed": true
+   }
+  },
+  "949-marin-mandaric": {
+   "name": "Marin Mandarić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 12313.48,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 84485.79,
+    "total_max": 98442.41
+   }
+  },
+  "953-nevenko-barbaric": {
+   "name": "Nevenko Barbarić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 19617.71,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 91790.02,
+    "total_max": 105746.64
+   }
+  },
+  "954-nikolina-baradic": {
+   "name": "Nikolina Baradić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 19988.68,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 92160.99,
+    "total_max": 106117.61
+   }
+  },
+  "955-pero-cosic": {
+   "name": "Pero Ćosić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 6966.38,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 94366.5,
+    "total_max": 111368.68
+   }
+  },
+  "956-rada-boric": {
+   "name": "Rada Borić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72172.31,
+    "total_max": 86128.93
+   }
+  },
+  "958-robert-jankovics": {
+   "name": "Robert Jankovics",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 8696.29,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 96096.41,
+    "total_max": 113098.59
+   }
+  },
+  "961-sanja-radolovic": {
+   "name": "Sanja Radolović",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 7343.2,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 94743.32,
+    "total_max": 111745.5
+   }
+  },
+  "964-josip-boric": {
+   "name": "Josip Borić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 14139.81,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 101539.93,
+    "total_max": 118542.11
+   }
+  },
+  "966-marko-pavic": {
+   "name": "Marko Pavić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 21300.44,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 93472.75,
+    "total_max": 107429.37
+   }
+  },
+  "971-sinisa-hajdas-doncic": {
+   "name": "Siniša Hajdaš Dončić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 102013.1,
+    "total_min": 72172.31,
+    "total_max": 104402.3,
+    "club_chair_2025_unconfirmed": true
+   }
+  },
+  "973-vladimir-bilek": {
+   "name": "Vladimir Bilek",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca kluba",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 9159.07,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 102013.1,
+    "total_min": 81331.38,
+    "total_max": 113561.37,
+    "club_chair_2025_unconfirmed": true
+   }
+  },
+  "974-zvonimir-troskot": {
+   "name": "Zvonimir Troskot",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 13117.04,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 73025.45,
+    "pay_cost_max": 87630.55,
+    "total_min": 88531.69,
+    "total_max": 103136.79
+   }
+  },
+  "976-kreso-beljak": {
+   "name": "Krešo Beljak",
+   "current": false,
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 2586.64,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 80452.83,
+    "total_max": 95548.22
+   }
+  },
+  "977-ljubica-lukacic": {
+   "name": "Ljubica Lukačić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 0,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 72172.31,
+    "total_max": 86128.93
+   }
+  },
+  "980-vesna-bedekovic": {
+   "name": "Vesna Bedeković",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 12885.73,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 100285.85,
+    "total_max": 117288.03
+   }
+  },
+  "981-danica-baricevic": {
+   "name": "Danica Baričević",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "zastupnik/ca",
+    "coefficient": 5.27,
+    "gross_min": 4991.64,
+    "gross_max": 5989.97,
+    "cost_min": 5815.26,
+    "cost_max": 6978.31
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 18180.26,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 69783.11,
+    "pay_cost_max": 83739.73,
+    "total_min": 90352.57,
+    "total_max": 104309.19
+   }
+  },
+  "983-vesna-vucemilovic": {
+   "name": "Vesna Vučemilović",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "predsjednik/ca radnog tijela",
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "cost_min": 7084.24,
+    "cost_max": 8501.09
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 17376.34,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 85010.92,
+    "pay_cost_max": 102013.1,
+    "total_min": 104776.46,
+    "total_max": 121778.64
+   }
+  },
+  "984-zeljko-reiner": {
+   "name": "Željko Reiner",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik Sabora",
+    "coefficient": 7.14,
+    "gross_min": 6762.87,
+    "gross_max": 8115.44,
+    "cost_min": 7878.74,
+    "cost_max": 9454.49
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 1176.85,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 94544.86,
+    "pay_cost_max": 113453.83,
+    "total_min": 98110.91,
+    "total_max": 117019.88
+   }
+  },
+  "986-branka-juricev-martincev": {
+   "name": "Branka Juričev-Martinčev",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 16085.25,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 93951.44,
+    "total_max": 109046.83
+   }
+  },
+  "992-nikola-mazar": {
+   "name": "Nikola Mažar",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 17505.96,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 95372.15,
+    "total_max": 110467.54
+   }
+  },
+  "994-ursa-raukar-gamulin": {
+   "name": "Urša Raukar-Gamulin",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 180,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 78046.19,
+    "total_max": 93141.58
+   }
+  },
+  "996-majda-buric": {
+   "name": "Majda Burić",
+   "current": true,
+   "monthly_now": {
+    "kind": "calculated",
+    "as_of": "2026-12-25",
+    "role": "potpredsjednik/ca radnog tijela",
+    "coefficient": 5.7,
+    "gross_min": 5398.93,
+    "gross_max": 6478.71,
+    "cost_min": 6289.75,
+    "cost_max": 7547.7
+   },
+   "y2025": {
+    "mandate_from": "2025-01-01",
+    "mandate_to": "2025-12-31",
+    "months": 12.0,
+    "expenses_published": 11354.91,
+    "allowance_calculated": 2389.2,
+    "pay_cost_min": 75476.99,
+    "pay_cost_max": 90572.38,
+    "total_min": 89221.1,
+    "total_max": 104316.49
+   }
+  }
+ }
+}

@@ -145,3 +145,21 @@ sabor-glasanja/
 
 ## 9. First action for Claude Code
 Start at **Milestone 0, step 1**: confirm the Parladata HR API endpoint. Report the base URL, a sample request, and the raw response shape before writing the rest of `fetch.mjs`.
+
+---
+
+## 10. How the data is built (current)
+
+The page loads only `data/site.json` (plus `mp_info`, `mp_cost` and `expenses_2025` when a profile opens). Never edit `site.json`; edit its inputs and run `node scripts/build.mjs`.
+
+1. `scripts/fetch.mjs`: raw votes → `data/<year>.json`
+2. `scripts/fetch-acts.mjs`: official act page and outcome per vote → `data/acts.json`
+3. `scripts/build.mjs`: merges those with the hand-kept files → `data/site.json`
+
+The weekly workflow runs all three. Hand-kept files:
+- `summaries.json`: one plain-language line per vote, written from the official documents. New votes have none until someone adds one.
+- `corrections.json`: checked fixes for duplicates, titles and proposers, each with a reason.
+- `clubs_map.json`: government or opposition per club.
+- `mp_cost.json`: method and limits in `mp_cost.README.md`.
+
+A "za" vote is not always support: the Sabor often votes on a conclusion *not* to accept a proposal (`reversed: true`).

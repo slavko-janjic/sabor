@@ -25,6 +25,11 @@ jobs:
       - name: Fetch latest votes (current + previous year)
         run: node scripts/fetch.mjs
 
+      - name: Look up official outcomes, then build the file the page loads
+        run: |
+          node scripts/fetch-acts.mjs || echo "::warning::sabor.hr lookup failed; new votes keep the source's outcome"
+          node scripts/build.mjs
+
       - name: Commit & push if vote data changed
         run: |
           git config user.name  "github-actions[bot]"
