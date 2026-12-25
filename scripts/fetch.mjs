@@ -22,6 +22,7 @@ const CONCURRENCY = 5;      // parallel card fetches (gentle to avoid throttling
 const REQ_TIMEOUT = 30000;  // per-request timeout (ms)
 const REQ_RETRIES = 3;      // retries per request before giving up
 const CHECKPOINT_EVERY = 25; // flush partial year files this often
+const RETRY_DAYS = 180;     // re-check votes without ballots for this long
 
 // Years to fetch: CLI args, or default to current + previous year.
 const now = new Date();
@@ -198,7 +199,10 @@ async function main() {
 
   // Resume: skip votes already fetched in existing year files.
   const byId = loadExisting(YEARS);
-  const todo = stubs.filter(s => !byId.has(String(s.id)));
+  // Recent votes cached without ballots are retried, in case the source has since filled them in.
+  const retryFrom = new Date(Date.now() - RETRY_DAYS * 864e5).toISOString().slice(0, 10);
+  const incomplete = v => v.date >= retryFrom && !v.by_mp.length;
+  const todo = stubs.filter(s => { const v = byId.get(String(s.id)); return !v || incomplete(v); });
   console.log(`Matched ${stubs.length} votes (${byId.size} already cached, ${todo.length} to fetch). Concurrency ${CONCURRENCY}.`);
 
   let done = 0;
@@ -211,6 +215,9 @@ async function main() {
       try {
         const card = await get(`${API}/cards/vote/single/?id=${stub.id}&date=${date}`);
         const v = normalizeVote(card, stub);
+        const old = byId.get(v.vote_id);
+        if (old && !v.by_mp.length) continue;            // still nothing new at the source
+        if (old?.summary) v.summary = old.summary;       // summaries are written by summarize.mjs
         byId.set(v.vote_id, v);
       } catch (e) {
         console.error(`  ✗ ${stub.id}: ${e.message}`);
