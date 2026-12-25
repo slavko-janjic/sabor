@@ -1,0 +1,4247 @@
+{
+ "generated": "2026-12-25",
+ "currency": "EUR",
+ "sources": {
+  "expenses_2025": "https://www.sabor.hr/hr/press/javnost-rada/arhiva/pregled-troskova-rada-zastupnika-u-razdoblju-od-1-sijecnja-do-29-prosinca",
+  "allowance": "https://www.sabor.hr/hr/press/javnost-rada/arhiva/pregled-troskova-rada-zastupnika-u-razdoblju-od-1-sijecnja-do-29-prosinca",
+  "base_947_18": "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_07_88_1532.html",
+  "coefficients_and_seniority": "https://www.zakon.hr/z/519/zakon-o-obvezama-i-pravima-drzavnih-duznosnika",
+  "club_chair_and_pay_rules": "https://www.sabor.hr/sites/default/files/uploads/dokumenti/2025-01/Pravni%20izvori%20zastupni%C4%8Dkih%20prava%20i%20du%C5%BEnosti%20%2830.%20sije%C4%8Dnja%202025.%29.pdf",
+  "employer_health_16_5": "https://porezna-uprava.gov.hr/hr/doprinosi/4585",
+  "mandates_and_roles": "https://www.sabor.hr/hr/zastupnici/status-mandata",
+  "clubs": "https://www.sabor.hr/hr/zastupnici/klubovi-zastupnika",
+  "pay_base_2009": "https://informator.hr/doks/2519",
+  "pay_base_2013": "https://informator.hr/podzakonski-propisi/2522-odluka-o-visini-osnovice-za-obracun-place-drzavnih-duznosnika-2013",
+  "pay_base_apr_2014": "https://informator.hr/podzakonski-propisi/2523",
+  "pay_base_dec_2014": "https://narodne-novine.nn.hr/clanci/sluzbeni/2014_12_151_2830.html",
+  "coefficients_law": "https://www.zakon.hr/z/519/zakon-o-obvezama-i-pravima-drzavnih-duznosnika",
+  "coefficients_2011": "https://narodne-novine.nn.hr/clanci/sluzbeni/2011_12_150_3087.html",
+  "health_rate_2012": "https://www.rrif.hr/clanak-14093/",
+  "health_rate_2014": "https://www.infolink.hr/povecanje-stope-doprinosa-za-zdravstveno-osiguranje/",
+  "rates_2019": "https://porezna-uprava.gov.hr/hr/porezne-promjene-2019/4537",
+  "expense_archive": "https://www.sabor.hr/hr/press/javnost-rada/arhiva",
+  "after_office_law": "https://www.zakon.hr/z/462/zakon-o-pravima-i-duznostima-zastupnika-u-hrvatskom-saboru",
+  "constitutional_court_2014": "https://narodne-novine.nn.hr/clanci/sluzbeni/2014_08_102_1994.html",
+  "old_pension_rules_2000": "https://narodne-novine.nn.hr/clanci/sluzbeni/2000_06_55_1211.html",
+  "pension_explainer_2020": "https://www.mirovina.hr/novosti/stari-i-novi-zastupnici-tko-ima-a-tko-nema-pravo-na-saborsku-mirovinu/"
+ },
+ "by_mp": {
+  "840-kresimir-ackar": {
+   "name": "Krešimir Ačkar",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 323335,
+    "pay_cost_max": 388002,
+    "allowance_calculated": 15356,
+    "expenses_published": 2335,
+    "expenses_to": "2025-12-29",
+    "total_min": 341026,
+    "total_max": 405693,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "873-mirela-ahmetovic": {
+   "name": "Mirela Ahmetović",
+   "first_day_as_mp": "2020-02-13",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-02-13",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2508,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 390486,
+    "pay_cost_max": 468583,
+    "allowance_calculated": 16404,
+    "expenses_published": 52191,
+    "expenses_to": "2025-12-29",
+    "total_min": 459081,
+    "total_max": 537178,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1006-barbara-antolic-vupora": {
+   "name": "Barbara Antolić Vupora",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 339235,
+    "pay_cost_max": 407082,
+    "allowance_calculated": 15356,
+    "expenses_published": 42638,
+    "expenses_to": "2025-12-29",
+    "total_min": 397229,
+    "total_max": 465076,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1368-jasenka-augustan": {
+   "name": "Jasenka Auguštan",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 192606,
+    "pay_cost_max": 231128,
+    "allowance_calculated": 6236,
+    "expenses_published": 11592,
+    "expenses_to": "2025-12-29",
+    "total_min": 210434,
+    "total_max": 248956,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1487-ante-babic": {
+   "name": "Ante Babić",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 23426,
+    "expenses_to": "2025-12-29",
+    "total_min": 207800,
+    "total_max": 243428,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "934-damir-bakic": {
+   "name": "Damir Bakić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 337804,
+    "pay_cost_max": 405364,
+    "allowance_calculated": 15356,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 353160,
+    "total_max": 420720,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1372-ivica-baksa": {
+   "name": "Ivica Baksa",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 260413,
+    "allowance_calculated": 6236,
+    "expenses_published": 10988,
+    "expenses_to": "2025-12-29",
+    "total_min": 195362,
+    "total_max": 277637,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1007-boska-ban": {
+   "name": "Boška Ban",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 329052,
+    "pay_cost_max": 394863,
+    "allowance_calculated": 15356,
+    "expenses_published": 45019,
+    "expenses_to": "2025-12-29",
+    "total_min": 389427,
+    "total_max": 455238,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "954-nikolina-baradic": {
+   "name": "Nikolina Baradić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 323335,
+    "pay_cost_max": 388002,
+    "allowance_calculated": 15356,
+    "expenses_published": 58657,
+    "expenses_to": "2025-12-29",
+    "total_min": 397348,
+    "total_max": 462015,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "953-nevenko-barbaric": {
+   "name": "Nevenko Barbarić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2221,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 303216,
+    "pay_cost_max": 363859,
+    "allowance_calculated": 14530,
+    "expenses_published": 89934,
+    "expenses_to": "2025-12-29",
+    "total_min": 407680,
+    "total_max": 468323,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1527-damir-barbir": {
+   "name": "Damir Barbir",
+   "first_day_as_mp": "2025-10-24",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2025-10-24",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 428,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 81789,
+    "pay_cost_max": 98147,
+    "allowance_calculated": 2800,
+    "expenses_published": 2071,
+    "expenses_to": "2025-12-29",
+    "total_min": 86660,
+    "total_max": 103018,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "981-danica-baricevic": {
+   "name": "Danica Baričević",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 1855,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 272053,
+    "pay_cost_max": 326463,
+    "allowance_calculated": 12135,
+    "expenses_published": 58367,
+    "expenses_to": "2025-12-29",
+    "total_min": 342555,
+    "total_max": 396965,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "926-arsen-bauk": {
+   "name": "Arsen Bauk",
+   "first_day_as_mp": "2008-01-11",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3984,
+    "days_in_seat_not_counted_2000_2011": 1441,
+    "pay_cost_min": 542413,
+    "pay_cost_max": 684419,
+    "allowance_calculated": 26063,
+    "expenses_published": 79841,
+    "expenses_to": "2025-12-29",
+    "total_min": 648317,
+    "total_max": 790323,
+    "expense_reports_without_this_mp": [
+     "2012."
+    ],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "possible_old_rules"
+   }
+  },
+  "980-vesna-bedekovic": {
+   "name": "Vesna Bedeković",
+   "first_day_as_mp": "2016-10-14",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2016-10-14",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3356,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 516490,
+    "pay_cost_max": 619787,
+    "allowance_calculated": 21959,
+    "expenses_published": 67694,
+    "expenses_to": "2025-12-29",
+    "total_min": 606143,
+    "total_max": 709440,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "903-sandra-bencic": {
+   "name": "Sandra Benčić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 354819,
+    "pay_cost_max": 472671,
+    "allowance_calculated": 15356,
+    "expenses_published": 2881,
+    "expenses_to": "2025-12-29",
+    "total_min": 373056,
+    "total_max": 490908,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "973-vladimir-bilek": {
+   "name": "Vladimir Bilek",
+   "first_day_as_mp": "2011-12-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 5483,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 669598,
+    "pay_cost_max": 925773,
+    "allowance_calculated": 35864,
+    "expenses_published": 124964,
+    "expenses_to": "2025-12-29",
+    "total_min": 830426,
+    "total_max": 1086601,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1389-dubravko-bilic": {
+   "name": "Dubravko Bilić",
+   "first_day_as_mp": "2013-06-21",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2013-06-21",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 1874,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 295113,
+    "pay_cost_max": 354135,
+    "allowance_calculated": 12250,
+    "expenses_published": 31261,
+    "expenses_to": "2025-12-29",
+    "total_min": 338624,
+    "total_max": 397646,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1378-damir-biloglav": {
+   "name": "Damir Biloglav",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 770,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 146431,
+    "pay_cost_max": 175717,
+    "allowance_calculated": 5037,
+    "expenses_published": 13171,
+    "expenses_to": "2025-12-29",
+    "total_min": 164639,
+    "total_max": 193925,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1376-sanja-bjezancevic": {
+   "name": "Sanja Bježančević",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 186650,
+    "pay_cost_max": 223980,
+    "allowance_calculated": 6236,
+    "expenses_published": 23316,
+    "expenses_to": "2025-12-29",
+    "total_min": 216202,
+    "total_max": 253532,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "922-anamarija-blazevic": {
+   "name": "Anamarija Blažević",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 323335,
+    "pay_cost_max": 388002,
+    "allowance_calculated": 15356,
+    "expenses_published": 53860,
+    "expenses_to": "2025-12-29",
+    "total_min": 392551,
+    "total_max": 457218,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1526-maria-blazina": {
+   "name": "Maria Blažina",
+   "first_day_as_mp": "2025-09-26",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2025-09-26",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 456,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 87073,
+    "pay_cost_max": 104487,
+    "allowance_calculated": 2981,
+    "expenses_published": 1111,
+    "expenses_to": "2025-12-29",
+    "total_min": 91165,
+    "total_max": 108579,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "964-josip-boric": {
+   "name": "Josip Borić",
+   "first_day_as_mp": "2011-12-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 5458,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 735316,
+    "pay_cost_max": 882379,
+    "allowance_calculated": 35703,
+    "expenses_published": 154863,
+    "expenses_to": "2025-12-29",
+    "total_min": 925882,
+    "total_max": 1072945,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "956-rada-boric": {
+   "name": "Rada Borić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 1374,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 221847,
+    "pay_cost_max": 266217,
+    "allowance_calculated": 8982,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 230829,
+    "total_max": 275199,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "869-ivan-budalic": {
+   "name": "Ivan Budalić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 323335,
+    "pay_cost_max": 388002,
+    "allowance_calculated": 15356,
+    "expenses_published": 53764,
+    "expenses_to": "2025-12-29",
+    "total_min": 392455,
+    "total_max": 457122,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1391-ivan-bugarin": {
+   "name": "Ivan Bugarin",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 25067,
+    "expenses_to": "2025-12-29",
+    "total_min": 209441,
+    "total_max": 245069,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "854-miro-bulj": {
+   "name": "Miro Bulj",
+   "first_day_as_mp": "2015-12-28",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2015-12-28",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 4016,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 559631,
+    "pay_cost_max": 671557,
+    "allowance_calculated": 26268,
+    "expenses_published": 111453,
+    "expenses_to": "2025-12-29",
+    "total_min": 697352,
+    "total_max": 809278,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "996-majda-buric": {
+   "name": "Majda Burić",
+   "first_day_as_mp": "2016-10-19",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2016-10-19",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2263,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 337659,
+    "pay_cost_max": 405191,
+    "allowance_calculated": 14805,
+    "expenses_published": 46725,
+    "expenses_to": "2025-12-29",
+    "total_min": 399189,
+    "total_max": 466721,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "844-zdravka-busic": {
+   "name": "Zdravka Bušić",
+   "first_day_as_mp": "2000-02-02",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 1419,
+    "pay_cost_min": 393513,
+    "pay_cost_max": 472216,
+    "allowance_calculated": 15356,
+    "expenses_published": 60547,
+    "expenses_to": "2025-12-29",
+    "total_min": 469416,
+    "total_max": 548119,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "possible_old_rules"
+   }
+  },
+  "1382-kresimir-cabaj": {
+   "name": "Krešimir Čabaj",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 12723,
+    "expenses_to": "2025-12-29",
+    "total_min": 197097,
+    "total_max": 232725,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1542-marin-corva": {
+   "name": "Marin Corva",
+   "first_day_as_mp": "2026-06-25",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2026-06-25",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 184,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 34929,
+    "pay_cost_max": 41915,
+    "allowance_calculated": 1196,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 36125,
+    "total_max": 43111,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 4.5,
+    "rule": "3 mj. 100 % + 3 mj. 50 %",
+    "max_gross_min": 22462,
+    "max_gross_max": 26955,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "955-pero-cosic": {
+   "name": "Pero Ćosić",
+   "first_day_as_mp": "2015-12-28",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2015-12-28",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 4016,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 605267,
+    "pay_cost_max": 726320,
+    "allowance_calculated": 26268,
+    "expenses_published": 38457,
+    "expenses_to": "2025-12-29",
+    "total_min": 669992,
+    "total_max": 791045,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1381-anita-curis-krok": {
+   "name": "Anita Curiš Krok",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 3606,
+    "expenses_to": "2025-12-29",
+    "total_min": 187980,
+    "total_max": 223608,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1392-ivan-dabo": {
+   "name": "Ivan Dabo",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 3891,
+    "expenses_to": "2025-12-29",
+    "total_min": 188265,
+    "total_max": 223893,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1384-josip-dabro": {
+   "name": "Josip Dabro",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 698,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 133478,
+    "pay_cost_max": 160174,
+    "allowance_calculated": 4573,
+    "expenses_published": 13044,
+    "expenses_to": "2025-12-29",
+    "total_min": 151095,
+    "total_max": 177791,
+    "expense_reports_without_this_mp": [
+     "16.5. – 27.12.2024."
+    ],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "861-josip-akic": {
+   "name": "Josip Đakić",
+   "first_day_as_mp": "2003-12-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 5483,
+    "days_in_seat_not_counted_2000_2011": 2922,
+    "pay_cost_min": 803681,
+    "pay_cost_max": 964417,
+    "allowance_calculated": 35864,
+    "expenses_published": 125044,
+    "expenses_to": "2025-12-29",
+    "total_min": 964589,
+    "total_max": 1125325,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "possible_old_rules"
+   }
+  },
+  "927-ante-deur": {
+   "name": "Ante Deur",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 346834,
+    "pay_cost_max": 416201,
+    "allowance_calculated": 15356,
+    "expenses_published": 564,
+    "expenses_to": "2025-12-29",
+    "total_min": 362754,
+    "total_max": 432121,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1383-dalibor-domitrovic": {
+   "name": "Dalibor Domitrović",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 15723,
+    "expenses_to": "2025-12-29",
+    "total_min": 200097,
+    "total_max": 235725,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1385-irena-dragic": {
+   "name": "Irena Dragić",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 15848,
+    "expenses_to": "2025-12-29",
+    "total_min": 200222,
+    "total_max": 235850,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1234-sasa-ujic": {
+   "name": "Saša Đujić",
+   "first_day_as_mp": "2011-12-23",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-23",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3830,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 511219,
+    "pay_cost_max": 613463,
+    "allowance_calculated": 25048,
+    "expenses_published": 130508,
+    "expenses_to": "2025-12-29",
+    "total_min": 666775,
+    "total_max": 769019,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "871-mato-frankovic": {
+   "name": "Mato Franković",
+   "first_day_as_mp": "2016-10-14",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2016-10-14",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2586,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 348359,
+    "pay_cost_max": 418031,
+    "allowance_calculated": 16919,
+    "expenses_published": 64881,
+    "expenses_to": "2025-12-29",
+    "total_min": 430159,
+    "total_max": 499831,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1393-veselko-gabricevic": {
+   "name": "Veselko Gabričević",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 192606,
+    "pay_cost_max": 231128,
+    "allowance_calculated": 6236,
+    "expenses_published": 19536,
+    "expenses_to": "2025-12-29",
+    "total_min": 218378,
+    "total_max": 256900,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "919-sabina-glasovac": {
+   "name": "Sabina Glasovac",
+   "first_day_as_mp": "2015-12-28",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2015-12-28",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 4016,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 626701,
+    "pay_cost_max": 752041,
+    "allowance_calculated": 26268,
+    "expenses_published": 79317,
+    "expenses_to": "2025-12-29",
+    "total_min": 732286,
+    "total_max": 857626,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 60866,
+    "max_gross_max": 73039,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1394-zeljko-glavic": {
+   "name": "Željko Glavić",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 16579,
+    "expenses_to": "2025-12-29",
+    "total_min": 200953,
+    "total_max": 236581,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1141-zoran-gregurovic": {
+   "name": "Zoran Gregurović",
+   "first_day_as_mp": "2023-06-07",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2023-06-07",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 1298,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 213906,
+    "pay_cost_max": 256687,
+    "allowance_calculated": 8483,
+    "expenses_published": 1294,
+    "expenses_to": "2025-12-29",
+    "total_min": 223683,
+    "total_max": 266464,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "862-nikola-grmoja": {
+   "name": "Nikola Grmoja",
+   "first_day_as_mp": "2016-10-14",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2016-10-14",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3725,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 534736,
+    "pay_cost_max": 682887,
+    "allowance_calculated": 24367,
+    "expenses_published": 86154,
+    "expenses_to": "2025-12-29",
+    "total_min": 645257,
+    "total_max": 793408,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "971-sinisa-hajdas-doncic": {
+   "name": "Siniša Hajdaš Dončić",
+   "first_day_as_mp": "2016-01-30",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2016-01-30",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3983,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 575516,
+    "pay_cost_max": 731163,
+    "allowance_calculated": 26056,
+    "expenses_published": 2745,
+    "expenses_to": "2025-12-29",
+    "total_min": 604317,
+    "total_max": 759964,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1420-mislav-herman": {
+   "name": "Mislav Herman",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 192606,
+    "pay_cost_max": 231128,
+    "allowance_calculated": 6236,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 198842,
+    "total_max": 237364,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1373-armin-hodzic": {
+   "name": "Armin Hodžić",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 182598,
+    "pay_cost_max": 219117,
+    "allowance_calculated": 6236,
+    "expenses_published": 952,
+    "expenses_to": "2025-12-29",
+    "total_min": 189786,
+    "total_max": 226305,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 60866,
+    "max_gross_max": 73039,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "916-dario-hrebak": {
+   "name": "Dario Hrebak",
+   "first_day_as_mp": "2015-12-28",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2015-12-28",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2639,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 353784,
+    "pay_cost_max": 424540,
+    "allowance_calculated": 17257,
+    "expenses_published": 27222,
+    "expenses_to": "2025-12-29",
+    "total_min": 398263,
+    "total_max": 469019,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1396-kristina-ikic-banicek": {
+   "name": "Kristina Ikić-Baniček",
+   "first_day_as_mp": "2015-12-28",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2015-12-28",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 987,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 220227,
+    "pay_cost_max": 264272,
+    "allowance_calculated": 6448,
+    "expenses_published": 10526,
+    "expenses_to": "2025-12-29",
+    "total_min": 237201,
+    "total_max": 281246,
+    "expense_reports_without_this_mp": [
+     "28.12.2015. – 8.7.2016."
+    ],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "918-misel-jaksic": {
+   "name": "Mišel Jakšić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 391837,
+    "pay_cost_max": 470205,
+    "allowance_calculated": 15356,
+    "expenses_published": 25592,
+    "expenses_to": "2025-12-29",
+    "total_min": 432785,
+    "total_max": 511153,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 60866,
+    "max_gross_max": 73039,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "938-gordan-jandrokovic": {
+   "name": "Gordan Jandroković",
+   "first_day_as_mp": "2003-12-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 5482,
+    "days_in_seat_not_counted_2000_2011": 1481,
+    "pay_cost_min": 913369,
+    "pay_cost_max": 1096043,
+    "allowance_calculated": 35857,
+    "expenses_published": 85106,
+    "expenses_to": "2025-12-29",
+    "total_min": 1034332,
+    "total_max": 1217006,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 67003,
+    "max_gross_max": 80404,
+    "special_pension": "possible_old_rules"
+   }
+  },
+  "958-robert-jankovics": {
+   "name": "Robert Jankovics",
+   "first_day_as_mp": "2016-10-14",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2016-10-14",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3725,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 542287,
+    "pay_cost_max": 650744,
+    "allowance_calculated": 24367,
+    "expenses_published": 109166,
+    "expenses_to": "2025-12-29",
+    "total_min": 675820,
+    "total_max": 784277,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "849-dragana-jeckov": {
+   "name": "Dragana Jeckov",
+   "first_day_as_mp": "2017-06-30",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2017-06-30",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3466,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 454513,
+    "pay_cost_max": 545415,
+    "allowance_calculated": 22666,
+    "expenses_published": 107762,
+    "expenses_to": "2025-12-29",
+    "total_min": 584941,
+    "total_max": 675843,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1358-ljubica-jembrih": {
+   "name": "Ljubica Jembrih",
+   "first_day_as_mp": "2024-01-15",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-01-15",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 1076,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 190920,
+    "pay_cost_max": 229103,
+    "allowance_calculated": 7039,
+    "expenses_published": 4287,
+    "expenses_to": "2025-12-29",
+    "total_min": 202246,
+    "total_max": 240429,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1386-tomislav-josic": {
+   "name": "Tomislav Josić",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 188621,
+    "pay_cost_max": 226345,
+    "allowance_calculated": 6236,
+    "expenses_published": 1023,
+    "expenses_to": "2025-12-29",
+    "total_min": 195880,
+    "total_max": 233604,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1369-josip-jurcevic": {
+   "name": "Josip Jurčević",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 183762,
+    "pay_cost_max": 220514,
+    "allowance_calculated": 6236,
+    "expenses_published": 221,
+    "expenses_to": "2025-12-29",
+    "total_min": 190219,
+    "total_max": 226971,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "986-branka-juricev-martincev": {
+   "name": "Branka Juričev-Martinčev",
+   "first_day_as_mp": "2011-12-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 5192,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 692558,
+    "pay_cost_max": 831069,
+    "allowance_calculated": 33963,
+    "expenses_published": 124216,
+    "expenses_to": "2025-12-29",
+    "total_min": 850737,
+    "total_max": 989248,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "872-veljko-kajtazi": {
+   "name": "Veljko Kajtazi",
+   "first_day_as_mp": "2011-12-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 5483,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 696931,
+    "pay_cost_max": 836317,
+    "allowance_calculated": 35864,
+    "expenses_published": 20626,
+    "expenses_to": "2025-12-29",
+    "total_min": 753421,
+    "total_max": 892807,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1395-goran-kaniski": {
+   "name": "Goran Kaniški",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 196,
+    "expenses_to": "2025-12-29",
+    "total_min": 184570,
+    "total_max": 220198,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "944-krunoslav-katicic": {
+   "name": "Krunoslav Katičić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 373980,
+    "pay_cost_max": 448776,
+    "allowance_calculated": 15356,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 389336,
+    "total_max": 464132,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1001-ivana-kekin": {
+   "name": "Ivana Kekin",
+   "first_day_as_mp": "2021-09-15",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2021-09-15",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 1928,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 318320,
+    "pay_cost_max": 381984,
+    "allowance_calculated": 12611,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 330931,
+    "total_max": 394595,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "880-tomislav-klaric": {
+   "name": "Tomislav Klarić",
+   "first_day_as_mp": "2013-07-01",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2013-07-01",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 4635,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 583069,
+    "pay_cost_max": 699682,
+    "allowance_calculated": 30315,
+    "expenses_published": 79646,
+    "expenses_to": "2025-12-29",
+    "total_min": 693030,
+    "total_max": 809643,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "899-darko-klasic": {
+   "name": "Darko Klasić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 323335,
+    "pay_cost_max": 434650,
+    "allowance_calculated": 15356,
+    "expenses_published": 1004,
+    "expenses_to": "2025-12-29",
+    "total_min": 339695,
+    "total_max": 451010,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "883-anton-kliman": {
+   "name": "Anton Kliman",
+   "first_day_as_mp": "2015-12-28",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2015-12-28",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3737,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 494775,
+    "pay_cost_max": 593730,
+    "allowance_calculated": 24444,
+    "expenses_published": 105289,
+    "expenses_to": "2025-12-29",
+    "total_min": 624508,
+    "total_max": 723463,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "877-ljubomir-kolarek": {
+   "name": "Ljubomir Kolarek",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 1747,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 260730,
+    "pay_cost_max": 312876,
+    "allowance_calculated": 11424,
+    "expenses_published": 14471,
+    "expenses_to": "2025-12-29",
+    "total_min": 286625,
+    "total_max": 338771,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1397-branko-kolaric": {
+   "name": "Branko Kolarić",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 191180,
+    "pay_cost_max": 229416,
+    "allowance_calculated": 6236,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 197416,
+    "total_max": 235652,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1523-zlatko-komadina": {
+   "name": "Zlatko Komadina",
+   "first_day_as_mp": "2012-04-13",
+   "older_service": "6. saziv (2008. – 2011.), mandat u mirovanju",
+   "since_first_day": {
+    "counted_from": "2012-04-13",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 976,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 189662,
+    "pay_cost_max": 227594,
+    "allowance_calculated": 6379,
+    "expenses_published": 16584,
+    "expenses_to": "2025-12-29",
+    "total_min": 212625,
+    "total_max": 250557,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "possible_old_rules"
+   }
+  },
+  "1004-magdalena-komes": {
+   "name": "Magdalena Komes",
+   "first_day_as_mp": "2022-04-29",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2022-04-29",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 1702,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 255958,
+    "pay_cost_max": 307150,
+    "allowance_calculated": 11124,
+    "expenses_published": 3618,
+    "expenses_to": "2025-12-29",
+    "total_min": 270700,
+    "total_max": 321892,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1529-martin-kordic": {
+   "name": "Martin Kordić",
+   "first_day_as_mp": "2025-11-21",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2025-11-21",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 400,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 76411,
+    "pay_cost_max": 91694,
+    "allowance_calculated": 2616,
+    "expenses_published": 693,
+    "expenses_to": "2025-12-29",
+    "total_min": 79720,
+    "total_max": 95003,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1519-denis-kralj": {
+   "name": "Denis Kralj",
+   "first_day_as_mp": "2025-06-06",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2025-06-06",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 568,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 108395,
+    "pay_cost_max": 130074,
+    "allowance_calculated": 3711,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 112106,
+    "total_max": 133785,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1398-marko-kricka": {
+   "name": "Marko Krička",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 131,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 23241,
+    "pay_cost_max": 27889,
+    "allowance_calculated": 854,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 24095,
+    "total_max": 28743,
+    "expense_reports_without_this_mp": [
+     "16.5. – 27.12.2024."
+    ],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 4.5,
+    "rule": "3 mj. 100 % + 3 mj. 50 %",
+    "max_gross_min": 24295,
+    "max_gross_max": 29154,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1400-sandra-krpan": {
+   "name": "Sandra Krpan",
+   "first_day_as_mp": "2015-12-28",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2015-12-28",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 1245,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 223055,
+    "pay_cost_max": 267666,
+    "allowance_calculated": 8137,
+    "expenses_published": 22357,
+    "expenses_to": "2025-12-29",
+    "total_min": 253549,
+    "total_max": 298160,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1399-miso-krsticevic": {
+   "name": "Mišo Krstičević",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 216832,
+    "pay_cost_max": 260199,
+    "allowance_calculated": 6236,
+    "expenses_published": 15803,
+    "expenses_to": "2025-12-29",
+    "total_min": 238871,
+    "total_max": 282238,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1005-andro-krstulovic-opara": {
+   "name": "Andro Krstulović Opara",
+   "first_day_as_mp": "1990-05-30",
+   "older_service": "Vijeće udruženog rada Sabora (1990. – 1992.)",
+   "since_first_day": {
+    "counted_from": "2016-10-14",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2171,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 349138,
+    "pay_cost_max": 418966,
+    "allowance_calculated": 14207,
+    "expenses_published": 87923,
+    "expenses_to": "2025-12-29",
+    "total_min": 451268,
+    "total_max": 521096,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": true
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "possible_old_rules"
+   }
+  },
+  "928-ante-kujundzic": {
+   "name": "Ante Kujundžić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 323335,
+    "pay_cost_max": 388002,
+    "allowance_calculated": 15356,
+    "expenses_published": 70675,
+    "expenses_to": "2025-12-29",
+    "total_min": 409366,
+    "total_max": 474033,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1387-ivica-kukavica": {
+   "name": "Ivica Kukavica",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 260413,
+    "allowance_calculated": 6236,
+    "expenses_published": 26787,
+    "expenses_to": "2025-12-29",
+    "total_min": 211161,
+    "total_max": 293436,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1249-zeljko-lackovic": {
+   "name": "Željko Lacković",
+   "first_day_as_mp": "2016-10-14",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2016-10-14",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2331,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 348201,
+    "pay_cost_max": 447126,
+    "allowance_calculated": 15247,
+    "expenses_published": 13983,
+    "expenses_to": "2025-12-29",
+    "total_min": 377431,
+    "total_max": 476356,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "920-boris-lalovac": {
+   "name": "Boris Lalovac",
+   "first_day_as_mp": "2016-01-30",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2016-01-30",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3983,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 555316,
+    "pay_cost_max": 666379,
+    "allowance_calculated": 26056,
+    "expenses_published": 6802,
+    "expenses_to": "2025-12-29",
+    "total_min": 588174,
+    "total_max": 699237,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1388-dubravka-lipovac-pehar": {
+   "name": "Dubravka Lipovac Pehar",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 210158,
+    "pay_cost_max": 252190,
+    "allowance_calculated": 6236,
+    "expenses_published": 21779,
+    "expenses_to": "2025-12-29",
+    "total_min": 238173,
+    "total_max": 280205,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1416-marija-lugaric": {
+   "name": "Marija Lugarić",
+   "first_day_as_mp": "2002-04-11",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2122,
+    "days_in_seat_not_counted_2000_2011": 3542,
+    "pay_cost_min": 349477,
+    "pay_cost_max": 419373,
+    "allowance_calculated": 13879,
+    "expenses_published": 18628,
+    "expenses_to": "2025-12-29",
+    "total_min": 381984,
+    "total_max": 451880,
+    "expense_reports_without_this_mp": [
+     "2012."
+    ],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "possible_old_rules"
+   }
+  },
+  "977-ljubica-lukacic": {
+   "name": "Ljubica Lukačić",
+   "first_day_as_mp": "2016-10-19",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2016-10-19",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3720,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 466786,
+    "pay_cost_max": 560143,
+    "allowance_calculated": 24335,
+    "expenses_published": 3113,
+    "expenses_to": "2025-12-29",
+    "total_min": 494234,
+    "total_max": 587591,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1401-sanda-livia-maduna": {
+   "name": "Sanda Livia Maduna",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 25701,
+    "expenses_to": "2025-12-29",
+    "total_min": 210075,
+    "total_max": 245703,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1012-ivan-malenica": {
+   "name": "Ivan Malenica",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 217011,
+    "pay_cost_max": 260413,
+    "allowance_calculated": 6236,
+    "expenses_published": 19252,
+    "expenses_to": "2025-12-29",
+    "total_min": 242499,
+    "total_max": 285901,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "949-marin-mandaric": {
+   "name": "Marin Mandarić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 323335,
+    "pay_cost_max": 388002,
+    "allowance_calculated": 15356,
+    "expenses_published": 57408,
+    "expenses_to": "2025-12-29",
+    "total_min": 396099,
+    "total_max": 460766,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1402-damir-mandic": {
+   "name": "Damir Mandić",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 1670,
+    "expenses_to": "2025-12-29",
+    "total_min": 186044,
+    "total_max": 221672,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1407-ivana-markovic": {
+   "name": "Ivana Marković",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 192606,
+    "pay_cost_max": 231128,
+    "allowance_calculated": 6236,
+    "expenses_published": 26379,
+    "expenses_to": "2025-12-29",
+    "total_min": 225221,
+    "total_max": 263743,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1406-miroslav-markovic": {
+   "name": "Miroslav Marković",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178306,
+    "pay_cost_max": 213968,
+    "allowance_calculated": 6236,
+    "expenses_published": 11675,
+    "expenses_to": "2025-12-29",
+    "total_min": 196217,
+    "total_max": 231879,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1367-ivan-matic": {
+   "name": "Ivan Matić",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 222,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 39066,
+    "pay_cost_max": 46879,
+    "allowance_calculated": 1445,
+    "expenses_published": 1123,
+    "expenses_to": "2025-12-29",
+    "total_min": 41634,
+    "total_max": 49447,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 4.5,
+    "rule": "3 mj. 100 % + 3 mj. 50 %",
+    "max_gross_min": 22462,
+    "max_gross_max": 26955,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "992-nikola-mazar": {
+   "name": "Nikola Mažar",
+   "first_day_as_mp": "2021-01-21",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2021-01-21",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2165,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 318887,
+    "pay_cost_max": 382664,
+    "allowance_calculated": 14168,
+    "expenses_published": 64888,
+    "expenses_to": "2025-12-29",
+    "total_min": 397943,
+    "total_max": 461720,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1492-ivica-mesic": {
+   "name": "Ivica Mesić",
+   "first_day_as_mp": "2024-07-12",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-07-12",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 897,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 200537,
+    "pay_cost_max": 240645,
+    "allowance_calculated": 5864,
+    "expenses_published": 3156,
+    "expenses_to": "2025-12-29",
+    "total_min": 209557,
+    "total_max": 249665,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1403-dalibor-milan": {
+   "name": "Dalibor Milan",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 24080,
+    "expenses_to": "2025-12-29",
+    "total_min": 208454,
+    "total_max": 244082,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "866-marin-miletic": {
+   "name": "Marin Miletić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 337804,
+    "pay_cost_max": 405364,
+    "allowance_calculated": 15356,
+    "expenses_published": 28577,
+    "expenses_to": "2025-12-29",
+    "total_min": 381737,
+    "total_max": 449297,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1408-mario-milinkovic": {
+   "name": "Mario Milinković",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 188621,
+    "pay_cost_max": 226345,
+    "allowance_calculated": 6236,
+    "expenses_published": 22095,
+    "expenses_to": "2025-12-29",
+    "total_min": 216952,
+    "total_max": 254676,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1534-anteo-milos": {
+   "name": "Anteo Milos",
+   "first_day_as_mp": "2026-01-29",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2026-01-29",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 331,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 63405,
+    "pay_cost_max": 76086,
+    "allowance_calculated": 2171,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 65576,
+    "total_max": 78257,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 4.5,
+    "rule": "3 mj. 100 % + 3 mj. 50 %",
+    "max_gross_min": 22462,
+    "max_gross_max": 26955,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1065-jelena-milos": {
+   "name": "Jelena Miloš",
+   "first_day_as_mp": "2022-09-23",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2022-09-23",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 1555,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 279437,
+    "pay_cost_max": 335325,
+    "allowance_calculated": 10169,
+    "expenses_published": 7578,
+    "expenses_to": "2025-12-29",
+    "total_min": 297184,
+    "total_max": 353072,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1497-predrag-misic": {
+   "name": "Predrag Mišić",
+   "first_day_as_mp": "2024-09-20",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-09-20",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 827,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 158019,
+    "pay_cost_max": 189622,
+    "allowance_calculated": 5410,
+    "expenses_published": 8082,
+    "expenses_to": "2025-12-29",
+    "total_min": 171511,
+    "total_max": 203114,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "912-stipo-mlinaric": {
+   "name": "Stipo Mlinarić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 362029,
+    "pay_cost_max": 434435,
+    "allowance_calculated": 15356,
+    "expenses_published": 526,
+    "expenses_to": "2025-12-29",
+    "total_min": 377911,
+    "total_max": 450317,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1520-matej-mostarac": {
+   "name": "Matej Mostarac",
+   "first_day_as_mp": "2025-06-06",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2025-06-06",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 568,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 108395,
+    "pay_cost_max": 130074,
+    "allowance_calculated": 3711,
+    "expenses_published": 1941,
+    "expenses_to": "2025-12-29",
+    "total_min": 114047,
+    "total_max": 135726,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "911-anka-mrak-taritas": {
+   "name": "Anka Mrak-Taritaš",
+   "first_day_as_mp": "2016-01-30",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2016-01-30",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3983,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 520311,
+    "pay_cost_max": 624373,
+    "allowance_calculated": 26056,
+    "expenses_published": 1607,
+    "expenses_to": "2025-12-29",
+    "total_min": 547974,
+    "total_max": 652036,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1365-dubravka-novak": {
+   "name": "Dubravka Novak",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 4820,
+    "expenses_to": "2025-12-29",
+    "total_min": 189194,
+    "total_max": 224822,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "905-dalija-oreskovic": {
+   "name": "Dalija Orešković",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 323335,
+    "pay_cost_max": 388002,
+    "allowance_calculated": 15356,
+    "expenses_published": 1149,
+    "expenses_to": "2025-12-29",
+    "total_min": 339840,
+    "total_max": 404507,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1258-ranko-ostojic": {
+   "name": "Ranko Ostojić",
+   "first_day_as_mp": "2008-01-11",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2590,
+    "days_in_seat_not_counted_2000_2011": 1441,
+    "pay_cost_min": 424670,
+    "pay_cost_max": 509604,
+    "allowance_calculated": 16943,
+    "expenses_published": 64141,
+    "expenses_to": "2025-12-29",
+    "total_min": 505754,
+    "total_max": 590688,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "possible_old_rules"
+   }
+  },
+  "1404-josip-ostrogovic": {
+   "name": "Josip Ostrogović",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 17241,
+    "expenses_to": "2025-12-29",
+    "total_min": 201615,
+    "total_max": 237243,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1366-dalibor-paus": {
+   "name": "Dalibor Paus",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 22149,
+    "expenses_to": "2025-12-29",
+    "total_min": 206523,
+    "total_max": 242151,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "966-marko-pavic": {
+   "name": "Marko Pavić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 355313,
+    "pay_cost_max": 426375,
+    "allowance_calculated": 15356,
+    "expenses_published": 82712,
+    "expenses_to": "2025-12-29",
+    "total_min": 453381,
+    "total_max": 524443,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "939-ivan-penava": {
+   "name": "Ivan Penava",
+   "first_day_as_mp": "2016-10-14",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2016-10-14",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2354,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 417981,
+    "pay_cost_max": 501577,
+    "allowance_calculated": 15395,
+    "expenses_published": 44379,
+    "expenses_to": "2025-12-29",
+    "total_min": 477755,
+    "total_max": 561351,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1370-igor-peternel": {
+   "name": "Igor Peternel",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 187564,
+    "pay_cost_max": 260413,
+    "allowance_calculated": 6236,
+    "expenses_published": 3522,
+    "expenses_to": "2025-12-29",
+    "total_min": 197322,
+    "total_max": 270171,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "878-marijana-petir": {
+   "name": "Marijana Petir",
+   "first_day_as_mp": "2002-01-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 2146,
+    "pay_cost_min": 393513,
+    "pay_cost_max": 472216,
+    "allowance_calculated": 15356,
+    "expenses_published": 51112,
+    "expenses_to": "2025-12-29",
+    "total_min": 459981,
+    "total_max": 538684,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "possible_old_rules"
+   }
+  },
+  "931-bozo-petrov": {
+   "name": "Božo Petrov",
+   "first_day_as_mp": "2015-12-28",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2015-12-28",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3750,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 521867,
+    "pay_cost_max": 664262,
+    "allowance_calculated": 24528,
+    "expenses_published": 123918,
+    "expenses_to": "2025-12-29",
+    "total_min": 670313,
+    "total_max": 812708,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1000-marin-piletic": {
+   "name": "Marin Piletić",
+   "first_day_as_mp": "2021-06-18",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2021-06-18",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 616,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 90095,
+    "pay_cost_max": 108114,
+    "allowance_calculated": 4024,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 94119,
+    "total_max": 112138,
+    "expense_reports_without_this_mp": [
+     "2022."
+    ],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 4.5,
+    "rule": "3 mj. 100 % + 3 mj. 50 %",
+    "max_gross_min": 22462,
+    "max_gross_max": 26955,
+    "special_pension": "none_general_rules",
+    "earlier_service_note": "Aktualno razdoblje kraće od godine dana, ukupno dulje; nejasno koje se pravilo primjenjuje (4,5 ili 9 plaća)."
+   }
+  },
+  "1409-boris-pilizota": {
+   "name": "Boris Piližota",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 186482,
+    "pay_cost_max": 260413,
+    "allowance_calculated": 6236,
+    "expenses_published": 24661,
+    "expenses_to": "2025-12-29",
+    "total_min": 217379,
+    "total_max": 291310,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1374-drazenka-polovic": {
+   "name": "Draženka Polović",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 13003,
+    "expenses_to": "2025-12-29",
+    "total_min": 197377,
+    "total_max": 233005,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "948-marijana-puljak": {
+   "name": "Marijana Puljak",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 323335,
+    "pay_cost_max": 434650,
+    "allowance_calculated": 15356,
+    "expenses_published": 40879,
+    "expenses_to": "2025-12-29",
+    "total_min": 379570,
+    "total_max": 490885,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "945-milorad-pupovac": {
+   "name": "Milorad Pupovac",
+   "first_day_as_mp": "1995-11-28",
+   "older_service": "3. saziv (1995. – 2000.)",
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 5483,
+    "days_in_seat_not_counted_2000_2011": 2922,
+    "pay_cost_min": 798764,
+    "pay_cost_max": 958517,
+    "allowance_calculated": 35864,
+    "expenses_published": 21282,
+    "expenses_to": "2025-12-29",
+    "total_min": 855910,
+    "total_max": 1015663,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": true
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "possible_old_rules"
+   }
+  },
+  "1413-dario-pusic": {
+   "name": "Dario Pušić",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 28149,
+    "expenses_to": "2025-12-29",
+    "total_min": 212523,
+    "total_max": 248151,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1410-ana-puz-kukuljan": {
+   "name": "Ana Puž Kukuljan",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 20668,
+    "expenses_to": "2025-12-29",
+    "total_min": 205042,
+    "total_max": 240670,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1417-ivan-racan": {
+   "name": "Ivan Račan",
+   "first_day_as_mp": "2011-12-23",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-23",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2420,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 361974,
+    "pay_cost_max": 434369,
+    "allowance_calculated": 15825,
+    "expenses_published": 52663,
+    "expenses_to": "2025-12-29",
+    "total_min": 430462,
+    "total_max": 502857,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "887-ivan-radic": {
+   "name": "Ivan Radić",
+   "first_day_as_mp": "2015-12-28",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2015-12-28",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2388,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 330256,
+    "pay_cost_max": 396308,
+    "allowance_calculated": 15608,
+    "expenses_published": 41281,
+    "expenses_to": "2025-12-29",
+    "total_min": 387145,
+    "total_max": 453197,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1380-dusica-radojcic": {
+   "name": "Dušica Radojčić",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 216832,
+    "pay_cost_max": 260199,
+    "allowance_calculated": 6236,
+    "expenses_published": 18965,
+    "expenses_to": "2025-12-29",
+    "total_min": 242033,
+    "total_max": 285400,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "961-sanja-radolovic": {
+   "name": "Sanja Radolović",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 369538,
+    "pay_cost_max": 443446,
+    "allowance_calculated": 15356,
+    "expenses_published": 29064,
+    "expenses_to": "2025-12-29",
+    "total_min": 413958,
+    "total_max": 487866,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "843-nino-raspudic": {
+   "name": "Nino Raspudić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 335107,
+    "pay_cost_max": 448776,
+    "allowance_calculated": 15356,
+    "expenses_published": 299,
+    "expenses_to": "2025-12-29",
+    "total_min": 350762,
+    "total_max": 464431,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "994-ursa-raukar-gamulin": {
+   "name": "Urša Raukar-Gamulin",
+   "first_day_as_mp": "2021-06-18",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2021-06-18",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2017,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 303287,
+    "pay_cost_max": 363944,
+    "allowance_calculated": 13188,
+    "expenses_published": 5166,
+    "expenses_to": "2025-12-29",
+    "total_min": 321641,
+    "total_max": 382298,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "984-zeljko-reiner": {
+   "name": "Željko Reiner",
+   "first_day_as_mp": "2011-12-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 5483,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 900398,
+    "pay_cost_max": 1080477,
+    "allowance_calculated": 35864,
+    "expenses_published": 37229,
+    "expenses_to": "2025-12-29",
+    "total_min": 973491,
+    "total_max": 1153570,
+    "expense_reports_without_this_mp": [
+     "2012."
+    ],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 60866,
+    "max_gross_max": 73039,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1411-tonci-restovic": {
+   "name": "Tonči Restović",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178205,
+    "pay_cost_max": 213846,
+    "allowance_calculated": 6236,
+    "expenses_published": 8200,
+    "expenses_to": "2025-12-29",
+    "total_min": 192641,
+    "total_max": 228282,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1494-anelka-salopek": {
+   "name": "Anđelka Salopek",
+   "first_day_as_mp": "2024-07-12",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-07-12",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 897,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": null,
+    "pay_cost_max": null,
+    "allowance_calculated": 5864,
+    "expenses_published": 13842,
+    "expenses_to": "2025-12-29",
+    "total_min": null,
+    "total_max": null,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": null,
+    "max_gross_max": null,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "925-ante-sanader": {
+   "name": "Ante Sanader",
+   "first_day_as_mp": "2013-06-19",
+   "older_service": "6. saziv (2008. – 2011.), mandat u mirovanju",
+   "since_first_day": {
+    "counted_from": "2013-06-19",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 4938,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 695099,
+    "pay_cost_max": 880766,
+    "allowance_calculated": 32295,
+    "expenses_published": 169036,
+    "expenses_to": "2025-12-29",
+    "total_min": 896430,
+    "total_max": 1082097,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "possible_old_rules"
+   }
+  },
+  "900-stipan-saslin": {
+   "name": "Stipan Šašlin",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 1976,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 256250,
+    "pay_cost_max": 307500,
+    "allowance_calculated": 12922,
+    "expenses_published": 54388,
+    "expenses_to": "2025-12-29",
+    "total_min": 323560,
+    "total_max": 374810,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "846-marija-selak-raspudic": {
+   "name": "Marija Selak Raspudić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 354819,
+    "pay_cost_max": 425783,
+    "allowance_calculated": 15356,
+    "expenses_published": 3469,
+    "expenses_to": "2025-12-29",
+    "total_min": 373644,
+    "total_max": 444608,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "851-anja-simpraga": {
+   "name": "Anja Šimpraga",
+   "first_day_as_mp": "2020-07-23",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-23",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 1599,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 250835,
+    "pay_cost_max": 347649,
+    "allowance_calculated": 10462,
+    "expenses_published": 36193,
+    "expenses_to": "2025-12-29",
+    "total_min": 297490,
+    "total_max": 394304,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1415-maksimilijan-simrak": {
+   "name": "Maksimilijan Šimrak",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 3104,
+    "expenses_to": "2025-12-29",
+    "total_min": 187478,
+    "total_max": 223106,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "936-darko-sobota": {
+   "name": "Darko Sobota",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 335107,
+    "pay_cost_max": 402129,
+    "allowance_calculated": 15356,
+    "expenses_published": 32229,
+    "expenses_to": "2025-12-29",
+    "total_min": 382692,
+    "total_max": 449714,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1412-tanja-sokolic": {
+   "name": "Tanja Sokolić",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 20,
+    "expenses_to": "2025-12-29",
+    "total_min": 184394,
+    "total_max": 220022,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "848-predrag-stromar": {
+   "name": "Predrag Štromar",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 393714,
+    "pay_cost_max": 472457,
+    "allowance_calculated": 15356,
+    "expenses_published": 27400,
+    "expenses_to": "2025-12-29",
+    "total_min": 436470,
+    "total_max": 515213,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1418-tomislav-suta": {
+   "name": "Tomislav Šuta",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 15315,
+    "expenses_to": "2025-12-29",
+    "total_min": 199689,
+    "total_max": 235317,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "842-miro-totgergeli": {
+   "name": "Miro Totgergeli",
+   "first_day_as_mp": "2016-01-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2016-01-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3991,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 524251,
+    "pay_cost_max": 629102,
+    "allowance_calculated": 26108,
+    "expenses_published": 36316,
+    "expenses_to": "2025-12-29",
+    "total_min": 586675,
+    "total_max": 691526,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "974-zvonimir-troskot": {
+   "name": "Zvonimir Troskot",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 333897,
+    "pay_cost_max": 400676,
+    "allowance_calculated": 15356,
+    "expenses_published": 50297,
+    "expenses_to": "2025-12-29",
+    "total_min": 399550,
+    "total_max": 466329,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1495-zeljko-turk": {
+   "name": "Željko Turk",
+   "first_day_as_mp": "2008-01-11",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 897,
+    "days_in_seat_not_counted_2000_2011": 1441,
+    "pay_cost_min": 171269,
+    "pay_cost_max": 205523,
+    "allowance_calculated": 5864,
+    "expenses_published": 2901,
+    "expenses_to": "2025-12-29",
+    "total_min": 180034,
+    "total_max": 214288,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "possible_old_rules"
+   }
+  },
+  "930-martina-vlasic-iljkic": {
+   "name": "Martina Vlašić Iljkić",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 337804,
+    "pay_cost_max": 405364,
+    "allowance_calculated": 15356,
+    "expenses_published": 53731,
+    "expenses_to": "2025-12-29",
+    "total_min": 406891,
+    "total_max": 474451,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1419-jasna-vojnic": {
+   "name": "Jasna Vojnić",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 23905,
+    "expenses_to": "2025-12-29",
+    "total_min": 208279,
+    "total_max": 243907,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1545-marija-vrhovski": {
+   "name": "Marija Vrhovski",
+   "first_day_as_mp": "2026-09-15",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2026-09-15",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 102,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 19422,
+    "pay_cost_max": 23306,
+    "allowance_calculated": 665,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 20087,
+    "total_max": 23971,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 4.5,
+    "rule": "3 mj. 100 % + 3 mj. 50 %",
+    "max_gross_min": 22462,
+    "max_gross_max": 26955,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "983-vesna-vucemilovic": {
+   "name": "Vesna Vučemilović",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2348,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 389242,
+    "pay_cost_max": 467090,
+    "allowance_calculated": 15356,
+    "expenses_published": 65580,
+    "expenses_to": "2025-12-29",
+    "total_min": 470178,
+    "total_max": 548026,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 54728,
+    "max_gross_max": 65674,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1414-mate-vukusic": {
+   "name": "Mate Vukušić",
+   "first_day_as_mp": "2024-05-16",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-05-16",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 954,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 178138,
+    "pay_cost_max": 213766,
+    "allowance_calculated": 6236,
+    "expenses_published": 17816,
+    "expenses_to": "2025-12-29",
+    "total_min": 202190,
+    "total_max": 237818,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1539-darko-vuletic": {
+   "name": "Darko Vuletić",
+   "first_day_as_mp": "2026-04-01",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2026-04-01",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 269,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 51212,
+    "pay_cost_max": 74864,
+    "allowance_calculated": 1753,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 52965,
+    "total_max": 76617,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 4.5,
+    "rule": "3 mj. 100 % + 3 mj. 50 %",
+    "max_gross_min": 27364,
+    "max_gross_max": 32837,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1521-tomislav-zadro": {
+   "name": "Tomislav Zadro",
+   "first_day_as_mp": "2025-06-06",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2025-06-06",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 568,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 108395,
+    "pay_cost_max": 130074,
+    "allowance_calculated": 3711,
+    "expenses_published": 199,
+    "expenses_to": "2025-12-29",
+    "total_min": 112305,
+    "total_max": 133984,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "865-hrvoje-zekanovic": {
+   "name": "Hrvoje Zekanović",
+   "first_day_as_mp": "2016-10-14",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2016-10-14",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 3725,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 482812,
+    "pay_cost_max": 579374,
+    "allowance_calculated": 24367,
+    "expenses_published": 127116,
+    "expenses_to": "2025-12-29",
+    "total_min": 634295,
+    "total_max": 730857,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1522-ivo-zelic": {
+   "name": "Ivo Zelić",
+   "first_day_as_mp": "2025-05-23",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2025-05-23",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 582,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 111053,
+    "pay_cost_max": 133263,
+    "allowance_calculated": 3802,
+    "expenses_published": 3366,
+    "expenses_to": "2025-12-29",
+    "total_min": 118221,
+    "total_max": 140431,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1493-marin-zivkovic": {
+   "name": "Marin Živković",
+   "first_day_as_mp": "2024-07-12",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2024-07-12",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 897,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 171269,
+    "pay_cost_max": 205523,
+    "allowance_calculated": 5864,
+    "expenses_published": 0,
+    "expenses_to": "2025-12-29",
+    "total_min": 177133,
+    "total_max": 211387,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "1240-mihael-zmajlovic": {
+   "name": "Mihael Zmajlović",
+   "first_day_as_mp": "2011-12-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2011-12-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2763,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 402360,
+    "pay_cost_max": 482832,
+    "allowance_calculated": 18076,
+    "expenses_published": 33942,
+    "expenses_to": "2025-12-29",
+    "total_min": 454378,
+    "total_max": 534850,
+    "expense_reports_without_this_mp": [],
+    "club_chair_dates_unconfirmed": false,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 44925,
+    "max_gross_max": 53910,
+    "special_pension": "none_general_rules"
+   }
+  },
+  "875-dario-zurovec": {
+   "name": "Dario Zurovec",
+   "first_day_as_mp": "2020-07-22",
+   "older_service": null,
+   "since_first_day": {
+    "counted_from": "2020-07-22",
+    "counted_to": "2026-12-25",
+    "days_in_seat_counted": 2157,
+    "days_in_seat_not_counted_2000_2011": 0,
+    "pay_cost_min": 305906,
+    "pay_cost_max": 399880,
+    "allowance_calculated": 14102,
+    "expenses_published": 964,
+    "expenses_to": "2025-12-29",
+    "total_min": 320972,
+    "total_max": 414946,
+    "expense_reports_without_this_mp": [
+     "22.7. – 18.12.2020."
+    ],
+    "club_chair_dates_unconfirmed": true,
+    "older_days_incomplete": false
+   },
+   "after_office": {
+    "pay_months_equivalent": 9,
+    "rule": "6 mj. 100 % + 6 mj. 50 %",
+    "max_gross_min": 48590,
+    "max_gross_max": 58308,
+    "special_pension": "none_general_rules"
+   }
+  }
+ }
+}

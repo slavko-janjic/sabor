@@ -150,7 +150,7 @@ Start at **Milestone 0, step 1**: confirm the Parladata HR API endpoint. Report 
 
 ## 10. How the data is built (current)
 
-The page loads only `data/site.json` (plus `mp_info`, `mp_cost` and `expenses_2025` when a profile opens). Never edit `site.json`; edit its inputs and run `node scripts/build.mjs`.
+The page loads only `data/site.json` (plus `mp_info`, `mp_cost`, `mp_lifetime` and `expenses_2025` when a profile opens). Never edit `site.json`; edit its inputs and run `node scripts/build.mjs`.
 
 1. `scripts/fetch.mjs`: raw votes → `data/<year>.json`
 2. `scripts/fetch-acts.mjs`: official act page and outcome per vote → `data/acts.json`
@@ -161,5 +161,6 @@ The weekly workflow runs all three. Hand-kept files:
 - `corrections.json`: checked fixes for duplicates, titles and proposers, each with a reason.
 - `clubs_map.json`: government or opposition per club.
 - `mp_cost.json`: method and limits in `mp_cost.README.md`.
+- `mp_lifetime.json`: cost since the first day and benefits after office, current MPs only; totals are estimates. Method and wording rules in `mp_lifetime.README.md`.
 
 A "za" vote is not always support: the Sabor often votes on a conclusion *not* to accept a proposal (`reversed: true`).

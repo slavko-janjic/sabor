@@ -467,6 +467,9 @@
   .cost-label { font-size: calc(0.9375rem * var(--font-scale)); font-weight: 600; }
   .cost-note { font-size: calc(0.75rem * var(--font-scale)); color: var(--gray-4); }
   .cost-value { font-family: var(--font-mono); font-size: calc(0.875rem * var(--font-scale)); font-weight: 700; text-align: right; }
+  .cost-text { font-size: calc(0.875rem * var(--font-scale)); line-height: 1.5; margin-top: 6px; max-width: 80ch; }
+  .cost-notes { margin: 14px 0 12px 18px; max-width: 90ch; font-size: calc(0.8125rem * var(--font-scale)); line-height: 1.5; color: var(--gray-4); }
+  .cost-notes li + li { margin-top: 4px; }
   .cost-total { background: var(--gray-1); padding-top: 18px; padding-bottom: 18px; flex-wrap: wrap; }
   .cost-total .cost-value { font-family: var(--font-display); font-size: calc(clamp(1.375rem, 4vw, 1.875rem) * var(--font-scale)); letter-spacing: -0.01em; }
   .cost-group { font-family: var(--font-mono); font-size: calc(0.6875rem * var(--font-scale)); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gray-4); padding: 14px 16px 0; }
@@ -1892,7 +1895,7 @@ function buildMpProfile(slug) {
   const t = r.za + r.protiv + r.suzdrzan + r.nije || 1;
   const seg = (k, val) => `<span class="seg-${k}" style="width:${val / t * 100}%"></span>`;
 
-  const cost = costOf(slug);
+  const cost = costOf(slug), life = lifetimeOf(slug);
   const info = profile.info?.by_mp[slug];
   // Gender-correct label picker (m / f / neutral fallback), from the scraped Rođen/Rođena.
   const gw = (m, f, neutral) => info && info.gender === 'm' ? m : info && info.gender === 'f' ? f : neutral;
@@ -1903,7 +1906,9 @@ function buildMpProfile(slug) {
     ['Glasanja', r.cast + ' / ' + r.seated],
     ['Jedinstvo s klubom', x.unity],
     ['S vladajućima', x.gov],
-    ['Trošak 2025.', cost?.y2025?.total_min != null ? range(cost.y2025.total_min, cost.y2025.total_max) : '—', 'mp-card-range'],
+    life?.since_first_day.total_min != null
+      ? [`Trošak od ${life.since_first_day.counted_from.slice(0, 4)}. (procjena)`, range(life.since_first_day.total_min, life.since_first_day.total_max), 'mp-card-range']
+      : ['Trošak 2025.', cost?.y2025?.total_min != null ? range(cost.y2025.total_min, cost.y2025.total_max) : '—', 'mp-card-range'],
     ...(cost?.monthly_now ? [['Bruto plaća mjesečno', range(cost.monthly_now.gross_min, cost.monthly_now.gross_max), 'mp-card-range']] : []),
   ];
   const dashboard = statCards(cards);
@@ -1950,7 +1955,7 @@ function buildMpProfile(slug) {
   const tabs = [
     ['', 'Pregled', overview],
     ['glasanja', 'Glasanja', recordShell('Sva glasanja')],
-    ...(cost ? [['trosak', 'Trošak', buildCost(slug, cost)]] : []),
+    ...(cost || life ? [['trosak', 'Trošak', buildLifetime(life) + buildCost(slug, cost) + buildAfterOffice(life)]] : []),
     ...(aboutSection ? [['osoba', aboutTitle, aboutSection]] : []),
   ];
   const tab = pickTab(tabs);
@@ -1985,11 +1990,62 @@ function genderRole(role, slug) {
 
 // What the MP cost in 2025: published work expenses + pay and allowance worked out from the rules.
 // Method and limits: data/mp_cost.README.md
+const costRow = (label, note, value, more = '') => `<div class="cost-row"><div><div class="cost-label">${label}</div><div class="cost-note">${note}</div>${more}</div><div class="cost-value">${value}</div></div>`;
+const sourceLink = (href, text) => `<a class="source-link" href="${esc(href)}" target="_blank" rel="noopener">${text} ↗</a>`;
+
+// Everything since the first day in the seat, 2011 at the earliest. Method and gaps: data/mp_lifetime.README.md
+function buildLifetime(life) {
+  if (!life) return '<p class="mp-subnote">Trošak od prvog dana u Saboru izračunan je samo za sadašnje zastupnike.</p>';
+  const c = life.since_first_day, src = profile.lifetime.sources, from = fmt(c.counted_from), num = n => n.toLocaleString('hr-HR');
+  const notes = [
+    c.total_min == null ? 'Ukupni iznos nije izračunat jer plaća nije poznata.'
+      : 'Ukupni iznos je procjena: objavljeni su samo troškovi rada. Izračun pokazuje što propisi predviđaju, a ne koliko je tko primio. Raspon ovisi o godinama staža, koje nisu objavljene.',
+    `Računaju se samo dani aktivnog mandata: ${num(c.days_in_seat_counted)}.`,
+    c.days_in_seat_not_counted_2000_2011 && `<strong>Nije uračunato:</strong> još ${plural(c.days_in_seat_not_counted_2000_2011, 'dan', 'dana')} mandata prije 22. 12. 2011. Od tada Sabor objavljuje troškove po zastupniku.`,
+    life.older_service && `<strong>${/mirovanju/.test(life.older_service) ? 'Raniji mandat' : 'Nije uračunato'}:</strong> ${esc(life.older_service)}.${c.older_days_incomplete ? ' Broj tih dana nije poznat.' : ''}`,
+    c.expense_reports_without_this_mp.length && `<strong>Nepoznato:</strong> u izvješću o troškovima za razdoblje ${esc(c.expense_reports_without_this_mp.join(', '))} nema ove osobe, iako je tada bila u Saboru. Stvarni trošak može biti veći.`,
+    'Troškovi rada još nisu objavljeni za 2026. ni za kraća razdoblja oko izbora 2016., 2020. i 2024.',
+    c.club_chair_dates_unconfirmed && 'Raspon je širi jer nije objavljeno od kada ova osoba vodi klub, a predsjednici klubova imaju veću plaću.',
+  ].filter(Boolean);
+  return `
+    <div class="section">
+      <h3 class="section-label">Trošak od ${from}</h3>
+      <div class="cost-table">
+        <div class="cost-row cost-total"><div><div class="cost-label">Ukupno, procjena</div><div class="cost-note">do ${fmt(c.counted_to)}</div></div><div class="cost-value">${c.total_min == null ? 'nije poznato' : range(c.total_min, c.total_max)}</div></div>
+        <h4 class="cost-group">Objavio Sabor</h4>
+        ${costRow('Troškovi rada', `do ${fmt(c.expenses_to)}`, c.counted_from > c.expenses_to ? 'još nije objavljeno' : !c.expenses_published && c.expense_reports_without_this_mp.length ? 'nije poznato' : eur(c.expenses_published))}
+        <h4 class="cost-group">Izračun prema propisima</h4>
+        ${costRow('Plaće s doprinosom poslodavca', c.pay_cost_min == null ? 'prima samo razliku plaće, a iznos nije objavljen' : 'prema osnovici i dužnosti u tom razdoblju', c.pay_cost_min == null ? 'nije poznato' : range(c.pay_cost_min, c.pay_cost_max))}
+        ${costRow('Zastupnički paušal', '199,10 € mjesečno', eur(c.allowance_calculated))}
+      </div>
+      <ul class="cost-notes">${notes.map(n => `<li>${n}</li>`).join('')}</ul>
+      <p class="mp-subnote cost-sources">Izvori: ${[['expense_archive', 'troškovi rada'], ['coefficients_law', 'koeficijenti'], ['pay_base_2009', 'osnovica 2009.'], ['pay_base_2013', '2013.'], ['pay_base_apr_2014', 'travanj 2014.'], ['pay_base_dec_2014', 'prosinac 2014.'], ['base_947_18', '2024.'], ['health_rate_2012', 'doprinos 2012.'], ['health_rate_2014', '2014.'], ['rates_2019', '2019.']].map(([k, t]) => sourceLink(src[k], t)).join(' ')}</p>
+    </div>`;
+}
+
+// What the rules offer after the mandate: a ceiling with its conditions, never a forecast.
+function buildAfterOffice(life) {
+  if (!life) return '';
+  const a = life.after_office, src = profile.lifetime.sources, old = a.special_pension === 'possible_old_rules';
+  const steps = a.pay_months_equivalent === 9 ? '6 mjeseci puna plaća, zatim 6 mjeseci pola' : '3 mjeseca puna plaća, zatim 3 mjeseca pola';
+  return `
+    <div class="section">
+      <h3 class="section-label">Nakon odlaska iz Sabora</h3>
+      <div class="cost-table">
+        ${costRow('Plaća nakon mandata', `najviše ${steps}, bruto`, a.max_gross_max == null ? 'nije poznato' : `do ${eur(a.max_gross_max)}`,
+          `<p class="cost-text">${a.max_gross_max == null ? 'Iznos se ne može izračunati jer ova osoba prima samo razliku plaće. ' : 'To je gornja granica, a ne prognoza. '}Isplata prestaje s novim plaćenim poslom ili stjecanjem uvjeta za mirovinu. Nemaju je oni koji daju ostavku, izgube mandat zbog zatvorske kazne, jesu ili su bili gradonačelnici ili načelnici (ili njihovi zamjenici) ili se vrate na prijašnji posao u javnoj službi.${a.earlier_service_note ? ' Nije jasno računa li se i raniji mandat, pa bi najviši iznos mogao biti i niži.' : ''}</p>`)}
+        ${costRow('Povratak na posao', '', '', '<p class="cost-text">Tko je prije mandata radio u javnoj službi, može se vratiti na taj posao bez natječaja.</p>')}
+        ${costRow('Mirovina', '', '', `<p class="cost-text">${old
+          ? 'Možda vrijede stariji, povoljniji propisi o saborskim mirovinama, jer je ova osoba bila u Saboru prije njihova ukidanja. Nije potvrđeno ispunjava li uvjete.'
+          : 'Prema općim propisima, kao i za druge građane. Posebne saborske mirovine ukinute su 2012.'}</p>`)}
+      </div>
+      <p class="mp-subnote cost-sources">Izvori: ${sourceLink(src.after_office_law, 'Zakon o pravima i dužnostima zastupnika')}${old ? ' ' + sourceLink(src.constitutional_court_2014, 'odluka Ustavnog suda') + ' ' + sourceLink(src.old_pension_rules_2000, 'stariji propisi o mirovinama') : ''}</p>
+    </div>`;
+}
+
 function buildCost(slug, cost) {
   if (!cost) return '';
   const y = cost.y2025, now = cost.monthly_now, src = profile.cost.sources;
-  const row = (label, note, value, more = '') => `<div class="cost-row"><div><div class="cost-label">${label}</div><div class="cost-note">${note}</div>${more}</div><div class="cost-value">${value}</div></div>`;
-  const link = (href, text) => `<a class="source-link" href="${esc(href)}" target="_blank" rel="noopener">${text} ↗</a>`;
   let table = '';
   if (y) {
     const chips = Object.entries(profile.expenses?.by_mp[cost.expenses_key ?? slug]?.breakdown ?? {}).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1])
@@ -1998,10 +2054,10 @@ function buildCost(slug, cost) {
     table = `<div class="cost-table">
         ${y.total_min != null ? `<div class="cost-row cost-total"><div class="cost-label">Ukupno${part}</div><div class="cost-value">${range(y.total_min, y.total_max)}</div></div>` : ''}
         <h4 class="cost-group">Objavio Sabor</h4>
-        ${row('Troškovi rada', 'od 1. siječnja do 29. prosinca', y.expenses_published == null ? 'nije objavljeno' : eur(y.expenses_published), chips && `<div class="exp-breakdown">${chips}</div>`)}
+        ${costRow('Troškovi rada', 'od 1. siječnja do 29. prosinca', y.expenses_published == null ? 'nije objavljeno' : eur(y.expenses_published), chips && `<div class="exp-breakdown">${chips}</div>`)}
         <h4 class="cost-group">Izračun prema propisima</h4>
-        ${row('Plaća s doprinosom poslodavca', 'raspon ovisi o godinama staža', y.pay_cost_min == null ? 'nije poznato' : range(y.pay_cost_min, y.pay_cost_max))}
-        ${row('Zastupnički paušal', '199,10 € mjesečno', y.allowance_calculated == null ? 'nije poznato' : eur(y.allowance_calculated))}
+        ${costRow('Plaća s doprinosom poslodavca', 'raspon ovisi o godinama staža', y.pay_cost_min == null ? 'nije poznato' : range(y.pay_cost_min, y.pay_cost_max))}
+        ${costRow('Zastupnički paušal', '199,10 € mjesečno', y.allowance_calculated == null ? 'nije poznato' : eur(y.allowance_calculated))}
       </div>`;
   }
   return `
@@ -2011,7 +2067,7 @@ function buildCost(slug, cost) {
       ${cost.gap ? `<p class="mp-subnote">${esc(cost.gap)}</p>` : ''}
       ${y && y.pay_cost_min != null ? `<p class="mp-subnote">Izračun pokazuje što propisi predviđaju, a ne koliko je tko primio. Raspon ovisi o godinama staža, koje nisu objavljene: plaća raste do 20%.${cost.club_chair_2025_unconfirmed ? ' Raspon je širi jer nije poznato od kada ova osoba vodi klub.' : ''}</p>` : ''}
       ${now ? `<p class="mp-subnote">Plaća za sadašnju dužnost (${esc(genderRole(now.role, slug))}): <strong>${range(now.gross_min, now.gross_max)}</strong> bruto mjesečno.</p>` : ''}
-      <p class="mp-subnote cost-sources">Izvori: ${link(src.expenses_2025, 'troškovi rada')} ${link(src.coefficients_and_seniority, 'koeficijenti')} ${link(src.base_947_18, 'osnovica')} ${link(src.employer_health_16_5, 'doprinos')}</p>
+      <p class="mp-subnote cost-sources">Izvori: ${sourceLink(src.expenses_2025, 'troškovi rada')} ${sourceLink(src.coefficients_and_seniority, 'koeficijenti')} ${sourceLink(src.base_947_18, 'osnovica')} ${sourceLink(src.employer_health_16_5, 'doprinos')}</p>
     </div>`;
 }
 
@@ -2122,10 +2178,12 @@ async function loadData() {
 
 // A profile still opens when one of these fails; it just leaves that part out.
 const costOf = slug => profile.costByPid?.get(pid(slug));   // the cost file may use an older spelling of a slug
+const lifetimeOf = slug => profile.lifetimeByPid?.get(pid(slug));
 async function loadProfileData() {
-  const [info, cost, expenses] = await Promise.all(['mp_info', 'mp_cost', 'expenses_2025'].map(f => getJson(`data/${f}.json`).catch(e => { console.error(e); return null; })));
+  const [info, cost, expenses, lifetime] = await Promise.all(['mp_info', 'mp_cost', 'expenses_2025', 'mp_lifetime'].map(f => getJson(`data/${f}.json`).catch(e => { console.error(e); return null; })));
   const costByPid = new Map(Object.entries(cost?.by_mp ?? {}).map(([slug, c]) => [pid(slug), c]));
-  Object.assign(profile, { info, cost, costByPid, expenses, ready: true });
+  const lifetimeByPid = new Map(Object.entries(lifetime?.by_mp ?? {}).map(([slug, c]) => [pid(slug), c]));
+  Object.assign(profile, { info, cost, costByPid, expenses, lifetime, lifetimeByPid, ready: true });
 }
 
 render();   // show the right (empty) view while the data loads
