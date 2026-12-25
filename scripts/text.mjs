@@ -66,7 +66,7 @@ const PHRASES = [
   [/(Hrvatsk\p{L}+(?: (?:regulatorn|energetsk)\p{L}+){0,2}) Agencij/gu, '$1 agencij'],
   [/Europskog parlamenta i vijeća/gu, 'Europskog parlamenta i Vijeća'], [/vlade (Republike Kosova|Kraljevine|Saudijske)/giu, 'Vlade $1'], [/kraljevin(\p{L}+) Saudijsk/giu, 'Kraljevin$1 Saudijsk'],
   [/upravn(\p{L}+) vijeć(\p{L}+) (?=HANFE|HINE|Hrvatsk)/gu, 'Upravn$1 vijeć$2 '], [/(?<!\p{L})i\. (?=tromjese|i III\.)/gu, 'I. '],
-  [/(?<!\p{L})republik(\p{L}+) (?=Kosov|Čile|Srbij|Bugarsk|Slovenij)/gu, 'Republik$1 '], [/(?<!\p{L})vlade (?=Republike|Crne)/gu, 'Vlade '],
+  [/(?<!\p{L})republik(\p{L}+) (?=Kosov|Čile|Srbij|Bugarsk|Slovenij|Uzbekistan)/gu, 'Republik$1 '], [/(tržištu|izvozu iz) unije/gu, '$1 Unije'], [/(?<!\p{L})vlade (?=Republike|Crne)/gu, 'Vlade '],
   [/hrvatskoj banci za/gu, 'Hrvatskoj banci za'], [/europskog sveučilišnog instituta/gu, 'Europskog sveučilišnog instituta'], [/vijeća za suradnju u zaljevu/gu, 'Vijeća za suradnju u Zaljevu'],
   [/organizacije za gospodarsku/gu, 'Organizacije za gospodarsku'], [/fonda hrvatskih branitelja/gu, 'Fonda hrvatskih branitelja'],
   [/nadzornog odbora (?=HRT|Hrvatske)/gu, 'Nadzornog odbora '], [/([„"])(nacionaln|godin|dan|tjed)/gu, (_, q, w) => q + cap(w)],
