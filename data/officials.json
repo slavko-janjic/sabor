@@ -4,7 +4,10 @@
   "coefficients_and_seniority": "https://www.zakon.hr/z/519/zakon-o-obvezama-i-pravima-drzavnih-duznosnika",
   "base_947_18": "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_07_88_1532.html",
   "government": "https://vlada.gov.hr/clanovi-vlade/128",
-  "sabor": "https://www.sabor.hr/hr/zastupnici/potpredsjednici"
+  "sabor": "https://www.sabor.hr/hr/zastupnici/potpredsjednici",
+  "base_2014": "https://narodne-novine.nn.hr/clanci/sluzbeni/2014_12_151_2830.html",
+  "contributions_2014": "https://www.infolink.hr/povecanje-stope-doprinosa-za-zdravstveno-osiguranje/",
+  "contributions_2019": "https://porezna-uprava.gov.hr/hr/porezne-promjene-2019/4537"
  },
  "vacant": [
   {
@@ -1826,6 +1829,1400 @@
    "brief": {
     "previous": 1,
     "education": 1
+   }
+  }
+ ],
+ "former": [
+  {
+   "slug": "zalac",
+   "name": "Gabrijela Žalac",
+   "g": "f",
+   "role": "Ministrica regionalnoga razvoja i fondova EU-a",
+   "sources": [
+    {
+     "url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2019-01-18/081015/Gabrijela%20%C5%BDalac.pdf",
+     "label": "životopis na sabor.hr"
+    },
+    {
+     "url": "https://vlada.gov.hr/14-vlada-rh/44283",
+     "label": "sastav Vlade 2016. – 2020."
+    }
+   ],
+   "party": {
+    "name": "HDZ",
+    "club": "979",
+    "note": "Predsjednik HDZ-a Andrej Plenković rekao je 10. studenoga 2025. da više nije članica stranke.",
+    "source": {
+     "url": "https://www.index.hr/vijesti/clanak/zalac-se-danas-mora-javiti-u-zatvor-plenkovic-vise-nije-clanica-hdza/2729255.aspx",
+     "label": "Index, studeni 2025."
+    }
+   },
+   "from": "2016-10-19",
+   "to": "2019-07-19",
+   "pay": {
+    "base": 516.29,
+    "coefficient": 6.42,
+    "gross_min": 3314.59,
+    "gross_max": 3977.51,
+    "total_gross_min": 109225,
+    "total_gross_max": 131070,
+    "total_cost_min": 127860,
+    "total_cost_max": 153432,
+    "after_months": 6,
+    "after_max": 35798
+   },
+   "education": [
+    [
+     "2002.",
+     "diplomirana ekonomistica, Ekonomski fakultet u Osijeku"
+    ],
+    [
+     "1997.",
+     "Gimnazija Matije Antuna Reljkovića, Vinkovci"
+    ]
+   ],
+   "career": [
+    [
+     "2016. – 2019.",
+     "ministrica regionalnoga razvoja i fondova Europske unije"
+    ],
+    [
+     "2016.",
+     "direktorica Agencije za razvoj Vukovarsko-srijemske županije Hrast"
+    ],
+    [
+     "2011. – 2015.",
+     "pročelnica Upravnog odjela za međunarodnu suradnju i EU fondove Vukovarsko-srijemske županije"
+    ],
+    [
+     "2007. – 2011.",
+     "zamjenica pročelnika, zatim vršiteljica dužnosti pročelnika, Vukovarsko-srijemska županija"
+    ],
+    [
+     "2002. – 2007.",
+     "pripravnica, stručna suradnica i voditeljica odsjeka za europske integracije, Vukovarsko-srijemska županija"
+    ],
+    [
+     "2000. – 2002.",
+     "referentica prodaje, DugyIno"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2007.",
+     "učlanila se u HDZ"
+    ],
+    [
+     "",
+     "članica odbora HDZ-a za regionalni razvoj i fondove EU-a i za gospodarstvo"
+    ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
+  },
+  {
+   "slug": "beros",
+   "name": "Vili Beroš",
+   "g": "m",
+   "role": "Ministar zdravstva",
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/5%20%C4%8Clanovi%20Vlade%20-%2015%20Vlada%20RH/Bero%C5%A1.png?preset=cv-image",
+   "sources": [
+    {
+     "url": "https://www.sabor.hr/hr/zastupnici/beros-vili-11-saziv",
+     "label": "profil na sabor.hr"
+    },
+    {
+     "url": "https://www.index.hr/vijesti/clanak/tko-je-vili-beros-moguci-kujundzicev-nasljednik/2151500.aspx",
+     "label": "Index, siječanj 2020."
+    },
+    {
+     "url": "https://www.index.hr/vijesti/clanak/beros-radi-u-bolnici/2726924.aspx",
+     "label": "Index, studeni 2025."
+    }
+   ],
+   "party": {
+    "name": "HDZ",
+    "club": "979",
+    "note": "Nakon uhićenja u studenome 2024. članstvo mu je stavljeno u mirovanje. Konačnu odluku stranke nismo pronašli.",
+    "source": {
+     "url": "https://dnevnik.hr/vijesti/hrvatska/beros-kao-uteg-hdz-u-ocekuju-se-izjave-nakon-sjednice-vrha-stranke---880875.html",
+     "label": "Dnevnik.hr, studeni 2024."
+    }
+   },
+   "from": "2020-01-31",
+   "to": "2024-11-15",
+   "pay": {
+    "base": 947.18,
+    "coefficient": 6.42,
+    "gross_min": 6080.9,
+    "gross_max": 7297.07,
+    "total_gross_min": 203023,
+    "total_gross_max": 243628,
+    "total_cost_min": 236522,
+    "total_cost_max": 283827,
+    "after_months": 6,
+    "after_max": 65674
+   },
+   "education": [
+    [
+     "2006.",
+     "doktorat, Prirodoslovno-matematički fakultet u Zagrebu"
+    ],
+    [
+     "1998.",
+     "specijalizacija iz neurokirurgije"
+    ],
+    [
+     "1989.",
+     "doktor medicine, Medicinski fakultet u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2025. –",
+     "neurokirurg, KBC Sestre milosrdnice"
+    ],
+    [
+     "2020. – 2024.",
+     "ministar zdravstva"
+    ],
+    [
+     "2018. – 2020.",
+     "pomoćnik ministra zdravstva"
+    ],
+    [
+     "1990. – 2018.",
+     "neurokirurg, KBC Sestre milosrdnice"
+    ]
+   ],
+   "party_duties": [],
+   "brief": {
+    "previous": 2,
+    "education": 0,
+    "after": 0
+   }
+  },
+  {
+   "slug": "banozic",
+   "name": "Mario Banožić",
+   "g": "m",
+   "role": "Ministar obrane",
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/5%20%C4%8Clanovi%20Vlade%20-%2015%20Vlada%20RH/Bano%C5%BEi%C4%87.png?preset=cv-image",
+   "sources": [
+    {
+     "url": "https://www.morh.hr/en/ph-d-mario-banozic-defence-minister/",
+     "label": "životopis na morh.hr"
+    },
+    {
+     "url": "https://vlada.gov.hr/14-vlada-rh/44283",
+     "label": "sastav Vlade 2016. – 2020."
+    },
+    {
+     "url": "https://vlada.gov.hr/15-vlada-rh/44284",
+     "label": "sastav Vlade 2020. – 2024."
+    },
+    {
+     "url": "https://dnevnik.hr/vijesti/hrvatska/banozic-podnio-ostavku-na-mjesto-predsjednika-zupanijskog-hdz-a---825938.html",
+     "label": "Dnevnik.hr, siječanj 2024."
+    }
+   ],
+   "party": {
+    "name": "HDZ",
+    "club": "979"
+   },
+   "from": "2019-07-19",
+   "to": "2023-11-11",
+   "pay": {
+    "base": 516.29,
+    "coefficient": 6.42,
+    "gross_min": 3314.59,
+    "gross_max": 3977.51,
+    "total_gross_min": 171624,
+    "total_gross_max": 205949,
+    "total_cost_min": 199942,
+    "total_cost_max": 239930,
+    "after_months": 6,
+    "after_max": 35798
+   },
+   "education": [
+    [
+     "",
+     "doktor ekonomije, Ekonomski fakultet u Osijeku"
+    ],
+    [
+     "2002.",
+     "diplomirani ekonomist, Ekonomski fakultet u Osijeku"
+    ],
+    [
+     "1997.",
+     "Gimnazija Matije Antuna Reljkovića, Vinkovci"
+    ]
+   ],
+   "career": [
+    [
+     "2020. – 2023.",
+     "ministar obrane"
+    ],
+    [
+     "2019. – 2020.",
+     "ministar državne imovine"
+    ],
+    [
+     "2018. – 2019.",
+     "predstojnik Ureda državne uprave u Vukovarsko-srijemskoj županiji"
+    ],
+    [
+     "2014. – 2017.",
+     "pročelnik za kulturu i turizam, Grad Vinkovci"
+    ],
+    [
+     "2013. – 2014.",
+     "voditelj službe za unutarnju reviziju, Vukovarsko-srijemska županija"
+    ],
+    [
+     "2013.",
+     "direktor Vinkovačke televizije"
+    ],
+    [
+     "2005. – 2013.",
+     "stručni suradnik, zatim pomoćnik i pročelnik u Vukovarsko-srijemskoj županiji"
+    ],
+    [
+     "2003. – 2005.",
+     "komercijalist i direktor u privatnim tvrtkama u Vinkovcima"
+    ]
+   ],
+   "party_duties": [
+    [
+     "do 2024.",
+     "predsjednik Županijskog odbora HDZ-a Vukovarsko-srijemske županije"
+    ],
+    [
+     "2018. –",
+     "član Glavnog odbora"
+    ],
+    [
+     "2014. – 2016.",
+     "izvršni tajnik HDZ-a Vukovarsko-srijemske županije"
+    ]
+   ],
+   "brief": {
+    "previous": 2,
+    "education": 0
+   }
+  },
+  {
+   "slug": "horvat",
+   "name": "Darko Horvat",
+   "g": "m",
+   "role": "Ministar gospodarstva, poslije graditeljstva",
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/5%20%C4%8Clanovi%20Vlade%20-%2015%20Vlada%20RH/Horvat.png?preset=cv-image",
+   "sources": [
+    {
+     "url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2019-01-18/080916/ZIVOTOPISI-MINISTARA-DARKO-HORVAT.pdf",
+     "label": "životopis na sabor.hr"
+    },
+    {
+     "url": "https://www.sabor.hr/hr/zastupnici/horvat-darko-10-saziv",
+     "label": "profil na sabor.hr"
+    },
+    {
+     "url": "https://www.novilist.hr/novosti/hrvatska/sudenje-horvat-tolusic-aladrovic-milosevic/",
+     "label": "Novi list, listopad 2025."
+    }
+   ],
+   "party": {
+    "name": "HDZ",
+    "club": "979"
+   },
+   "from": "2018-05-25",
+   "to": "2022-02-19",
+   "pay": {
+    "base": 516.29,
+    "coefficient": 6.42,
+    "gross_min": 3314.59,
+    "gross_max": 3977.51,
+    "total_gross_min": 148755,
+    "total_gross_max": 178506,
+    "total_cost_min": 173468,
+    "total_cost_max": 208162,
+    "after_months": 6,
+    "after_max": 35798
+   },
+   "education": [
+    [
+     "1996.",
+     "diplomirani inženjer elektrotehnike, Sveučilište u Mariboru"
+    ]
+   ],
+   "career": [
+    [
+     "2025.",
+     "zaposlenik Končara"
+    ],
+    [
+     "2020. – 2022.",
+     "ministar prostornoga uređenja, graditeljstva i državne imovine"
+    ],
+    [
+     "2018. – 2020.",
+     "ministar gospodarstva, poduzetništva i obrta"
+    ],
+    [
+     "2012.",
+     "član uprave za proizvodnju i razvoj, EnergyPlus"
+    ],
+    [
+     "2009. – 2011.",
+     "predsjednik nadzornih odbora HEP-a i Plinacra"
+    ],
+    [
+     "2009.",
+     "ravnatelj Uprave za energetiku, Ministarstvo gospodarstva"
+    ],
+    [
+     "2008.",
+     "ravnatelj Uprave za obrt, Ministarstvo gospodarstva"
+    ],
+    [
+     "2006.",
+     "direktor, HEP Elektra Čakovec"
+    ],
+    [
+     "1996. – 2006.",
+     "inženjer, HEP Elektra Koprivnica"
+    ]
+   ],
+   "party_duties": [
+    [
+     "",
+     "predsjednik HDZ-a Međimurske županije"
+    ],
+    [
+     "",
+     "član Predsjedništva HDZ-a i predsjednik odbora za energetiku, rudarstvo i zaštitu okoliša"
+    ]
+   ],
+   "brief": {
+    "previous": 3,
+    "education": 0,
+    "after": 0
+   }
+  },
+  {
+   "slug": "tolusic",
+   "name": "Tomislav Tolušić",
+   "g": "m",
+   "role": "Potpredsjednik Vlade i ministar poljoprivrede",
+   "photo": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Tolusic%2C%2BTomislav.jpeg",
+   "sources": [
+    {
+     "url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2019-01-18/081017/Tomislav%20Tolu%C5%A1i%C4%87.pdf",
+     "label": "životopis na sabor.hr"
+    },
+    {
+     "url": "https://vlada.gov.hr/14-vlada-rh/44283",
+     "label": "sastav Vlade 2016. – 2020."
+    },
+    {
+     "url": "https://www.novilist.hr/novosti/hrvatska/sudenje-horvat-tolusic-aladrovic-milosevic/",
+     "label": "Novi list, listopad 2025."
+    }
+   ],
+   "party": {
+    "name": "HDZ",
+    "club": "979"
+   },
+   "from": "2016-01-22",
+   "to": "2019-07-19",
+   "pay": {
+    "base": 516.29,
+    "coefficient": 7.14,
+    "gross_min": 3686.32,
+    "gross_max": 4423.59,
+    "total_gross_min": 143866,
+    "total_gross_max": 172639,
+    "total_cost_min": 168442,
+    "total_cost_max": 202131,
+    "after_months": 6,
+    "after_max": 39812
+   },
+   "education": [
+    [
+     "2003.",
+     "diplomirani pravnik, Pravni fakultet u Zagrebu"
+    ],
+    [
+     "1997.",
+     "Gimnazija Petra Preradovića, Virovitica"
+    ]
+   ],
+   "career": [
+    [
+     "2025.",
+     "vinar, OPG TerraSlavia"
+    ],
+    [
+     "2019. – 2020.",
+     "saborski zastupnik"
+    ],
+    [
+     "2018. – 2019.",
+     "potpredsjednik Vlade i ministar poljoprivrede"
+    ],
+    [
+     "2016. – 2018.",
+     "ministar poljoprivrede"
+    ],
+    [
+     "2016.",
+     "ministar regionalnoga razvoja i fondova Europske unije"
+    ],
+    [
+     "2008. – 2016.",
+     "župan Virovitičko-podravske županije"
+    ],
+    [
+     "2004. – 2008.",
+     "stručni suradnik, Grad Virovitica"
+    ],
+    [
+     "2003. – 2004.",
+     "pripravnik, Ured državne uprave u Virovitičko-podravskoj županiji"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2016. –",
+     "potpredsjednik HDZ-a"
+    ],
+    [
+     "2012. –",
+     "zamjenik predsjednika HDZ-a Virovitičko-podravske županije"
+    ],
+    [
+     "2008. – 2012.",
+     "tajnik HDZ-a Virovitičko-podravske županije"
+    ],
+    [
+     "1997.",
+     "učlanio se u HDZ"
+    ]
+   ],
+   "brief": {
+    "previous": 5,
+    "education": 0,
+    "after": 0
+   }
+  },
+  {
+   "slug": "aladrovic",
+   "name": "Josip Aladrović",
+   "g": "m",
+   "role": "Ministar rada i mirovinskoga sustava",
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/5%20%C4%8Clanovi%20Vlade%20-%2015%20Vlada%20RH/Aladrovi%C4%87.png?preset=cv-image",
+   "sources": [
+    {
+     "url": "https://www.sabor.hr/hr/zastupnici/aladrovic-josip-10-saziv",
+     "label": "profil na sabor.hr"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Josip_Aladrovi%C4%87",
+     "label": "Wikipedija"
+    },
+    {
+     "url": "https://www.index.hr/vijesti/clanak/od-optuznica-i-istraga-do-uhljebljenja-i-golemih-placa-ovo-su-plenkovicevi-ljudi/2549433.aspx",
+     "label": "Index, ožujak 2024."
+    },
+    {
+     "url": "https://www.novilist.hr/novosti/hrvatska/sudenje-horvat-tolusic-aladrovic-milosevic/",
+     "label": "Novi list, listopad 2025."
+    }
+   ],
+   "party": {
+    "name": "HDZ",
+    "club": "979"
+   },
+   "from": "2019-07-19",
+   "to": "2022-04-29",
+   "pay": {
+    "base": 516.29,
+    "coefficient": 6.42,
+    "gross_min": 3314.59,
+    "gross_max": 3977.51,
+    "total_gross_min": 110532,
+    "total_gross_max": 132638,
+    "total_cost_min": 128770,
+    "total_cost_max": 154523,
+    "after_months": 6,
+    "after_max": 35798
+   },
+   "education": [
+    [
+     "",
+     "sveučilišni specijalist vodstva, Ekonomski fakultet u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2024.",
+     "direktor tvrtke Aplus consulting"
+    ],
+    [
+     "2020. – 2022.",
+     "ministar rada, mirovinskoga sustava, obitelji i socijalne politike"
+    ],
+    [
+     "2019. – 2020.",
+     "ministar rada i mirovinskoga sustava"
+    ],
+    [
+     "2017. – 2019.",
+     "ravnatelj Hrvatskog zavoda za mirovinsko osiguranje"
+    ],
+    [
+     "",
+     "Croatia osiguranje"
+    ]
+   ],
+   "party_duties": [],
+   "brief": {
+    "previous": 3,
+    "education": 0,
+    "after": 0
+   }
+  },
+  {
+   "slug": "milosevic",
+   "name": "Boris Milošević",
+   "g": "m",
+   "role": "Potpredsjednik Vlade",
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/5%20%C4%8Clanovi%20Vlade%20-%2015%20Vlada%20RH/Milo%C5%A1evi%C4%87.png?preset=cv-image",
+   "sources": [
+    {
+     "url": "https://www.sabor.hr/hr/zastupnici/milosevic-boris-10-saziv",
+     "label": "profil na sabor.hr"
+    },
+    {
+     "url": "https://www.tportal.hr/vijesti/clanak/samozatajni-pravnik-iz-sibenika-preuzima-vodenje-srpske-zajednice-ovo-su-mu-prioriteti-foto-20190715",
+     "label": "tportal, srpanj 2019."
+    },
+    {
+     "url": "https://www.novilist.hr/novosti/hrvatska/sudenje-horvat-tolusic-aladrovic-milosevic/",
+     "label": "Novi list, listopad 2025."
+    }
+   ],
+   "party": {
+    "name": "SDSS",
+    "club": "969"
+   },
+   "from": "2020-07-23",
+   "to": "2022-04-29",
+   "pay": {
+    "base": 516.29,
+    "coefficient": 7.14,
+    "gross_min": 3686.32,
+    "gross_max": 4423.59,
+    "total_gross_min": 78117,
+    "total_gross_max": 93740,
+    "total_cost_min": 91006,
+    "total_cost_max": 109207,
+    "after_months": 6,
+    "after_max": 39812
+   },
+   "education": [
+    [
+     "2000.",
+     "diplomirani pravnik, Pravni fakultet u Rijeci"
+    ]
+   ],
+   "career": [
+    [
+     "2025.",
+     "predsjednik Srpskog narodnog vijeća"
+    ],
+    [
+     "2022. – 2024.",
+     "saborski zastupnik"
+    ],
+    [
+     "2020. – 2022.",
+     "potpredsjednik Vlade za društvene djelatnosti i ljudska prava"
+    ],
+    [
+     "2016. – 2020.",
+     "saborski zastupnik"
+    ],
+    [
+     "2011.",
+     "pomoćnik ministra uprave"
+    ],
+    [
+     "2008. – 2011.",
+     "pravni savjetnik, Srpsko narodno vijeće"
+    ],
+    [
+     "2007. – 2008.",
+     "tajnik Općine Kistanje"
+    ]
+   ],
+   "party_duties": [
+    [
+     "",
+     "predsjednik Kluba zastupnika SDSS-a"
+    ]
+   ],
+   "brief": {
+    "previous": 3,
+    "education": 0,
+    "after": 0
+   }
+  },
+  {
+   "slug": "kuscevic",
+   "name": "Lovro Kuščević",
+   "g": "m",
+   "role": "Ministar uprave",
+   "photo": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Kuscevic%2C%2BLovro.jpeg",
+   "sources": [
+    {
+     "url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/ZIVOTOPISI-MINISTARA-LOVRO-KUSCEVIC.pdf",
+     "label": "životopis na sabor.hr"
+    },
+    {
+     "url": "https://vlada.gov.hr/14-vlada-rh/44283",
+     "label": "sastav Vlade 2016. – 2020."
+    },
+    {
+     "url": "https://www.index.hr/vijesti/clanak/od-optuznica-i-istraga-do-uhljebljenja-i-golemih-placa-ovo-su-plenkovicevi-ljudi/2549433.aspx",
+     "label": "Index, ožujak 2024."
+    }
+   ],
+   "party": {
+    "name": "HDZ",
+    "club": "979"
+   },
+   "from": "2016-01-22",
+   "to": "2019-07-09",
+   "pay": {
+    "base": 516.29,
+    "coefficient": 6.42,
+    "gross_min": 3314.59,
+    "gross_max": 3977.51,
+    "total_gross_min": 137647,
+    "total_gross_max": 165177,
+    "total_cost_min": 161179,
+    "total_cost_max": 193415,
+    "after_months": 6,
+    "after_max": 35798
+   },
+   "education": [
+    [
+     "1999.",
+     "diplomirani pravnik, Pravni fakultet u Splitu"
+    ]
+   ],
+   "career": [
+    [
+     "2024.",
+     "vodi tvrtke Eco Living i BD20 Project"
+    ],
+    [
+     "2019. – 2020.",
+     "saborski zastupnik"
+    ],
+    [
+     "2017. – 2019.",
+     "ministar uprave"
+    ],
+    [
+     "2016. – 2017.",
+     "ministar graditeljstva i prostornoga uređenja"
+    ],
+    [
+     "2005. – 2016.",
+     "načelnik Općine Nerežišća"
+    ],
+    [
+     "2002. – 2005.",
+     "direktor vlastite tvrtke Kuščević"
+    ],
+    [
+     "2000. – 2002.",
+     "voditelj prodaje, Carrara Brač i Bolka"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2013. –",
+     "predsjednik odbora HDZ-a za prostorno uređenje i graditeljstvo"
+    ],
+    [
+     "2012. –",
+     "dopredsjednik HDZ-a Splitsko-dalmatinske županije"
+    ],
+    [
+     "2003. –",
+     "predsjednik koordinacije HDZ-a za Brač"
+    ],
+    [
+     "2001. –",
+     "predsjednik HDZ-a Nerežišća"
+    ]
+   ],
+   "brief": {
+    "previous": 4,
+    "education": 0,
+    "after": 0
+   }
+  },
+  {
+   "slug": "paladina",
+   "name": "Ivan Paladina",
+   "g": "m",
+   "role": "Ministar prostornoga uređenja, graditeljstva i državne imovine",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Ivan_Paladina",
+     "label": "Wikipedija"
+    },
+    {
+     "url": "https://vlada.gov.hr/15-vlada-rh/44284",
+     "label": "sastav Vlade 2020. – 2024."
+    }
+   ],
+   "party": {
+    "name": "Nije član stranke",
+    "note": "Ministrom je postao na prijedlog HDZ-a."
+   },
+   "from": "2022-03-09",
+   "to": "2023-01-11",
+   "pay": {
+    "base": 516.29,
+    "coefficient": 6.42,
+    "gross_min": 3314.59,
+    "gross_max": 3977.51,
+    "total_gross_min": 33541,
+    "total_gross_max": 40249,
+    "total_cost_min": 39075,
+    "total_cost_max": 46890,
+    "after_months": 3,
+    "after_max": 17899
+   },
+   "education": [
+    [
+     "2006.",
+     "magisterij, Ekonomski fakultet u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2022. – 2023.",
+     "ministar prostornoga uređenja, graditeljstva i državne imovine"
+    ],
+    [
+     "2015. – 2017.",
+     "predsjednik uprave Instituta IGH"
+    ],
+    [
+     "",
+     "savjetnik uprave Hrvatske poštanske banke"
+    ],
+    [
+     "",
+     "direktor Avenue ulaganja"
+    ],
+    [
+     "",
+     "vlasnik savjetničke tvrtke Delta savjetovanje"
+    ],
+    [
+     "",
+     "predsjednik nadzornog odbora Hidroelektre niskogradnje"
+    ],
+    [
+     "",
+     "zamjenik direktora, Razvoj golf"
+    ]
+   ],
+   "party_duties": [],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
+  },
+  {
+   "slug": "vlajcic",
+   "name": "David Vlajčić",
+   "g": "m",
+   "role": "Potpredsjednik Vlade i ministar poljoprivrede",
+   "sources": [
+    {
+     "url": "https://dnevnik.hr/vijesti/hrvatska/tko-je-david-vlajcic-i-sto-sve-posjeduje---893121.html",
+     "label": "Dnevnik.hr, siječanj 2025."
+    },
+    {
+     "url": "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_02_24_206.html",
+     "label": "rješenje o imenovanju"
+    },
+    {
+     "url": "https://www.index.hr/clanak.aspx?id=2869308",
+     "label": "Index, prosinac 2026."
+    }
+   ],
+   "party": {
+    "name": "Domovinski pokret",
+    "club": "957"
+   },
+   "from": "2025-02-11",
+   "to": "2026-12-15",
+   "pay": {
+    "base": 947.18,
+    "coefficient": 7.14,
+    "gross_min": 6762.87,
+    "gross_max": 8115.44,
+    "total_gross_min": 149311,
+    "total_gross_max": 179173,
+    "total_cost_min": 173947,
+    "total_cost_max": 208736,
+    "after_months": 6,
+    "after_max": 73039,
+    "after_note": {
+     "text": "Vlajčić je rekao da će je iskoristiti.",
+     "source": {
+      "url": "https://www.index.hr/clanak.aspx?id=2869308",
+      "label": "Index, prosinac 2026."
+     }
+    }
+   },
+   "education": [
+    [
+     "",
+     "magistar prava"
+    ]
+   ],
+   "career": [
+    [
+     "2025. – 2026.",
+     "potpredsjednik Vlade i ministar poljoprivrede, šumarstva i ribarstva"
+    ],
+    [
+     "2024. – 2025.",
+     "državni tajnik, Ministarstvo prostornoga uređenja, graditeljstva i državne imovine"
+    ],
+    [
+     "2022. – 2024.",
+     "pomoćnik direktora, Vukovarska gospodarska zona"
+    ],
+    [
+     "2020. – 2022.",
+     "viši savjetnik za gospodarstvo, Vukovarsko-srijemska županija"
+    ],
+    [
+     "2018. – 2020.",
+     "pročelnik za zdravstvo, Vukovarsko-srijemska županija"
+    ],
+    [
+     "2017. – 2024.",
+     "gradski vijećnik u Vukovaru, od 2021. potpredsjednik vijeća"
+    ],
+    [
+     "2012. – 2018.",
+     "tajnik u školama u Vukovaru"
+    ]
+   ],
+   "party_duties": [],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
+  },
+  {
+   "slug": "g-maric",
+   "name": "Goran Marić",
+   "g": "m",
+   "role": "Ministar državne imovine",
+   "photo": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/maric_goran_9.jpeg",
+   "sources": [
+    {
+     "url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2019-01-18/081015/Goran%20Mari%C4%87.pdf",
+     "label": "životopis na sabor.hr"
+    },
+    {
+     "url": "https://www.sabor.hr/hr/zastupnici/maric-goran-9-saziv",
+     "label": "profil na sabor.hr"
+    },
+    {
+     "url": "https://vlada.gov.hr/14-vlada-rh/44283",
+     "label": "sastav Vlade 2016. – 2020."
+    },
+    {
+     "url": "https://www.index.hr/vijesti/clanak/od-optuznica-i-istraga-do-uhljebljenja-i-golemih-placa-ovo-su-plenkovicevi-ljudi/2549433.aspx",
+     "label": "Index, ožujak 2024."
+    }
+   ],
+   "party": {
+    "name": "HDZ",
+    "club": "979"
+   },
+   "from": "2016-10-19",
+   "to": "2019-07-16",
+   "pay": {
+    "base": 516.29,
+    "coefficient": 6.42,
+    "gross_min": 3314.59,
+    "gross_max": 3977.51,
+    "total_gross_min": 108898,
+    "total_gross_max": 130678,
+    "total_cost_min": 127479,
+    "total_cost_max": 152975,
+    "after_months": 6,
+    "after_max": 35798
+   },
+   "education": [
+    [
+     "2000.",
+     "doktor ekonomskih znanosti, Ekonomski fakultet u Zagrebu"
+    ],
+    [
+     "1983.",
+     "Ekonomski fakultet u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2020. –",
+     "savjetnik uprave Hrvatskih cesta"
+    ],
+    [
+     "2019. – 2020.",
+     "saborski zastupnik"
+    ],
+    [
+     "2016. – 2019.",
+     "ministar državne imovine"
+    ],
+    [
+     "2008. – 2016.",
+     "saborski zastupnik"
+    ],
+    [
+     "2006. – 2009.",
+     "profesor, zatim prodekan, Visoka poslovna škola Zagreb"
+    ],
+    [
+     "2000. – 2007.",
+     "direktor, Euronspekt i Štedinvest"
+    ],
+    [
+     "1992. – 2000.",
+     "zamjenik predsjednika uprave Vjesnika, predsjednik Hrvatske tiskare i Tiska"
+    ],
+    [
+     "1983. – 1992.",
+     "vanjska trgovina, Auto-Hrvatska"
+    ]
+   ],
+   "party_duties": [],
+   "brief": {
+    "previous": 3,
+    "education": 0,
+    "after": 0
+   }
+  },
+  {
+   "slug": "dalic",
+   "name": "Martina Dalić",
+   "g": "f",
+   "role": "Potpredsjednica Vlade i ministrica gospodarstva",
+   "photo": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/dalic%20martina.jpg",
+   "sources": [
+    {
+     "url": "https://podravkagrupa.com/en/board-member/martina-dalic/",
+     "label": "životopis na podravkagrupa.com"
+    },
+    {
+     "url": "https://www.sabor.hr/hr/zastupnici/dalic-martina-7-saziv",
+     "label": "profil na sabor.hr"
+    },
+    {
+     "url": "https://vlada.gov.hr/14-vlada-rh/44283",
+     "label": "sastav Vlade 2016. – 2020."
+    }
+   ],
+   "party": {
+    "name": "HDZ",
+    "club": "979",
+    "note": "Iz HDZ-a je izašla 22. rujna 2014., a vratila se krajem 2016.",
+    "source": {
+     "url": "https://www.novilist.hr/novosti/hrvatska/prica-o-martini-dalic-dvaput-je-bila-ministrica-uspjela-je-skupiti-jedva-pola-mandata/",
+     "label": "Novi list"
+    }
+   },
+   "from": "2016-10-19",
+   "to": "2018-05-14",
+   "pay": {
+    "base": 516.29,
+    "coefficient": 7.14,
+    "gross_min": 3686.32,
+    "gross_max": 4423.59,
+    "total_gross_min": 69276,
+    "total_gross_max": 83131,
+    "total_cost_min": 81191,
+    "total_cost_max": 97429,
+    "after_months": 6,
+    "after_max": 39812
+   },
+   "education": [
+    [
+     "2012.",
+     "doktorat, Ekonomski fakultet u Splitu"
+    ],
+    [
+     "",
+     "magisterij, Ekonomski fakultet u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2021. –",
+     "predsjednica uprave Podravke"
+    ],
+    [
+     "2016. – 2018.",
+     "potpredsjednica Vlade i ministrica gospodarstva, poduzetništva i obrta"
+    ],
+    [
+     "2015. – 2016.",
+     "savjetnica za javne financije, Međunarodni monetarni fond"
+    ],
+    [
+     "2011. – 2015.",
+     "saborska zastupnica"
+    ],
+    [
+     "2010. – 2011.",
+     "ministrica financija"
+    ],
+    [
+     "2008. – 2010.",
+     "predsjednica uprave Partner banke"
+    ],
+    [
+     "2004. – 2008.",
+     "državna tajnica"
+    ],
+    [
+     "2000. – 2004.",
+     "glavna ekonomistica Privredne banke Zagreb"
+    ],
+    [
+     "1997. – 2000.",
+     "pomoćnica ministra financija"
+    ]
+   ],
+   "party_duties": [],
+   "brief": {
+    "previous": 2,
+    "education": 0,
+    "after": 0
+   }
+  },
+  {
+   "slug": "filipovic",
+   "name": "Davor Filipović",
+   "g": "m",
+   "role": "Ministar gospodarstva",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Davor_Filipovi%C4%87",
+     "label": "Wikipedija"
+    },
+    {
+     "url": "https://vlada.gov.hr/15-vlada-rh/44284",
+     "label": "sastav Vlade 2020. – 2024."
+    },
+    {
+     "url": "https://www.index.hr/vijesti/clanak/od-optuznica-i-istraga-do-uhljebljenja-i-golemih-placa-ovo-su-plenkovicevi-ljudi/2549433.aspx",
+     "label": "Index, ožujak 2024."
+    }
+   ],
+   "party": {
+    "name": "HDZ",
+    "club": "979"
+   },
+   "from": "2022-04-29",
+   "to": "2023-12-12",
+   "pay": {
+    "base": 516.29,
+    "coefficient": 6.42,
+    "gross_min": 3314.59,
+    "gross_max": 3977.51,
+    "total_gross_min": 64468,
+    "total_gross_max": 77361,
+    "total_cost_min": 75105,
+    "total_cost_max": 90126,
+    "after_months": 6,
+    "after_max": 35798
+   },
+   "education": [
+    [
+     "2011.",
+     "doktorat, Ekonomski fakultet u Zagrebu"
+    ],
+    [
+     "2006.",
+     "Ekonomski fakultet u Splitu"
+    ]
+   ],
+   "career": [
+    [
+     "2024.",
+     "izvanredni profesor, Ekonomski fakultet u Zagrebu"
+    ],
+    [
+     "2022. – 2023.",
+     "ministar gospodarstva i održivog razvoja"
+    ],
+    [
+     "2008. – 2022.",
+     "asistent, docent i izvanredni profesor, Ekonomski fakultet u Zagrebu"
+    ],
+    [
+     "",
+     "zastupnik u Gradskoj skupštini Grada Zagreba"
+    ],
+    [
+     "",
+     "član Nadzornog odbora Ine"
+    ],
+    [
+     "",
+     "predsjednik Nadzornog odbora Hrvatskih šuma"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2022. –",
+     "član Predsjedništva HDZ-a"
+    ],
+    [
+     "2021.",
+     "kandidat HDZ-a za gradonačelnika Zagreba"
+    ],
+    [
+     "",
+     "tajnik zagrebačkog HDZ-a"
+    ]
+   ],
+   "brief": {
+    "previous": 2,
+    "education": 0,
+    "after": 0
+   }
+  },
+  {
+   "slug": "kujundzic",
+   "name": "Milan Kujundžić",
+   "g": "m",
+   "role": "Ministar zdravstva",
+   "photo": "https://www.sabor.hr/sites/default/files/uploads/sabor/2024-07-19/182044/Kujundzic_Milan_9.jpeg",
+   "sources": [
+    {
+     "url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2019-01-18/081016/Milan%20Kujund%C5%BEi%C4%87.pdf",
+     "label": "životopis na sabor.hr"
+    },
+    {
+     "url": "https://www.sabor.hr/hr/zastupnici/kujundzic-milan-9-saziv",
+     "label": "profil na sabor.hr"
+    },
+    {
+     "url": "https://vlada.gov.hr/14-vlada-rh/44283",
+     "label": "sastav Vlade 2016. – 2020."
+    },
+    {
+     "url": "https://www.index.hr/vijesti/clanak/od-optuznica-i-istraga-do-uhljebljenja-i-golemih-placa-ovo-su-plenkovicevi-ljudi/2549433.aspx",
+     "label": "Index, ožujak 2024."
+    }
+   ],
+   "party": {
+    "name": "HDZ",
+    "club": "979"
+   },
+   "from": "2016-10-19",
+   "to": "2020-01-28",
+   "pay": {
+    "base": 516.29,
+    "coefficient": 6.42,
+    "gross_min": 3314.59,
+    "gross_max": 3977.51,
+    "total_gross_min": 130242,
+    "total_gross_max": 156291,
+    "total_cost_min": 152345,
+    "total_cost_max": 182814,
+    "after_months": 6,
+    "after_max": 35798
+   },
+   "education": [
+    [
+     "1992.",
+     "doktorat, Medicinski fakultet u Zagrebu"
+    ],
+    [
+     "1989.",
+     "specijalist interne medicine"
+    ],
+    [
+     "1982.",
+     "doktor medicine, Medicinski fakultet u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2024.",
+     "vodi privatnu polikliniku Tim"
+    ],
+    [
+     "2020.",
+     "saborski zastupnik"
+    ],
+    [
+     "2016. – 2020.",
+     "ministar zdravstva"
+    ],
+    [
+     "2004. – 2012.",
+     "ravnatelj KB-a Dubrava"
+    ],
+    [
+     "2004.",
+     "pomoćnik ministra zdravstva"
+    ],
+    [
+     "1996. –",
+     "pročelnik hepatogastroenterologije, KB Dubrava"
+    ],
+    [
+     "1990. – 2004.",
+     "glavni tajnik Hrvatskog liječničkog zbora"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2016. –",
+     "ponovno član HDZ-a"
+    ],
+    [
+     "2013. – 2016.",
+     "predsjednik stranke Hrvatska zora"
+    ],
+    [
+     "1992. – 2013.",
+     "član HDZ-a"
+    ]
+   ],
+   "brief": {
+    "previous": 3,
+    "education": 0,
+    "after": 0
+   }
+  },
+  {
+   "slug": "barisic",
+   "name": "Pavo Barišić",
+   "g": "m",
+   "role": "Ministar znanosti i obrazovanja",
+   "sources": [
+    {
+     "url": "https://www.sabor.hr/sites/default/files/uploads/sabor/2019-01-18/081016/Pavo%20Bari%C5%A1i%C4%87.pdf",
+     "label": "životopis na sabor.hr"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pavo_Bari%C5%A1i%C4%87",
+     "label": "Wikipedija"
+    },
+    {
+     "url": "https://vlada.gov.hr/14-vlada-rh/44283",
+     "label": "sastav Vlade 2016. – 2020."
+    }
+   ],
+   "party": {
+    "name": "HDZ",
+    "club": "979",
+    "note": "Službeni životopis ne navodi stranku. HDZ navodi Wikipedija."
+   },
+   "from": "2016-10-19",
+   "to": "2017-06-09",
+   "pay": {
+    "base": 516.29,
+    "coefficient": 6.42,
+    "gross_min": 3314.59,
+    "gross_max": 3977.51,
+    "total_gross_min": 25373,
+    "total_gross_max": 30448,
+    "total_cost_min": 29738,
+    "total_cost_max": 35685,
+    "after_months": 3,
+    "after_max": 17899
+   },
+   "education": [
+    [
+     "1989.",
+     "doktorat iz filozofije, Sveučilište u Augsburgu"
+    ],
+    [
+     "1983.",
+     "filozofija i germanistika, Filozofski fakultet u Zagrebu"
+    ],
+    [
+     "1982.",
+     "Pravni fakultet u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2019. –",
+     "redoviti profesor, Sveučilište u Zagrebu"
+    ],
+    [
+     "2019. – 2021.",
+     "dekan Fakulteta hrvatskih studija"
+    ],
+    [
+     "2016. – 2017.",
+     "ministar znanosti i obrazovanja"
+    ],
+    [
+     "2004. – 2006.",
+     "pomoćnik ministra znanosti, obrazovanja i športa"
+    ],
+    [
+     "2001. – 2016.",
+     "izvanredni, od 2007. redoviti profesor, Filozofski fakultet u Splitu"
+    ],
+    [
+     "1991. – 2001.",
+     "ravnatelj Instituta za filozofiju"
+    ],
+    [
+     "1986.",
+     "zaposlio se u Institutu za filozofiju"
+    ]
+   ],
+   "party_duties": [],
+   "brief": {
+    "previous": 4,
+    "education": 0,
+    "after": 0
+   }
+  },
+  {
+   "pid": "1384",
+   "party": {
+    "name": "Domovinski pokret",
+    "club": "957"
    }
   }
  ]

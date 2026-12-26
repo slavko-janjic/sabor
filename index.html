@@ -1990,7 +1990,9 @@ function buildMpProfile(slug) {
   let aboutSection = '';
   const aboutTitle = gw('O zastupniku', 'O zastupnici', 'O zastupniku/ci');
   if (info) {
-    const rows = [['Stranka', info.stranka], ['Izborna jedinica', info.izborna], ['Mandat od', info.mandat]]
+    const minister = records.proceedings?.former.find(f => f.pid === pid(slug));
+    const rows = [['Stranka', info.stranka], ['Izborna jedinica', info.izborna], ['Mandat od', info.mandat],
+      ['Bivša dužnost', minister && `${minister.role} · ${minister.how.toLowerCase()}, ${monthYear(minister.left)}`]]
       .filter(([, v]) => v).map(([k, v]) => `<div class="about-row"><span class="about-k">${k}</span><span>${esc(v)}</span></div>`).join('');
     const duties = (info.duznosti || '').split(/\s*\(od \d\d\.\d\d\.\d{4}\.\)\s*/).filter(Boolean);
     const odbori = duties.length
@@ -2310,7 +2312,7 @@ const labelled = s => sourceLink(s.url, esc(s.label));
 
 function recordTabs(key) {
   const own = records.assets?.people[key];
-  const former = records.proceedings?.former.find(f => f.pid === key);
+  const former = records.proceedings?.former.find(f => (f.pid ?? f.slug) === key);
   const cases = records.proceedings && (records.proceedings.people[key] ?? former?.cases ?? (own ? [] : null));
   return [...(own ? [['imovina', 'Imovina', buildAssets(own)]] : []), ...(cases ? [['postupci', 'Postupci', caseList(cases)]] : [])];
 }
@@ -2363,55 +2365,64 @@ function buildFormer() {
   const { former, checked } = records.proceedings;
   const row = p => {
     const mp = p.pid && mpList.find(x => pid(x.slug) === p.pid);
-    const href = mp ? `#/zastupnik/${mp.slug}?prikaz=postupci` : '#/duznosnik/' + p.slug;
+    const href = mp ? '#/zastupnik/' + mp.slug : '#/duznosnik/' + p.slug;
+    const { party } = officials.former.find(x => p.pid ? x.pid === p.pid : x.slug === p.slug);
     return `<tr class="mp-row" data-href="${esc(href)}">
-      <td class="sc-name"><a href="${esc(href)}">${esc(p.name)}</a><span class="sc-club-inline">${esc(p.role)}</span><span class="sc-club-inline">${esc(p.how)}, ${monthYear(p.left)}</span></td>
+      <td class="sc-name"><a href="${esc(href)}">${esc(p.name)}</a><span class="sc-club-inline">${esc(p.role)}</span><span class="sc-club-inline">${partyDot(party)}</span><span class="sc-club-inline">${esc(p.how)}, ${monthYear(p.left)}</span></td>
       <td class="sc-club">${esc(p.role)}</td>
+      <td class="sc-club">${partyDot(party)}</td>
       <td class="sc-club">${esc(p.how)}, ${monthYear(p.left)}</td>
       <td class="former-status">${esc(p.status)}</td></tr>`;
   };
-  const table = (label, rows) => `<tbody><tr class="gov-group"><th colspan="4" scope="rowgroup"><h3>${label}</h3></th></tr>${rows.map(row).join('')}</tbody>`;
+  const table = (label, rows) => `<tbody><tr class="gov-group"><th colspan="5" scope="rowgroup"><h3>${label}</h3></th></tr>${rows.map(row).join('')}</tbody>`;
   const criminal = p => p.cases.some(c => c.kind === 'kazneni') && p.status !== 'Prijave odbačene';
   return `<div class="scorecard-summary">${plural(former.length, 'bivši ministar', 'bivših ministara')} · provjereno ${fmt(checked)}</div>
     <table class="mp-table gov-table">
-      <thead><tr><th class="sc-th sc-name">Ime</th><th class="sc-th sc-club">Dužnost</th><th class="sc-th sc-club">Odlazak</th><th class="sc-th">Stanje</th></tr></thead>
+      <thead><tr><th class="sc-th sc-name">Ime</th><th class="sc-th sc-club">Dužnost</th><th class="sc-th sc-club">Stranka</th><th class="sc-th sc-club">Odlazak</th><th class="sc-th">Stanje</th></tr></thead>
       ${table('Kazneni postupci', former.filter(criminal))}${table('Otišli bez kaznenog postupka', former.filter(p => !criminal(p)))}
     </table>
-    <p class="mp-subnote gov-sources">Ministri Plenkovićevih vlada koji su otišli nakon afera ili protiv kojih se vodi postupak. Popis nije potpun. Optužnica nije presuda.</p>`;
+    <p class="mp-subnote gov-sources">Ministri Plenkovićevih vlada koji su otišli nakon afera ili protiv kojih se vodi postupak. Popis nije potpun. Stranka je ona iz vremena mandata. Optužnica nije presuda.</p>`;
 }
 
 function renderOfficial(id) {
-  const el = document.getElementById('duznosnik-content'), p = officials.people.find(x => x.slug === id);
-  const gone = !p && records.proceedings?.former.find(x => x.slug === id && !x.pid);
-  if (gone) {
-    el.innerHTML = `
-    <div class="detail-header mp-header"><div>
-      <div class="detail-meta">${gone.g === 'f' ? 'Bivša ministrica' : 'Bivši ministar'}</div>
-      <h2 class="detail-title" tabindex="-1" data-focus>${esc(gone.name)}</h2>
-    </div></div>
-    <div class="section"><h3 class="section-label">Odlazak iz Vlade</h3>
-      <div class="mp-about"><div class="about-row"><span class="about-k">Dužnost</span><span>${esc(gone.role)}</span></div>
-      <div class="about-row"><span class="about-k">Otišao/la</span><span>${esc(gone.how)}, ${monthYear(gone.left)}</span></div></div></div>
-    ${caseList(gone.cases)}`.replace('Otišao/la', gone.g === 'f' ? 'Otišla' : 'Otišao');
-    return gone.name;
-  }
+  const el = document.getElementById('duznosnik-content');
+  const former = officials.former.find(x => x.slug === id), p = former ?? officials.people.find(x => x.slug === id);
   if (!p) { el.innerHTML = '<div class="empty-state"><strong tabindex="-1" data-focus>Osoba nije pronađena</strong>Potražite je na stranici Vlada.</div>'; return 'Vlada'; }
   const src = officials.sources, checked = `provjereno ${fmt(officials.checked)}`;
-  const from = s => sourceLink(s.url, esc(s.label));
+  const from = s => sourceLink(s.url, esc(s.label)), bioSources = (p.sources ?? [p.source]).map(from).join(' ');
   const aboutRow = (k, v) => `<div class="about-row"><span class="about-k">${esc(k)}</span><span>${esc(capitalize(v))}</span></div>`;
   const timeline = (label, rows) => rows?.length ? `<div class="section"><h3 class="section-label">${label}</h3>
     <div class="mp-about timeline">${rows.map(([when, what]) => aboutRow(when || 'bez godine', what)).join('')}</div></div>` : '';
-  const pay = range(p.gross_min, p.gross_max), { career, education, brief, party } = p;
+  const { career, education, brief, party } = p;
+  const role = former ? `${p.g === 'f' ? 'Bivša' : 'Bivši'} ${p.role[0].toLowerCase()}${p.role.slice(1)}` : p.role;
+  const exit = former && records.proceedings?.former.find(x => x.slug === id);
+  const pay = former ? range(p.pay.gross_min, p.pay.gross_max) : range(p.gross_min, p.gross_max);
   const overview = `
     ${p.notice ? `<div class="notice official-notice">${esc(p.notice.text)} ${from(p.notice.source)}</div>` : ''}
-    ${statCards([['Na dužnosti od', career[0][0].match(/\d{4}/)[0] + '.'], ['Bruto plaća mjesečno (izračun)', pay, 'mp-card-range'], ...assetCards(p.slug)])}
+    ${statCards([former ? ['U Vladi', `${p.from.slice(0, 4)}. – ${p.to.slice(0, 4)}.`, 'mp-card-range'] : ['Na dužnosti od', career[0][0].match(/\d{4}/)[0] + '.'],
+      ['Bruto plaća mjesečno (izračun)', pay, 'mp-card-range'],
+      ...(former ? [['Trošak plaće u Vladi (izračun)', range(p.pay.total_cost_min, p.pay.total_cost_max), 'mp-card-range']] : []), ...assetCards(p.slug)])}
     <div class="section"><h3 class="section-label">Ukratko</h3>
-      <div class="mp-about">${aboutRow('Prije toga', career[brief.previous][1])}${aboutRow('Obrazovanje', education[brief.education][1])}</div>
-      ${party.note ? `<p class="mp-subnote official-note">${esc(party.note)}</p>` : ''}
-      <p class="mp-subnote cost-sources">Izvori: ${from(p.source)} ${party.source ? from(party.source) : ''} ${checked}</p></div>`;
+      <div class="mp-about">${exit ? aboutRow('Odlazak', `${exit.how}, ${monthYear(exit.left)}`) + aboutRow('Postupci', exit.status) : ''}${
+        brief.after != null ? aboutRow('Poslije Vlade', `${career[brief.after][1]} (${career[brief.after][0]})`) : ''}${aboutRow(former ? 'Prije Vlade' : 'Prije toga', career[brief.previous][1])}${aboutRow('Obrazovanje', education[brief.education][1])}</div>
+      ${party.note || former ? `<p class="mp-subnote official-note">${former && party.club ? 'Navedena je stranka iz vremena mandata. ' : ''}${esc(party.note ?? '')}</p>` : ''}
+      <p class="mp-subnote cost-sources">Izvori: ${bioSources} ${party.source ? from(party.source) : ''} ${checked}</p></div>`;
   const cv = timeline('Karijera', career) + timeline('Obrazovanje', education) + timeline('Dužnosti u stranci', p.party_duties)
-    + `<p class="mp-subnote cost-sources">Izvor: ${from(p.source)} ${checked}</p>`;
-  const payTab = `<div class="section"><h3 class="section-label">Plaća</h3>
+    + `<p class="mp-subnote cost-sources">${p.sources ? 'Izvori' : 'Izvor'}: ${bioSources} ${checked}</p>`;
+  const formerPay = former && `<div class="section"><h3 class="section-label">Plaća u Vladi</h3>
+      <div class="cost-table">
+        <h4 class="cost-group">Pri odlasku</h4>
+        ${costRow('Bruto mjesečno', `osnovica ${p.pay.base.toLocaleString('hr-HR')} € × koeficijent ${p.pay.coefficient.toLocaleString('hr-HR', { minimumFractionDigits: 2 })}, uz do 20% za staž`, pay)}
+        <h4 class="cost-group">Ukupno od ${fmt(p.from)} do ${fmt(p.to)}</h4>
+        ${costRow('Bruto plaće', '', range(p.pay.total_gross_min, p.pay.total_gross_max))}
+        ${costRow('S doprinosom poslodavca', 'koliko plaćaju građani', range(p.pay.total_cost_min, p.pay.total_cost_max))}
+        ${costRow('Putovanja, reprezentacija, automobil', 'nismo pronašli troškove po ministru', NOT_PUBLISHED)}
+        <h4 class="cost-group">Nakon dužnosti</h4>
+        ${costRow('Naknada plaće', `najviše ${p.pay.after_months} mjeseci pune i ${p.pay.after_months} mjeseci pola plaće, bruto`, `do ${eur(p.pay.after_max)}`)}
+      </div>
+      <p class="mp-subnote">Izračun pokazuje što propisi predviđaju, a ne koliko je tko primio. Raspon ovisi o godinama staža, koje nisu objavljene. Naknada prestaje s novim poslom ili pravom na mirovinu, a službeni popis primatelja nismo pronašli.${p.pay.after_note ? ` ${esc(p.pay.after_note.text)} ${from(p.pay.after_note.source)}` : ''}</p>
+      <p class="mp-subnote cost-sources">Izvori: ${sourceLink(src.coefficients_and_seniority, 'koeficijenti i naknada')} ${sourceLink(src.base_2014, 'osnovica od 2014.')} ${sourceLink(src.base_947_18, 'osnovica od 2024.')} ${sourceLink(src.contributions_2014, 'doprinosi od 2014.')} ${sourceLink(src.contributions_2019, 'doprinosi od 2019.')} ${checked}</p></div>`;
+  const payTab = formerPay || `<div class="section"><h3 class="section-label">Plaća</h3>
       <div class="cost-table">
         <div class="cost-row cost-total"><div class="cost-label">Bruto mjesečno</div><div class="cost-value">${pay}</div></div>
         ${costRow('Osnovica', 'za državne dužnosnike', '947,18 €')}
@@ -2427,7 +2438,7 @@ function renderOfficial(id) {
     <div class="detail-header mp-header">
       ${p.photo ? `<img class="mp-photo" src="${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy">` : ''}
       <div>
-        <div class="detail-meta">${esc(p.role)}</div>
+        <div class="detail-meta">${esc(role)}</div>
         <h2 class="detail-title" tabindex="-1" data-focus>${esc(p.name)}</h2>
         <div class="detail-proposer-row">${party.club ? `<a class="proposer-chip" href="#/klub/${esc(party.club)}">${chip}</a>` : `<span class="proposer-chip">${chip}</span>`}</div>
       </div>

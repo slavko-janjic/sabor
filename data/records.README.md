@@ -14,5 +14,5 @@ Hand-kept; the weekly refresh does not touch them. Keys: the slug in `officials.
 - **Every entry:** stage, date, the person's response, and a link. Annulled and dropped cases are shown like the rest.
 - **Wording:** "nismo pronašli", never "nema" or "čist". An indictment is not a verdict. No family members.
 - **Convictions erased by law** (rehabilitation) must be removed.
-- `former`: ministers of Plenković's governments who left after a scandal or face a case. Not complete. `pid` marks a current MP, who uses the MP profile.
+- `former`: ministers of Plenković's governments who left after a scandal or face a case. Not complete. `pid` marks a current MP, who uses the MP profile. Their biography, party and pay are in `officials.json` `former`: add both together. Trezor has declarations only for people still in office in 2026, so only Dabro and Vlajčić have one.
 - **Known gap:** the commission opened a file on Jandroković's 2024 trip to the Euro; no outcome was found, so it is left out.

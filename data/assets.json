@@ -183,6 +183,53 @@
     }
    ]
   },
+  "1384": {
+   "page": "josip-dabro-pn4jvjar",
+   "filed": "2026-01-25",
+   "net_monthly": 3823.24,
+   "gross_monthly": 5490.81,
+   "other_annual": 331.82,
+   "savings": 35000,
+   "debt": 0,
+   "debt_payment": 0,
+   "property_total": 100000,
+   "property": [
+    {
+     "type": "Kuća s okućnicom",
+     "area": 1470,
+     "value": 100000,
+     "how": [
+      "kredit",
+      "poticajna stanogradnja"
+     ]
+    }
+   ],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "VW Passat",
+     "year": 2020,
+     "value": 17000
+    },
+    {
+     "type": "Motocikl",
+     "name": "Kawasaki",
+     "year": 2016,
+     "value": 8900
+    },
+    {
+     "type": "Motocikl",
+     "name": "Yamaha",
+     "year": 2017,
+     "value": 3500
+    },
+    {
+     "type": "Sat",
+     "name": "Breitling",
+     "value": 5600
+    }
+   ]
+  },
   "milanovic": {
    "page": "zoran-milanovic-plzbe8bs",
    "filed": "2026-01-30",
@@ -1133,6 +1180,39 @@
      "name": "VW Tiguan",
      "year": 2023,
      "value": 27970.88
+    }
+   ]
+  },
+  "vlajcic": {
+   "page": "david-vlajcic-plh9600h",
+   "filed": "2026-01-21",
+   "filed_as": "potpredsjednik Vlade i ministar",
+   "net_monthly": 4839.93,
+   "gross_monthly": 7168.64,
+   "other_annual": 132.72,
+   "savings": 19622.62,
+   "debt": 1400,
+   "debt_payment": 105.51,
+   "property_total": 150000,
+   "property": [
+    {
+     "type": "Kuća s okućnicom",
+     "area": 415,
+     "value": 150000,
+     "joint": true,
+     "how": [
+      "kredit",
+      "kupnja od štednje",
+      "drugi način"
+     ]
+    }
+   ],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "Peugeot 5008",
+     "year": 2018,
+     "value": 23000
     }
    ]
   }
