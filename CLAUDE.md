@@ -166,3 +166,23 @@ The weekly workflow runs all three. Hand-kept files:
 - `officials.json`: president, government and Sabor leaders for the "Vlada" page, loaded when it opens. Sources and what is left out: `officials.README.md`.
 
 A "za" vote is not always support: the Sabor often votes on a conclusion *not* to accept a proposal (`reversed: true`).
+
+---
+
+## 11. Adding or changing a page: design check (required)
+
+Do this before publishing any new page or section, or a visible redesign of one. Run a design critique skill (`design-critique`) and give it the whole site, not only the new page.
+
+1. **See the bigger picture.** Screenshot the new page beside the vote list, Zastupnici, Klubovi, Vlada, an MP profile and an official's profile, at 1200 px and 360 px wide.
+2. **Critique for consistency first**, then usability. Compare against the patterns below. A new pattern needs a reason.
+3. **Fix, then test:** no sideways scrolling, text size "large" and "xlarge", dark theme, keyboard focus, Back.
+
+Patterns to reuse:
+- **Lists of people or bodies:** the framed `.mp-table` with `sortHeader()`; groups as in `renderGovTable()`. On a phone, secondary columns move under the name (`.sc-club-inline`).
+- **Profiles:** back button that names and returns to the page the reader came from, `.detail-header` with photo, role line, name and party or club chip, then `subnav()` tabs with "Pregled" first.
+- **Overview:** `statCards()`, then a short summary. Don't repeat a fact on the same screen, and don't make a tab for one to three lines.
+- **Party or club:** always with its colour dot; grey when there is none.
+- **Money:** `range()` and `.cost-table`; say when it is calculated.
+- **Facts:** source link and date checked; "nije objavljeno" when nothing is published. Gaps, such as a vacant post, stay in the list as a row.
+- **Dropdowns:** the arrow has the same inset on the right as the text has on the left.
+- **Navigation:** a new top-level item must fit the phone menu at every text size.

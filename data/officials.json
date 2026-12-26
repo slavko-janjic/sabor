@@ -9,7 +9,7 @@
  "vacant": [
   {
    "role": "Ministar poljoprivrede, šumarstva i ribarstva",
-   "text": "Mjesto je prazno nakon razrješenja Davida Vlajčića. Ministarstvo privremeno vodi državni tajnik Ivan Matijević.",
+   "text": "Privremeno vodi državni tajnik Ivan Matijević.",
    "source": {
     "url": "https://tportal.hr/vijesti/clanak/jedan-datum-je-kljucan-u-plenkovicevoj-slagalici-u-igri-su-dva-ministarska-mjesta-20261222",
     "label": "tportal, 22. 12. 2026."
@@ -19,23 +19,57 @@
  "sabor": [
   {
    "pid": "938",
-   "role": "Predsjednik Sabora"
+   "role": "Predsjednik Sabora",
+   "party": {
+    "name": "HDZ",
+    "club": "979"
+   },
+   "coefficient": 7.86,
+   "gross_min": 7444.83,
+   "gross_max": 8933.8
   },
   {
    "pid": "984",
-   "role": "Potpredsjednik Sabora"
+   "role": "Potpredsjednik Sabora",
+   "party": {
+    "name": "HDZ",
+    "club": "979"
+   },
+   "coefficient": 7.14,
+   "gross_min": 6762.87,
+   "gross_max": 8115.44
   },
   {
    "pid": "919",
-   "role": "Potpredsjednica Sabora"
+   "role": "Potpredsjednica Sabora",
+   "party": {
+    "name": "SDP",
+    "club": "1009"
+   },
+   "coefficient": 7.14,
+   "gross_min": 6762.87,
+   "gross_max": 8115.44
   },
   {
    "pid": "918",
-   "role": "Potpredsjednik Sabora"
+   "role": "Potpredsjednik Sabora",
+   "party": {
+    "name": "SDP",
+    "club": "1009"
+   },
+   "coefficient": 7.14,
+   "gross_min": 6762.87,
+   "gross_max": 8115.44
   },
   {
    "pid": "1373",
-   "role": "Potpredsjednik Sabora"
+   "role": "Potpredsjednik Sabora",
+   "party": {
+    "name": "Nezavisni"
+   },
+   "coefficient": 7.14,
+   "gross_min": 6762.87,
+   "gross_max": 8115.44
   }
  ],
  "people": [
@@ -120,7 +154,11 @@
      "2007. – 2016.",
      "predsjednik SDP-a"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
   },
   {
    "slug": "plenkovic",
@@ -137,7 +175,8 @@
     "label": "Životopis na vlada.gov.hr"
    },
    "party": {
-    "name": "HDZ"
+    "name": "HDZ",
+    "club": "979"
    },
    "education": [
     [
@@ -212,7 +251,11 @@
      "2011. –",
      "član HDZ-a"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
   },
   {
    "slug": "medved",
@@ -229,7 +272,8 @@
     "label": "Životopis na vlada.gov.hr"
    },
    "party": {
-    "name": "HDZ"
+    "name": "HDZ",
+    "club": "979"
    },
    "education": [
     [
@@ -300,7 +344,11 @@
      "2020. –",
      "zamjenik predsjednika HDZ-a"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
   },
   {
    "slug": "bozinovic",
@@ -317,7 +365,8 @@
     "label": "Životopis na vlada.gov.hr"
    },
    "party": {
-    "name": "HDZ"
+    "name": "HDZ",
+    "club": "979"
    },
    "education": [
     [
@@ -424,7 +473,11 @@
      "",
      "član uprave Zaklade hrvatskog državnog zavjeta"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
   },
   {
    "slug": "butkovic",
@@ -441,7 +494,8 @@
     "label": "Životopis na vlada.gov.hr"
    },
    "party": {
-    "name": "HDZ"
+    "name": "HDZ",
+    "club": "979"
    },
    "education": [
     [
@@ -504,7 +558,11 @@
      "2005. –",
      "predsjednik Gradskog odbora HDZ-a Novog Vinodolskog"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
   },
   {
    "slug": "anusic",
@@ -521,7 +579,8 @@
     "label": "Životopis na vlada.gov.hr"
    },
    "party": {
-    "name": "HDZ"
+    "name": "HDZ",
+    "club": "979"
    },
    "education": [
     [
@@ -568,7 +627,11 @@
      "2011. –",
      "član HDZ-a"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
   },
   {
    "slug": "bacic",
@@ -585,7 +648,8 @@
     "label": "Životopis na vlada.gov.hr"
    },
    "party": {
-    "name": "HDZ"
+    "name": "HDZ",
+    "club": "979"
    },
    "education": [
     [
@@ -644,7 +708,11 @@
      "1990. –",
      "član HDZ-a"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
   },
   {
    "slug": "coric",
@@ -666,7 +734,8 @@
     "source": {
      "url": "https://sabor.hr/en/members-parliament/coric-tomislav-10-term",
      "label": "10. saziv Sabora"
-    }
+    },
+    "club": "979"
    },
    "education": [
     [
@@ -735,7 +804,11 @@
      "2003. – 2008.",
      "tajnik poslijediplomskog studija „Financije i bankarstvo“, Ekonomski fakultet Sveučilišta u Zagrebu"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
   },
   {
    "slug": "grlic-radman",
@@ -752,7 +825,8 @@
     "label": "Životopis na vlada.gov.hr"
    },
    "party": {
-    "name": "HDZ"
+    "name": "HDZ",
+    "club": "979"
    },
    "education": [
     [
@@ -839,7 +913,11 @@
      "2019. –",
      "predsjednik Odbora za vanjske i europske poslove HDZ-a"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 1
+   }
   },
   {
    "slug": "susnjar",
@@ -861,7 +939,8 @@
     "source": {
      "url": "https://kamenjar.com/dp-susnjar-sipic-brisanje-iz-clanstva/",
      "label": "vijest o članstvu"
-    }
+    },
+    "club": "957"
    },
    "education": [
     [
@@ -904,7 +983,11 @@
      "2020. –",
      "član Domovinskog pokreta"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 2,
+    "education": 2
+   }
   },
   {
    "slug": "vuckovic",
@@ -921,7 +1004,8 @@
     "label": "Životopis na vlada.gov.hr"
    },
    "party": {
-    "name": "HDZ"
+    "name": "HDZ",
+    "club": "979"
    },
    "education": [
     [
@@ -1012,7 +1096,11 @@
      "2009. – 2017.",
      "predsjednica Zajednice žena HDZ-a „Katarina Zrinski“ Dubrovačko-neretvanske županije"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 5
+   }
   },
   {
    "slug": "habijan",
@@ -1034,7 +1122,8 @@
     "source": {
      "url": "https://www.sabor.hr/en/members-parliament/habijan-damir-11-term",
      "label": "11. saziv Sabora"
-    }
+    },
+    "club": "979"
    },
    "education": [
     [
@@ -1071,7 +1160,11 @@
      "2007. – 2020.",
      "odvjetnik, Odvjetničko društvo Uskoković & Partneri"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 1
+   }
   },
   {
    "slug": "fuchs",
@@ -1088,7 +1181,8 @@
     "label": "Životopis na vlada.gov.hr"
    },
    "party": {
-    "name": "HDZ"
+    "name": "HDZ",
+    "club": "979"
    },
    "education": [
     [
@@ -1167,7 +1261,11 @@
      "",
      "član predsjedništva Odbora za znanost i obrazovanje HDZ-a"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
   },
   {
    "slug": "sipic",
@@ -1189,7 +1287,8 @@
     "source": {
      "url": "https://kamenjar.com/dp-susnjar-sipic-brisanje-iz-clanstva/",
      "label": "vijest o članstvu"
-    }
+    },
+    "club": "957"
    },
    "notice": {
     "text": "Podnio je ostavku 19. prosinca 2026. Prema medijima ostaje na dužnosti do zamjene, koja se očekuje sredinom siječnja 2027.",
@@ -1247,7 +1346,11 @@
      "",
      "potpredsjednik županijske organizacije i član predsjedništva Domovinskog pokreta"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 2,
+    "education": 0
+   }
   },
   {
    "slug": "obuljen-korzinek",
@@ -1264,7 +1367,8 @@
     "label": "Životopis na vlada.gov.hr"
    },
    "party": {
-    "name": "HDZ"
+    "name": "HDZ",
+    "club": "979"
    },
    "education": [
     [
@@ -1321,7 +1425,11 @@
      "1992. – 1996.",
      "stručna suradnica, Rektorat Sveučilišta u Zagrebu"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
   },
   {
    "slug": "glavina",
@@ -1338,7 +1446,8 @@
     "label": "Životopis na vlada.gov.hr"
    },
    "party": {
-    "name": "HDZ"
+    "name": "HDZ",
+    "club": "979"
    },
    "education": [
     [
@@ -1401,7 +1510,11 @@
      "2012. –",
      "član Odbora za turizam HDZ-a"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
   },
   {
    "slug": "mikus-zigman",
@@ -1476,7 +1589,11 @@
      "1994. – 1996.",
      "prevoditeljica i tumačica pri Hrvatskoj misiji podrške Promatračkoj misiji Europske zajednice"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 0
+   }
   },
   {
    "slug": "ruzic",
@@ -1493,7 +1610,8 @@
     "label": "Životopis na vlada.gov.hr"
    },
    "party": {
-    "name": "HDZ"
+    "name": "HDZ",
+    "club": "979"
    },
    "education": [
     [
@@ -1592,7 +1710,11 @@
      "2016. –",
      "član HDZ-a"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 4,
+    "education": 1
+   }
   },
   {
    "slug": "hrstic",
@@ -1614,7 +1736,8 @@
     "source": {
      "url": "https://www.tportal.hr/vijesti/clanak/ostvarila-povijesni-rezultat-za-istarski-hdz-i-sagradila-bolnicu-evo-tko-je-nova-ministrica-zdravstva-foto-20241121",
      "label": "tportal, 21. 11. 2024."
-    }
+    },
+    "club": "979"
    },
    "education": [
     [
@@ -1699,7 +1822,11 @@
      "1995. – 1997.",
      "liječnica na stažu, Dom zdravlja Dubrava"
     ]
-   ]
+   ],
+   "brief": {
+    "previous": 1,
+    "education": 1
+   }
   }
  ]
 }

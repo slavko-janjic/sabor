@@ -524,7 +524,20 @@
   .timeline .about-row { padding-bottom: 7px; border-bottom: 1px solid var(--gray-2); }
   .timeline .about-k { min-width: 112px; }
   .timeline + .mp-subnote, .mp-subnote + .timeline { margin-top: 12px; }
-  .official-notice { margin: 16px 0 24px; }
+  .official-notice { margin-bottom: 24px; }
+  .official-note { margin-top: 12px; }
+  /* Vlada: the scorecard table, split into groups */
+  .gov-pay { width: 1%; }
+  .gov-pay .sc-sort { text-align: right; }
+  td.gov-pay { font-family: var(--font-mono); font-size: calc(0.8125rem * var(--font-scale)); white-space: nowrap; }
+  .gov-table td.sc-club:nth-child(3) { white-space: nowrap; }
+  .gov-table tbody:not(:last-child) tr:last-child td { border-bottom: 1px solid var(--gray-2); }
+  .mp-table th.gov-pay, .mp-table td.gov-pay { text-align: right; }
+  .mp-table .gov-group th { padding-top: 22px; background: var(--bg); }
+  .gov-group h3 { font-family: var(--font-display); font-size: calc(1.125rem * var(--font-scale)); font-weight: 600; letter-spacing: -0.01em; }
+  .gov-note { display: block; font-size: calc(0.75rem * var(--font-scale)); font-weight: 400; margin-top: 2px; }
+  .gov-note .source-link { display: inline; text-decoration: underline; }
+  .gov-sources { margin-top: 16px; }
   .about-odbori { margin: 8px 0 0; padding-left: 18px; font-size: calc(0.8125rem * var(--font-scale)); color: var(--gray-4); }
   .about-odbori li { margin-bottom: 3px; }
   .mp-zivotopis { font-size: calc(0.875rem * var(--font-scale)); line-height: 1.6; color: var(--fg); margin: 0 0 18px; }
@@ -646,6 +659,8 @@
     .sc-part { width: 1%; white-space: nowrap; }
     .part-bar { display: none; }
     .mp-table .sc-club { display: none; }
+    .gov-table td.gov-pay { white-space: normal; }
+    .gov-table th.gov-pay { white-space: normal; }
     .sc-club-inline { display: block; font-size: calc(0.75rem * var(--font-scale)); font-weight: 400; color: var(--gray-4); margin-top: 2px; }
     .mp-table td.sc-name { padding-top: 11px; padding-bottom: 11px; }
   }
@@ -716,7 +731,7 @@
 
   <!-- MP PROFILE (reached from a scorecard row) -->
   <div id="mp-view" style="display:none">
-    <button class="back-btn" id="mp-back-btn"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg> Natrag na zastupnike</button>
+    <button class="back-btn" id="mp-back-btn"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg> <span id="mp-back-label">Natrag na zastupnike</span></button>
     <div id="mp-content"></div>
   </div>
 
@@ -1520,6 +1535,7 @@ function render() {
       shownHash = location.hash;
       return;
     }
+    document.getElementById('mp-back-label').textContent = st.from === 'vlada' ? 'Natrag na Vladu' : 'Natrag na zastupnike';
     renderMpProfile(slug);
     title = computeScorecard().find(r => r.slug === slug)?.name || 'Zastupnik';
   }
@@ -1548,7 +1564,7 @@ function backTo(name, hash) {
   if (history.state?.from === name) history.back(); else go(hash);
 }
 document.getElementById('back-btn').addEventListener('click', () => backTo('glasanja', listHash()));
-document.getElementById('mp-back-btn').addEventListener('click', () => backTo('zastupnici', '#/zastupnici'));
+document.getElementById('mp-back-btn').addEventListener('click', () => history.state?.from === 'vlada' ? history.back() : backTo('zastupnici', '#/zastupnici'));
 document.getElementById('klub-back-btn').addEventListener('click', () => backTo('klubovi', '#/klubovi'));
 document.getElementById('duznosnik-back-btn').addEventListener('click', () => backTo('vlada', '#/vlada'));
 document.getElementById('mp-return-go').addEventListener('click', () => backTo('glasanje', '#/glasanje/' + history.state.vote));
@@ -2021,7 +2037,7 @@ function buildMpProfile(slug) {
     <div class="detail-header mp-header">
       ${info && info.photo ? `<img class="mp-photo" src="${esc(info.photo)}" alt="${esc(r.name)}" loading="lazy">` : ''}
       <div>
-        <div class="detail-meta">${fmt(r.firstDate)} – ${fmt(r.lastDate)} · ${plural(r.seated, 'glasanje', 'glasanja')}</div>
+        <div class="detail-meta">${/Sabora$/.test(cost?.monthly_now?.role ?? '') ? esc(capitalize(cost.monthly_now.role)) + ' · ' : ''}${fmt(r.firstDate)} – ${fmt(r.lastDate)} · ${plural(r.seated, 'glasanje', 'glasanja')}</div>
         <h2 class="detail-title" tabindex="-1" data-focus>${esc(r.name)}</h2>
         <div class="detail-proposer-row">
           ${r.club_id ? `<a class="proposer-chip" href="#/klub/${esc(r.club_id)}">` : '<span class="proposer-chip">'}<span class="proposer-dot" style="background:${esc(color)}"></span>${esc(club)}${r.club_id ? '</a>' : '</span>'}
@@ -2219,44 +2235,78 @@ document.getElementById('mp-view').addEventListener('click', e => {
 // Hand-kept data, sources and limits: data/officials.README.md
 
 let officials = null;
+let govSort = { key: '', dir: 1 };       // '' keeps the official order; sorting works inside each group
 const NOT_PUBLISHED = 'nije objavljeno';
-const officialRow = (href, name, role, note) => `<li><a href="${href}">
-      <span><span class="ml-name">${esc(name)}</span><span class="ml-club">${esc(role)}</span></span><span class="ml-vote">${esc(note)}</span></a></li>`;
+const partyColor = party => clubs.find(c => c.id === party.club)?.color || 'var(--gray-3)';
+const partyDot = party => `<span class="club-dot" style="background:${esc(partyColor(party))}"></span>${esc(party.name ?? NOT_PUBLISHED)}`;
 
 function renderGovernment() {
-  const list = group => officials.people.filter(p => p.group === group)
-    .map(p => officialRow('#/duznosnik/' + esc(p.slug), p.name, p.role, p.party.name ?? 'stranka nije objavljena')).join('');
-  const leaders = officials.sabor.map(s => {
-    const slug = slugByPid.get(s.pid), r = computeScorecard().find(x => x.slug === slug);
-    return r ? officialRow('#/zastupnik/' + esc(slug), r.name, s.role, r.club || 'Nezavisni') : '';
-  }).join('');
-  const vacant = officials.vacant.map(v => `<div class="notice official-notice"><strong>${esc(v.role)}</strong>${esc(v.text)} ${sourceLink(v.source.url, esc(v.source.label))}</div>`).join('');
+  const { people, sabor, sources, checked } = officials;
   document.getElementById('vlada-content').innerHTML = `
-    <div class="scorecard-summary">${plural(officials.people.length + officials.sabor.length, 'dužnosnik', 'dužnosnika')} · provjereno ${fmt(officials.checked)}</div>
-    <div class="section"><h3 class="section-label">Predsjednik Republike</h3><ul class="ml-list">${list('predsjednik')}</ul></div>
-    <div class="section"><h3 class="section-label">Vlada</h3><ul class="ml-list">${list('vlada')}</ul>${vacant}</div>
-    <div class="section"><h3 class="section-label">Vrh Sabora</h3><ul class="ml-list">${leaders}</ul></div>
-    <p class="mp-subnote cost-sources">Izvori: ${sourceLink(officials.sources.government, 'članovi Vlade')} ${sourceLink(officials.sources.sabor, 'potpredsjednici Sabora')}</p>`;
+    <div class="scorecard-summary">${plural(people.length + sabor.length, 'dužnosnik', 'dužnosnika')} · provjereno ${fmt(checked)}</div>
+    <div id="gov-table"></div>
+    <p class="mp-subnote cost-sources gov-sources">Plaća je izračun prema propisima. Raspon ovisi o godinama staža. Izvori: ${sourceLink(sources.government, 'članovi Vlade')} ${sourceLink(sources.sabor, 'potpredsjednici Sabora')} ${sourceLink(sources.coefficients_and_seniority, 'koeficijenti')}</p>`;
+  renderGovTable();
   return 'Vlada';
 }
+
+function renderGovTable() {
+  const { key, dir } = govSort, th = sortHeader(govSort), { people, sabor, vacant } = officials;
+  const person = p => ({ ...p, href: '#/duznosnik/' + p.slug });
+  const leader = s => { const m = mpList.find(x => pid(x.slug) === s.pid); return m && { ...s, name: m.name, href: '#/zastupnik/' + m.slug }; };
+  const groups = [
+    ['Predsjednik Republike', people.filter(p => p.group === 'predsjednik').map(person), []],
+    ['Vlada', people.filter(p => p.group === 'vlada').map(person), vacant],
+    ['Vrh Sabora', sabor.map(leader).filter(Boolean), []],
+  ];
+  const value = { name: x => x.name, role: x => x.role, party: x => x.party.name ?? NOT_PUBLISHED, pay: x => x.coefficient }[key];
+  const compare = (a, b) => { const x = value(a), y = value(b); return (typeof x === 'string' ? x.localeCompare(y, 'hr') : x - y) * dir; };
+  const row = p => `<tr class="mp-row" data-href="${esc(p.href)}">
+      <td class="sc-name"><a href="${esc(p.href)}">${esc(p.name)}</a><span class="sc-club-inline">${esc(p.role)}</span><span class="sc-club-inline">${partyDot(p.party)}</span></td>
+      <td class="sc-club">${esc(p.role)}</td>
+      <td class="sc-club">${partyDot(p.party)}</td>
+      <td class="gov-pay">${range(p.gross_min, p.gross_max)}</td></tr>`;
+  const empty = v => `<tr class="mp-row--inactive">
+      <td class="sc-name">Mjesto je prazno<span class="sc-club-inline">${esc(v.role)}</span><span class="gov-note">${esc(v.text)} ${sourceLink(v.source.url, esc(v.source.label))}</span></td>
+      <td class="sc-club">${esc(v.role)}</td><td class="sc-club">—</td><td class="gov-pay">—</td></tr>`;
+  document.getElementById('gov-table').innerHTML = `
+    <table class="mp-table gov-table">
+      <thead><tr>${th('name', 'sc-name', 'Ime')}${th('role', 'sc-club', 'Dužnost')}${th('party', 'sc-club', 'Stranka')}${th('pay', 'gov-pay', 'Bruto mjesečno')}</tr></thead>
+      ${groups.map(([label, rows, gaps]) => `<tbody><tr class="gov-group"><th colspan="4" scope="rowgroup"><h3>${label}</h3></th></tr>${
+        (value ? rows.sort(compare) : rows).map(row).join('')}${gaps.map(empty).join('')}</tbody>`).join('')}
+    </table>`;
+}
+document.getElementById('vlada-content').addEventListener('click', e => {
+  if (e.target.closest('a')) return;
+  const key = e.target.closest('.sc-sort')?.dataset.key;
+  if (key) {
+    govSort = govSort.key === key ? { key, dir: -govSort.dir } : { key, dir: key === 'pay' ? -1 : 1 };
+    renderGovTable();
+    document.querySelector(`#gov-table .sc-sort[data-key="${key}"]`)?.focus();
+    return;
+  }
+  const row = e.target.closest('.mp-row[data-href]');
+  if (row) go(row.dataset.href);
+});
 
 function renderOfficial(id) {
   const el = document.getElementById('duznosnik-content'), p = officials.people.find(x => x.slug === id);
   if (!p) { el.innerHTML = '<div class="empty-state"><strong tabindex="-1" data-focus>Osoba nije pronađena</strong>Potražite je na stranici Vlada.</div>'; return 'Vlada'; }
   const src = officials.sources, checked = `provjereno ${fmt(officials.checked)}`;
   const from = s => sourceLink(s.url, esc(s.label));
-  const timeline = (label, rows) => `<div class="section"><h3 class="section-label">${label}</h3>${rows?.length
-    ? `<div class="mp-about timeline">${rows.map(([when, what]) => `<div class="about-row"><span class="about-k">${esc(when || 'bez godine')}</span><span>${esc(capitalize(what))}</span></div>`).join('')}</div>`
-    : `<p class="mp-subnote">${capitalize(NOT_PUBLISHED)}.</p>`}
-    <p class="mp-subnote cost-sources">Izvor: ${from(p.source)} ${checked}</p></div>`;
-  const pay = range(p.gross_min, p.gross_max);
+  const aboutRow = (k, v) => `<div class="about-row"><span class="about-k">${esc(k)}</span><span>${esc(capitalize(v))}</span></div>`;
+  const timeline = (label, rows) => rows?.length ? `<div class="section"><h3 class="section-label">${label}</h3>
+    <div class="mp-about timeline">${rows.map(([when, what]) => aboutRow(when || 'bez godine', what)).join('')}</div></div>` : '';
+  const pay = range(p.gross_min, p.gross_max), { career, education, brief, party } = p;
   const overview = `
-    ${statCards([['Stranka', esc(p.party.name ?? NOT_PUBLISHED), 'mp-card-range'], ['Bruto plaća mjesečno (izračun)', pay, 'mp-card-range']])}
     ${p.notice ? `<div class="notice official-notice">${esc(p.notice.text)} ${from(p.notice.source)}</div>` : ''}
-    <div class="section"><h3 class="section-label">Stranka</h3>
-      <p class="mp-subnote">${esc(p.party.note ?? 'Prema službenom životopisu.')}</p>
-      ${p.party_duties?.length ? `<div class="mp-about timeline">${p.party_duties.map(([when, what]) => `<div class="about-row"><span class="about-k">${esc(when || 'bez godine')}</span><span>${esc(capitalize(what))}</span></div>`).join('')}</div>` : ''}
-      <p class="mp-subnote cost-sources">Izvori: ${p.party.source ? from(p.party.source) : ''} ${from(p.source)} ${checked}</p></div>`;
+    ${statCards([['Na dužnosti od', career[0][0].match(/\d{4}/)[0] + '.'], ['Bruto plaća mjesečno (izračun)', pay, 'mp-card-range']])}
+    <div class="section"><h3 class="section-label">Ukratko</h3>
+      <div class="mp-about">${aboutRow('Prije toga', career[brief.previous][1])}${aboutRow('Obrazovanje', education[brief.education][1])}</div>
+      ${party.note ? `<p class="mp-subnote official-note">${esc(party.note)}</p>` : ''}
+      <p class="mp-subnote cost-sources">Izvori: ${from(p.source)} ${party.source ? from(party.source) : ''} ${checked}</p></div>`;
+  const cv = timeline('Karijera', career) + timeline('Obrazovanje', education) + timeline('Dužnosti u stranci', p.party_duties)
+    + `<p class="mp-subnote cost-sources">Izvor: ${from(p.source)} ${checked}</p>`;
   const payTab = `<div class="section"><h3 class="section-label">Plaća</h3>
       <div class="cost-table">
         <div class="cost-row cost-total"><div class="cost-label">Bruto mjesečno</div><div class="cost-value">${pay}</div></div>
@@ -2266,14 +2316,16 @@ function renderOfficial(id) {
       </div>
       <p class="mp-subnote">Izračun pokazuje što propisi predviđaju, a ne koliko je tko primio. Raspon ovisi o godinama staža, koje nisu objavljene.</p>
       <p class="mp-subnote cost-sources">Izvori: ${sourceLink(src.coefficients_and_seniority, 'koeficijenti')} ${sourceLink(src.base_947_18, 'osnovica')} ${checked}</p></div>`;
-  const tabs = [['', 'Pregled', overview], ['karijera', 'Karijera', timeline('Karijera', p.career)], ['obrazovanje', 'Obrazovanje', timeline('Obrazovanje', p.education)], ['placa', 'Plaća', payTab]];
+  const tabs = [['', 'Pregled', overview], ['zivotopis', 'Životopis', cv], ['placa', 'Plaća', payTab]];
   const tab = pickTab(tabs);
+  const chip = `<span class="proposer-dot" style="background:${esc(partyColor(party))}"></span>${esc(party.name ?? 'Stranka nije objavljena')}`;
   el.innerHTML = `
     <div class="detail-header mp-header">
       ${p.photo ? `<img class="mp-photo" src="${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy">` : ''}
       <div>
         <div class="detail-meta">${esc(p.role)}</div>
         <h2 class="detail-title" tabindex="-1" data-focus>${esc(p.name)}</h2>
+        <div class="detail-proposer-row">${party.club ? `<a class="proposer-chip" href="#/klub/${esc(party.club)}">${chip}</a>` : `<span class="proposer-chip">${chip}</span>`}</div>
       </div>
     </div>
     ${subnav(tabs, tab)}
