@@ -521,6 +521,10 @@
   .about-row { display: flex; gap: 10px; font-size: calc(0.875rem * var(--font-scale)); align-items: baseline; }
   .about-row > span:last-child { flex: 1; min-width: 0; overflow-wrap: anywhere; }
   .about-k { font-family: var(--font-mono); font-size: calc(0.6875rem * var(--font-scale)); text-transform: uppercase; letter-spacing: 0.05em; color: var(--gray-4); min-width: 134px; flex-shrink: 0; }
+  .timeline .about-row { padding-bottom: 7px; border-bottom: 1px solid var(--gray-2); }
+  .timeline .about-k { min-width: 112px; }
+  .timeline + .mp-subnote, .mp-subnote + .timeline { margin-top: 12px; }
+  .official-notice { margin: 16px 0 24px; }
   .about-odbori { margin: 8px 0 0; padding-left: 18px; font-size: calc(0.8125rem * var(--font-scale)); color: var(--gray-4); }
   .about-odbori li { margin-bottom: 3px; }
   .mp-zivotopis { font-size: calc(0.875rem * var(--font-scale)); line-height: 1.6; color: var(--fg); margin: 0 0 18px; }
@@ -628,6 +632,12 @@
     .main-nav { order: 3; flex: 0 0 calc(100% + 2 * var(--page-pad-x)); margin: 22px calc(-1 * var(--page-pad-x)) 0; border-top: 1px solid var(--gray-2); }
     .nav-link { flex: 1 1 0; min-width: 0; padding: 14px 2px; letter-spacing: 0.03em; }
     .main-nav .nav-link:first-child { border-left: none; }
+    :root[data-fontsize="large"] .nav-link { letter-spacing: 0; }
+    /* At 140% four sections no longer fit side by side: two rows of two */
+    :root[data-fontsize="xlarge"] .main-nav { flex-wrap: wrap; }
+    :root[data-fontsize="xlarge"] .nav-link { flex-basis: 50%; }
+    :root[data-fontsize="xlarge"] .nav-link:nth-child(odd) { border-left: none; }
+    :root[data-fontsize="xlarge"] .nav-link:nth-child(n+3) { border-top: 1px solid var(--gray-2); }
     .main-nav .nav-link:last-child { border-right: none; }
 
     /* Scorecard: drop the Z/P/S/N columns + the bar, club moves under the full name */
@@ -653,6 +663,7 @@
       <a class="nav-link active" data-section="glasanja" href="#/glasanja">Glasanja</a>
       <a class="nav-link" data-section="zastupnici" href="#/zastupnici">Zastupnici</a>
       <a class="nav-link" data-section="klubovi" href="#/klubovi">Klubovi</a>
+      <a class="nav-link" data-section="vlada" href="#/vlada">Vlada</a>
     </nav>
     <button class="settings-btn" id="settings-btn" aria-label="Postavke i pristupačnost" title="Postavke i pristupačnost" aria-haspopup="dialog"></button>
   </div>
@@ -717,6 +728,16 @@
   <div id="klub-view" style="display:none">
     <button class="back-btn" id="klub-back-btn"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg> Natrag na klubove</button>
     <div id="klub-content"></div>
+  </div>
+
+  <!-- VLADA SECTION (president, government, Sabor leadership) + one official's page -->
+  <div id="vlada-view" style="display:none">
+    <h2 class="sr-only" tabindex="-1" data-focus>Vlada i vrh države</h2>
+    <div id="vlada-content"></div>
+  </div>
+  <div id="duznosnik-view" style="display:none">
+    <button class="back-btn" id="duznosnik-back-btn"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg> Natrag na Vladu</button>
+    <div id="duznosnik-content"></div>
   </div>
 
   <!-- Sticky return pill — appears when an MP profile is opened from a vote's seating chart -->
@@ -1430,7 +1451,7 @@ document.getElementById('skip-link').addEventListener('click', e => {
 });
 
 const VIEWS = { glasanja: 'list-view', glasanje: 'detail-view', zastupnici: 'zastupnici-view', zastupnik: 'mp-view',
-  klubovi: 'klubovi-view', klub: 'klub-view' };
+  klubovi: 'klubovi-view', klub: 'klub-view', vlada: 'vlada-view', duznosnik: 'duznosnik-view' };
 function render() {
   const { name, id, params } = parseHash();
   const st = history.state || {};
@@ -1440,7 +1461,7 @@ function render() {
     node.style.display = k === view ? 'block' : 'none';
     node.classList.toggle('view-on', k === view);
   }
-  const section = view.startsWith('zastupni') ? 'zastupnici' : view.startsWith('klub') ? 'klubovi' : 'glasanja';
+  const section = view.startsWith('zastupni') ? 'zastupnici' : view.startsWith('klub') ? 'klubovi' : view === 'vlada' || view === 'duznosnik' ? 'vlada' : 'glasanja';
   document.querySelectorAll('.nav-link').forEach(b => {
     const on = b.dataset.section === section;
     b.classList.toggle('active', on);
@@ -1468,6 +1489,24 @@ function render() {
   } else if (view === 'zastupnici') { renderScorecard(); title = 'Zastupnici'; }
   else if (view === 'klubovi') { renderClubs(); title = 'Klubovi'; }
   else if (view === 'klub') title = renderClub(id);
+  else if (view === 'vlada' || view === 'duznosnik') {
+    const el = document.getElementById(view + '-content');
+    if (!officials) {               // loads with the first visit to this section
+      el.innerHTML = '<div class="section-placeholder"><h2 class="placeholder-text" tabindex="-1" data-focus>Učitavanje…</h2></div>';
+      const hash = location.hash;
+      getJson('data/officials.json').then(data => { officials = data; }).then(() => {
+        if (location.hash !== hash) return;
+        const refocus = el.contains(document.activeElement);
+        render();
+        if (refocus) document.querySelector('.app .view-on [data-focus]')?.focus({ preventScroll: true });
+      }, e => {
+        console.error(e);
+        el.innerHTML = '<div class="empty-state"><strong>Podaci se nisu učitali</strong>Provjerite internetsku vezu i osvježite stranicu.</div>';
+      });
+      return;
+    }
+    title = view === 'vlada' ? renderGovernment() : renderOfficial(id);
+  }
   else {
     const slug = canonSlug(id);
     if (!profile.ready) {           // bios and costs load with the first profile
@@ -1511,6 +1550,7 @@ function backTo(name, hash) {
 document.getElementById('back-btn').addEventListener('click', () => backTo('glasanja', listHash()));
 document.getElementById('mp-back-btn').addEventListener('click', () => backTo('zastupnici', '#/zastupnici'));
 document.getElementById('klub-back-btn').addEventListener('click', () => backTo('klubovi', '#/klubovi'));
+document.getElementById('duznosnik-back-btn').addEventListener('click', () => backTo('vlada', '#/vlada'));
 document.getElementById('mp-return-go').addEventListener('click', () => backTo('glasanje', '#/glasanje/' + history.state.vote));
 document.getElementById('mp-return-x').addEventListener('click', () => {
   history.replaceState({ ...history.state, vote: null }, '');
@@ -2174,6 +2214,73 @@ document.getElementById('mp-view').addEventListener('click', e => {
   const slug = e.target.closest('.seat')?.dataset.mp;
   if (slug) go('#/zastupnik/' + slug);
 });
+
+// ── Vlada: president, government, Sabor leadership ─────────────────────────────
+// Hand-kept data, sources and limits: data/officials.README.md
+
+let officials = null;
+const NOT_PUBLISHED = 'nije objavljeno';
+const officialRow = (href, name, role, note) => `<li><a href="${href}">
+      <span><span class="ml-name">${esc(name)}</span><span class="ml-club">${esc(role)}</span></span><span class="ml-vote">${esc(note)}</span></a></li>`;
+
+function renderGovernment() {
+  const list = group => officials.people.filter(p => p.group === group)
+    .map(p => officialRow('#/duznosnik/' + esc(p.slug), p.name, p.role, p.party.name ?? 'stranka nije objavljena')).join('');
+  const leaders = officials.sabor.map(s => {
+    const slug = slugByPid.get(s.pid), r = computeScorecard().find(x => x.slug === slug);
+    return r ? officialRow('#/zastupnik/' + esc(slug), r.name, s.role, r.club || 'Nezavisni') : '';
+  }).join('');
+  const vacant = officials.vacant.map(v => `<div class="notice official-notice"><strong>${esc(v.role)}</strong>${esc(v.text)} ${sourceLink(v.source.url, esc(v.source.label))}</div>`).join('');
+  document.getElementById('vlada-content').innerHTML = `
+    <div class="scorecard-summary">${plural(officials.people.length + officials.sabor.length, 'dužnosnik', 'dužnosnika')} · provjereno ${fmt(officials.checked)}</div>
+    <div class="section"><h3 class="section-label">Predsjednik Republike</h3><ul class="ml-list">${list('predsjednik')}</ul></div>
+    <div class="section"><h3 class="section-label">Vlada</h3><ul class="ml-list">${list('vlada')}</ul>${vacant}</div>
+    <div class="section"><h3 class="section-label">Vrh Sabora</h3><ul class="ml-list">${leaders}</ul></div>
+    <p class="mp-subnote cost-sources">Izvori: ${sourceLink(officials.sources.government, 'članovi Vlade')} ${sourceLink(officials.sources.sabor, 'potpredsjednici Sabora')}</p>`;
+  return 'Vlada';
+}
+
+function renderOfficial(id) {
+  const el = document.getElementById('duznosnik-content'), p = officials.people.find(x => x.slug === id);
+  if (!p) { el.innerHTML = '<div class="empty-state"><strong tabindex="-1" data-focus>Osoba nije pronađena</strong>Potražite je na stranici Vlada.</div>'; return 'Vlada'; }
+  const src = officials.sources, checked = `provjereno ${fmt(officials.checked)}`;
+  const from = s => sourceLink(s.url, esc(s.label));
+  const timeline = (label, rows) => `<div class="section"><h3 class="section-label">${label}</h3>${rows?.length
+    ? `<div class="mp-about timeline">${rows.map(([when, what]) => `<div class="about-row"><span class="about-k">${esc(when || 'bez godine')}</span><span>${esc(capitalize(what))}</span></div>`).join('')}</div>`
+    : `<p class="mp-subnote">${capitalize(NOT_PUBLISHED)}.</p>`}
+    <p class="mp-subnote cost-sources">Izvor: ${from(p.source)} ${checked}</p></div>`;
+  const pay = range(p.gross_min, p.gross_max);
+  const overview = `
+    ${statCards([['Stranka', esc(p.party.name ?? NOT_PUBLISHED), 'mp-card-range'], ['Bruto plaća mjesečno (izračun)', pay, 'mp-card-range']])}
+    ${p.notice ? `<div class="notice official-notice">${esc(p.notice.text)} ${from(p.notice.source)}</div>` : ''}
+    <div class="section"><h3 class="section-label">Stranka</h3>
+      <p class="mp-subnote">${esc(p.party.note ?? 'Prema službenom životopisu.')}</p>
+      ${p.party_duties?.length ? `<div class="mp-about timeline">${p.party_duties.map(([when, what]) => `<div class="about-row"><span class="about-k">${esc(when || 'bez godine')}</span><span>${esc(capitalize(what))}</span></div>`).join('')}</div>` : ''}
+      <p class="mp-subnote cost-sources">Izvori: ${p.party.source ? from(p.party.source) : ''} ${from(p.source)} ${checked}</p></div>`;
+  const payTab = `<div class="section"><h3 class="section-label">Plaća</h3>
+      <div class="cost-table">
+        <div class="cost-row cost-total"><div class="cost-label">Bruto mjesečno</div><div class="cost-value">${pay}</div></div>
+        ${costRow('Osnovica', 'za državne dužnosnike', '947,18 €')}
+        ${costRow('Koeficijent', esc(p.role), p.coefficient.toLocaleString('hr-HR', { minimumFractionDigits: 2 }))}
+        ${costRow('Dodatak za staž', '0,5% za svaku godinu', '0 – 20%')}
+      </div>
+      <p class="mp-subnote">Izračun pokazuje što propisi predviđaju, a ne koliko je tko primio. Raspon ovisi o godinama staža, koje nisu objavljene.</p>
+      <p class="mp-subnote cost-sources">Izvori: ${sourceLink(src.coefficients_and_seniority, 'koeficijenti')} ${sourceLink(src.base_947_18, 'osnovica')} ${checked}</p></div>`;
+  const tabs = [['', 'Pregled', overview], ['karijera', 'Karijera', timeline('Karijera', p.career)], ['obrazovanje', 'Obrazovanje', timeline('Obrazovanje', p.education)], ['placa', 'Plaća', payTab]];
+  const tab = pickTab(tabs);
+  el.innerHTML = `
+    <div class="detail-header mp-header">
+      ${p.photo ? `<img class="mp-photo" src="${esc(p.photo)}" alt="${esc(p.name)}" loading="lazy">` : ''}
+      <div>
+        <div class="detail-meta">${esc(p.role)}</div>
+        <h2 class="detail-title" tabindex="-1" data-focus>${esc(p.name)}</h2>
+      </div>
+    </div>
+    ${subnav(tabs, tab)}
+    ${tab[2]}`;
+  el.querySelector('.mp-photo')?.addEventListener('error', e => e.target.remove());
+  return p.name;
+}
 
 // ── Settings (density + text size, persisted to localStorage) ────────────────────
 

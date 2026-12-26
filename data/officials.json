@@ -1,0 +1,1705 @@
+{
+ "checked": "2026-12-26",
+ "sources": {
+  "coefficients_and_seniority": "https://www.zakon.hr/z/519/zakon-o-obvezama-i-pravima-drzavnih-duznosnika",
+  "base_947_18": "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_07_88_1532.html",
+  "government": "https://vlada.gov.hr/clanovi-vlade/128",
+  "sabor": "https://www.sabor.hr/hr/zastupnici/potpredsjednici"
+ },
+ "vacant": [
+  {
+   "role": "Ministar poljoprivrede, šumarstva i ribarstva",
+   "text": "Mjesto je prazno nakon razrješenja Davida Vlajčića. Ministarstvo privremeno vodi državni tajnik Ivan Matijević.",
+   "source": {
+    "url": "https://tportal.hr/vijesti/clanak/jedan-datum-je-kljucan-u-plenkovicevoj-slagalici-u-igri-su-dva-ministarska-mjesta-20261222",
+    "label": "tportal, 22. 12. 2026."
+   }
+  }
+ ],
+ "sabor": [
+  {
+   "pid": "938",
+   "role": "Predsjednik Sabora"
+  },
+  {
+   "pid": "984",
+   "role": "Potpredsjednik Sabora"
+  },
+  {
+   "pid": "919",
+   "role": "Potpredsjednica Sabora"
+  },
+  {
+   "pid": "918",
+   "role": "Potpredsjednik Sabora"
+  },
+  {
+   "pid": "1373",
+   "role": "Potpredsjednik Sabora"
+  }
+ ],
+ "people": [
+  {
+   "slug": "milanovic",
+   "name": "Zoran Milanović",
+   "g": "m",
+   "group": "predsjednik",
+   "role": "Predsjednik Republike Hrvatske",
+   "coefficient": 9.3,
+   "gross_min": 8808.77,
+   "gross_max": 10570.53,
+   "source": {
+    "url": "https://www.predsjednik.hr/en/president/",
+    "label": "Životopis na predsjednik.hr (engleski)"
+   },
+   "party": {
+    "name": "Nije član stranke",
+    "note": "Predsjednik po članku 96. Ustava nakon izbora mora dati ostavku na članstvo u stranci. Prije toga bio je član SDP-a, a stranku je vodio od 2007. do 2016.",
+    "source": {
+     "url": "https://www.ombudsman.hr/wp-content/uploads/2023/09/Ustav-Republike-Hrvatske.pdf",
+     "label": "Ustav, članak 96."
+    }
+   },
+   "notice": {
+    "text": "Drugi mandat počeo je 18. veljače 2025.",
+    "source": {
+     "url": "https://www.predsjednik.hr/en/news/president-milanovics-inauguration-set-for-18-february-at-the-office-of-the-president-of-the-republic/",
+     "label": "predsjednik.hr"
+    }
+   },
+   "education": [
+    [
+     "1998.",
+     "magistarski studij prava Europske unije, Flamansko sveučilište u Bruxellesu (VUB)"
+    ],
+    [
+     "",
+     "diplomirao pravo, Sveučilište u Zagrebu (Rektorova nagrada 1991.)"
+    ]
+   ],
+   "career": [
+    [
+     "2020. –",
+     "predsjednik Republike Hrvatske (izabran na izborima 2019./2020. i ponovno 2024./2025.)"
+    ],
+    [
+     "nakon 2016.",
+     "konzultant"
+    ],
+    [
+     "2011. – 2016.",
+     "predsjednik Vlade Republike Hrvatske"
+    ],
+    [
+     "2008. –",
+     "zastupnik u Hrvatskom saboru, do 2011. predsjednik Kluba zastupnika SDP-a"
+    ],
+    [
+     "2003.",
+     "pomoćnik ministra vanjskih poslova za političke multilateralne poslove"
+    ],
+    [
+     "1996. – 1999.",
+     "savjetnik u Misiji RH pri EU-u i NATO-u u Bruxellesu"
+    ],
+    [
+     "1994.",
+     "politički savjetnik u mirovnoj misiji OESS-a u Azerbajdžanu"
+    ],
+    [
+     "1993. –",
+     "Ministarstvo vanjskih poslova"
+    ],
+    [
+     "",
+     "vježbenik na Trgovačkom sudu u Zagrebu"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2007. – 2016.",
+     "predsjednik SDP-a"
+    ]
+   ]
+  },
+  {
+   "slug": "plenkovic",
+   "name": "Andrej Plenković",
+   "g": "m",
+   "group": "vlada",
+   "role": "Predsjednik Vlade",
+   "coefficient": 7.86,
+   "gross_min": 7444.83,
+   "gross_max": 8933.8,
+   "photo": "https://vlada.gov.hr/UserDocsImages/novi_web25/o-vladi/andrej-plenkovic-nova.jpg?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/zivotopis/45442",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ"
+   },
+   "education": [
+    [
+     "2002.",
+     "magistrirao međunarodno javno i privatno pravo, Pravni fakultet u Zagrebu"
+    ],
+    [
+     "2002.",
+     "položio pravosudni ispit"
+    ],
+    [
+     "1999.",
+     "položio ispit za diplomatskog savjetnika, Diplomatska akademija"
+    ],
+    [
+     "1997.",
+     "položio državni stručni ispit"
+    ],
+    [
+     "1993.",
+     "diplomirao na Pravnom fakultetu u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2016. –",
+     "predsjednik Vlade Republike Hrvatske"
+    ],
+    [
+     "2013. – 2016.",
+     "zastupnik u Europskom parlamentu"
+    ],
+    [
+     "2012. – 2013.",
+     "zastupnik promatrač u Europskom parlamentu"
+    ],
+    [
+     "2011. – 2013.",
+     "zastupnik u Hrvatskom saboru"
+    ],
+    [
+     "2010. – 2011.",
+     "državni tajnik za europske integracije, MVEP"
+    ],
+    [
+     "2005. – 2010.",
+     "zamjenik veleposlanika RH u Francuskoj"
+    ],
+    [
+     "2002. – 2005.",
+     "zamjenik šefa Misije RH pri Europskoj uniji u Bruxellesu"
+    ],
+    [
+     "1997. – 2001.",
+     "načelnik Odjela za europske integracije, MVP"
+    ],
+    [
+     "1994. – 1997.",
+     "Uprava za multilateralne poslove, Ured zamjenika ministra, Odjel za analitiku, MVP"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2016. –",
+     "predsjednik HDZ-a"
+    ],
+    [
+     "2011. – 2016.",
+     "član Središnjeg odbora HDZ-a"
+    ],
+    [
+     "2011. –",
+     "član HDZ-a"
+    ]
+   ]
+  },
+  {
+   "slug": "medved",
+   "name": "Tomo Medved",
+   "g": "m",
+   "group": "vlada",
+   "role": "Potpredsjednik Vlade i ministar hrvatskih branitelja",
+   "coefficient": 7.14,
+   "gross_min": 6762.87,
+   "gross_max": 8115.44,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/5%20%C4%8Clanovi%20Vlade%20-%2015%20Vlada%20RH/Medved.png?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/tomo-medved/18618",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ"
+   },
+   "education": [
+    [
+     "2008.",
+     "poslovni ekonomist, Visoka poslovna škola Baltazar Adam Krčelić"
+    ],
+    [
+     "2005. – 2006.",
+     "Ratna škola „Ban Josip Jelačić“"
+    ],
+    [
+     "1995. – 1996.",
+     "Zapovjedno-stožerna škola „Blago Zadro“"
+    ]
+   ],
+   "career": [
+    [
+     "2020. –",
+     "potpredsjednik Vlade i ministar hrvatskih branitelja"
+    ],
+    [
+     "2016. – 2020.",
+     "ministar hrvatskih branitelja"
+    ],
+    [
+     "2007. – 2011.",
+     "načelnik uprave za personalne poslove Glavnog stožera OS RH"
+    ],
+    [
+     "2006. – 2007.",
+     "stožerni časnik za kopnenu vojsku u kabinetu načelnika Glavnog stožera OS RH"
+    ],
+    [
+     "2002. – 2005.",
+     "zapovjednik 1. gardijske brigade"
+    ],
+    [
+     "2000. – 2002.",
+     "načelnik odjela za taktičku doktrinu"
+    ],
+    [
+     "1997. – 2000.",
+     "načelnik operativnog odjela 1. HGZ"
+    ],
+    [
+     "1994. – 1997.",
+     "zapovjednik bojne 1. HGZ"
+    ],
+    [
+     "1993. – 1994.",
+     "načelnik stožera 1. gardijske brigade"
+    ],
+    [
+     "1992. – 1993.",
+     "zapovjednik bojne 1. gardijske brigade"
+    ],
+    [
+     "1991. – 1992.",
+     "zapovjednik satnije 1. gardijske brigade"
+    ],
+    [
+     "1990. – 1991.",
+     "pripadnik SJP MUP-a Rakitje"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2020. –",
+     "zamjenik predsjednika HDZ-a"
+    ]
+   ]
+  },
+  {
+   "slug": "bozinovic",
+   "name": "Davor Božinović",
+   "g": "m",
+   "group": "vlada",
+   "role": "Potpredsjednik Vlade i ministar unutarnjih poslova",
+   "coefficient": 7.14,
+   "gross_min": 6762.87,
+   "gross_max": 8115.44,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/5%20%C4%8Clanovi%20Vlade%20-%2015%20Vlada%20RH/Bo%C5%BEinovi%C4%87.png?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/davor-bozinovic-26400/26400",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ"
+   },
+   "education": [
+    [
+     "",
+     "diplomirao, magistrirao i doktorirao međunarodne odnose i nacionalnu sigurnost, Fakultet političkih znanosti Sveučilišta u Zagrebu"
+    ],
+    [
+     "",
+     "program „Leaders for the 21st Century“, George C. Marshall European Center for Security Studies, Garmisch-Partenkirchen"
+    ],
+    [
+     "",
+     "program „21st Century Governance“, Harvard Kennedy School Executive Education"
+    ]
+   ],
+   "career": [
+    [
+     "2019. –",
+     "potpredsjednik Vlade i ministar unutarnjih poslova"
+    ],
+    [
+     "2017.",
+     "ministar unutarnjih poslova"
+    ],
+    [
+     "2016.",
+     "predstojnik Ureda predsjednika Vlade"
+    ],
+    [
+     "2016.",
+     "veleposlanik u Ministarstvu vanjskih i europskih poslova"
+    ],
+    [
+     "2012.",
+     "promatrač u Europskom parlamentu"
+    ],
+    [
+     "2011.",
+     "zastupnik u Hrvatskom saboru"
+    ],
+    [
+     "2010.",
+     "ministar obrane"
+    ],
+    [
+     "2009.",
+     "državni tajnik za politička pitanja, MVP"
+    ],
+    [
+     "2008.",
+     "državni tajnik za europske integracije, MVP"
+    ],
+    [
+     "2005.",
+     "veleposlanik, šef Misije RH pri NATO-u"
+    ],
+    [
+     "2004.",
+     "predstojnik Ureda predsjednika Republike"
+    ],
+    [
+     "2002.",
+     "veleposlanik RH u Srbiji i Crnoj Gori"
+    ],
+    [
+     "2001.",
+     "privremeni otpravnik poslova Veleposlanstva RH u Beogradu"
+    ],
+    [
+     "2000.",
+     "koordinator za odnose sa SRJ u rangu veleposlanika, MVP"
+    ],
+    [
+     "1999.",
+     "pomoćnik u rangu veleposlanika, MVP"
+    ],
+    [
+     "1997.",
+     "zamjenik načelnika i načelnik Odjela za susjedne zemlje, MVP"
+    ],
+    [
+     "1996.",
+     "savjetnik u Veleposlanstvu RH u Sarajevu"
+    ],
+    [
+     "1994.",
+     "savjetnik u Veleposlanstvu RH u Sofiji"
+    ],
+    [
+     "1994.",
+     "viši savjetnik u Odjelu za konzularne poslove, MVP"
+    ],
+    [
+     "1990.",
+     "predsjednik Novačke komisije, Ministarstvo obrane"
+    ]
+   ],
+   "party_duties": [
+    [
+     "",
+     "međunarodni tajnik HDZ-a"
+    ],
+    [
+     "",
+     "član uprave Zaklade hrvatskog državnog zavjeta"
+    ]
+   ]
+  },
+  {
+   "slug": "butkovic",
+   "name": "Oleg Butković",
+   "g": "m",
+   "group": "vlada",
+   "role": "Potpredsjednik Vlade i ministar mora, prometa i infrastrukture",
+   "coefficient": 7.14,
+   "gross_min": 6762.87,
+   "gross_max": 8115.44,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/5%20%C4%8Clanovi%20Vlade%20-%2015%20Vlada%20RH/Butkovi%C4%87.png?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/oleg-butkovic/18249",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ"
+   },
+   "education": [
+    [
+     "2002.",
+     "diplomirao nautiku, Pomorski fakultet u Rijeci"
+    ],
+    [
+     "1998.",
+     "Pomorska škola Bakar"
+    ]
+   ],
+   "career": [
+    [
+     "2022. –",
+     "potpredsjednik Vlade i ministar mora, prometa i infrastrukture"
+    ],
+    [
+     "2016. – 2022.",
+     "ministar mora, prometa i infrastrukture"
+    ],
+    [
+     "2016.",
+     "ministar pomorstva, prometa i infrastrukture"
+    ],
+    [
+     "2005. – 2016.",
+     "gradonačelnik Novog Vinodolskog"
+    ],
+    [
+     "2003. – 2004.",
+     "predavač, Centar za izobrazbu pomoraca u Rijeci"
+    ],
+    [
+     "2000.",
+     "kadetura na motornom brodu Sv. Nikola"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2020. –",
+     "potpredsjednik HDZ-a"
+    ],
+    [
+     "2012. –",
+     "predsjednik Županijskog odbora HDZ-a Primorsko-goranske županije"
+    ],
+    [
+     "2012. –",
+     "član Središnjeg odbora HDZ-a"
+    ],
+    [
+     "2012. –",
+     "član predsjedništva Nacionalnog vijeća HDZ-a"
+    ],
+    [
+     "2012. –",
+     "predsjednik Odbora za promet, pomorstvo i veze HDZ-a"
+    ],
+    [
+     "2005. –",
+     "predsjednik Gradskog odbora HDZ-a Novog Vinodolskog"
+    ]
+   ]
+  },
+  {
+   "slug": "anusic",
+   "name": "Ivan Anušić",
+   "g": "m",
+   "group": "vlada",
+   "role": "Potpredsjednik Vlade i ministar obrane",
+   "coefficient": 7.14,
+   "gross_min": 6762.87,
+   "gross_max": 8115.44,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/Anu%C5%A1i%C4%87.jpg?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/ivan-anusic/39388",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ"
+   },
+   "education": [
+    [
+     "",
+     "Kineziološki fakultet u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2023. –",
+     "potpredsjednik Vlade i ministar obrane"
+    ],
+    [
+     "2017. – 2023.",
+     "župan Osječko-baranjske županije"
+    ],
+    [
+     "2015. – 2017.",
+     "zastupnik u Hrvatskom saboru (8. i 9. saziv)"
+    ],
+    [
+     "2005. – 2017.",
+     "načelnik Općine Antunovac"
+    ],
+    [
+     "2002. – 2005.",
+     "predsjednik i trener u Kick boxing klubu Antunovac"
+    ],
+    [
+     "1991. – 2001.",
+     "dragovoljac Domovinskog rata; Zbor narodne garde, Specijalna policija MUP-a Orao, Vojna policija i 3. gardijska brigada, umirovljen 2001."
+    ]
+   ],
+   "party_duties": [
+    [
+     "2020. –",
+     "potpredsjednik HDZ-a"
+    ],
+    [
+     "2014. –",
+     "predsjednik Županijskog odbora HDZ-a Osječko-baranjske županije (izabran 2014., ponovno dvije godine poslije)"
+    ],
+    [
+     "2011. –",
+     "član HDZ-a"
+    ]
+   ]
+  },
+  {
+   "slug": "bacic",
+   "name": "Branko Bačić",
+   "g": "m",
+   "group": "vlada",
+   "role": "Potpredsjednik Vlade i ministar prostornoga uređenja, graditeljstva i državne imovine",
+   "coefficient": 7.14,
+   "gross_min": 6762.87,
+   "gross_max": 8115.44,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/5%20%C4%8Clanovi%20Vlade%20-%2015%20Vlada%20RH/Ba%C4%8Di%C4%87.png?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/branko-bacic/37662",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ"
+   },
+   "education": [
+    [
+     "1982.",
+     "diplomirani inženjer geodezije, Geodetski fakultet Sveučilišta u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2023. –",
+     "potpredsjednik Vlade i ministar prostornoga uređenja, graditeljstva i državne imovine"
+    ],
+    [
+     "2003. – 2023.",
+     "zastupnik u Hrvatskom saboru"
+    ],
+    [
+     "2005. –",
+     "vijećnik u Županijskoj skupštini Dubrovačko-neretvanske županije, mandat u mirovanju"
+    ],
+    [
+     "2010. – 2011.",
+     "ministar zaštite okoliša, prostornog uređenja i graditeljstva"
+    ],
+    [
+     "2008. – 2010.",
+     "državni tajnik u Ministarstvu mora, prometa i infrastrukture"
+    ],
+    [
+     "2004. – 2008.",
+     "državni tajnik u Ministarstvu mora, turizma, prometa i razvitka"
+    ],
+    [
+     "1993. – 2004.",
+     "načelnik Općine Blato na Korčuli"
+    ],
+    [
+     "1982. – 1993.",
+     "Uprava za katastar i geodetske poslove (zaposlenik, direktor)"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2020. –",
+     "potpredsjednik HDZ-a"
+    ],
+    [
+     "2009. – 2012.",
+     "glavni tajnik HDZ-a"
+    ],
+    [
+     "2008. –",
+     "član Predsjedništva HDZ-a"
+    ],
+    [
+     "1990. –",
+     "član HDZ-a"
+    ]
+   ]
+  },
+  {
+   "slug": "coric",
+   "name": "Tomislav Ćorić",
+   "g": "m",
+   "group": "vlada",
+   "role": "Potpredsjednik Vlade i ministar financija",
+   "coefficient": 7.14,
+   "gross_min": 6762.87,
+   "gross_max": 8115.44,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/6%20%C4%8Clanovi%20Vlade%20-%2016%20Vlada%20RH/tomislav_coric_.jpg?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/tomislav-coric-46054/46054",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ",
+    "note": "Prema podacima Sabora za 10. saziv (do 2024.). Životopis na stranicama Vlade ne navodi stranku.",
+    "source": {
+     "url": "https://sabor.hr/en/members-parliament/coric-tomislav-10-term",
+     "label": "10. saziv Sabora"
+    }
+   },
+   "education": [
+    [
+     "2011.",
+     "doktor ekonomskih znanosti, Ekonomski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "2007.",
+     "magistar ekonomskih znanosti, Ekonomski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "2007.",
+     "monetarna politika, University of Greenwich, London"
+    ],
+    [
+     "2007.",
+     "program iz didaktike, psihologije, retorike, hrvatskog jezika i informatike, Filozofski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "2003.",
+     "diplomirani ekonomist, Ekonomski fakultet Sveučilišta u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2026. –",
+     "potpredsjednik Vlade i ministar financija"
+    ],
+    [
+     "2022. – 2026.",
+     "viceguverner Hrvatske narodne banke"
+    ],
+    [
+     "2020. – 2022.",
+     "ministar gospodarstva i održivog razvoja"
+    ],
+    [
+     "2017. – 2020.",
+     "ministar zaštite okoliša i energetike"
+    ],
+    [
+     "2016. – 2017.",
+     "ministar rada i mirovinskoga sustava"
+    ],
+    [
+     "2016.",
+     "zastupnik u Hrvatskome saboru"
+    ],
+    [
+     "2013. –",
+     "docent na Katedri za financije, Ekonomski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "2011. – 2013.",
+     "viši asistent na Katedri za financije, Ekonomski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "2003. – 2011.",
+     "asistent na Katedri za financije, Ekonomski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "2007. – 2009.",
+     "tajnik poslijediplomskog studija „Upravljanje financijskim institucijama“, Ekonomski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "2003. – 2008.",
+     "tajnik poslijediplomskog studija „Financije i bankarstvo“, Ekonomski fakultet Sveučilišta u Zagrebu"
+    ]
+   ]
+  },
+  {
+   "slug": "grlic-radman",
+   "name": "Gordan Grlić Radman",
+   "g": "m",
+   "group": "vlada",
+   "role": "Ministar vanjskih i europskih poslova",
+   "coefficient": 6.42,
+   "gross_min": 6080.9,
+   "gross_max": 7297.07,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/5%20%C4%8Clanovi%20Vlade%20-%2015%20Vlada%20RH/Grli%C4%87%20Radman.png?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/gordan-grlic-radman/26402",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ"
+   },
+   "education": [
+    [
+     "2010.",
+     "izbor u zvanje znanstvenog suradnika, Fakultet političkih znanosti Sveučilišta u Zagrebu"
+    ],
+    [
+     "2007.",
+     "doktorirao na Fakultetu političkih znanosti Sveučilišta u Zagrebu"
+    ],
+    [
+     "1997. – 2002.",
+     "poslijediplomski studij međunarodnih odnosa, Fakultet političkih znanosti Sveučilišta u Zagrebu"
+    ],
+    [
+     "1989. – 1991.",
+     "studij menadžmenta, Institut für Kaderschule, Bern"
+    ],
+    [
+     "1977. – 1982.",
+     "diplomirani agrarni ekonomist, Poljoprivredni fakultet Sveučilišta u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2019. –",
+     "ministar vanjskih i europskih poslova"
+    ],
+    [
+     "2017. – 2019.",
+     "veleposlanik RH u Njemačkoj"
+    ],
+    [
+     "2012. – 2017.",
+     "veleposlanik RH u Mađarskoj"
+    ],
+    [
+     "2005. – 2009.",
+     "član Radne skupine za pristupne pregovore s EU-om (poglavlja 15. i 30.)"
+    ],
+    [
+     "2004. – 2009.",
+     "načelnik Odjela za srednju Europu, MVEP"
+    ],
+    [
+     "2000. – 2004.",
+     "bilateralni politički poslovi u odjelima za srednju i zapadnu Europu"
+    ],
+    [
+     "1999. – 2000.",
+     "tajnik državnog ministarstva, MVEP"
+    ],
+    [
+     "1997. – 1999.",
+     "načelnik Odjela za ljudske resurse, MVEP"
+    ],
+    [
+     "1996. – 1997.",
+     "zamjenik veleposlanika RH u Mađarskoj"
+    ],
+    [
+     "1994. – 1996.",
+     "Veleposlanstvo RH u Bugarskoj"
+    ],
+    [
+     "1992. – 1994.",
+     "Veleposlanstvo RH u Švicarskoj"
+    ],
+    [
+     "1991. – 1992.",
+     "poslovni tajnik Medicinskog fakulteta Sveučilišta u Zagrebu"
+    ],
+    [
+     "1987. – 1991.",
+     "voditelj tima za istraživački razvoj, Melior-Haefliger AG, Švicarska"
+    ],
+    [
+     "1984. – 1987.",
+     "član tima za istraživački razvoj, Melior-Haefliger AG, Švicarska"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2019. –",
+     "predsjednik Odbora za vanjske i europske poslove HDZ-a"
+    ]
+   ]
+  },
+  {
+   "slug": "susnjar",
+   "name": "Ante Šušnjar",
+   "g": "m",
+   "group": "vlada",
+   "role": "Ministar gospodarstva",
+   "coefficient": 6.42,
+   "gross_min": 6080.9,
+   "gross_max": 7297.07,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/6%20%C4%8Clanovi%20Vlade%20-%2016%20Vlada%20RH/Susnjar.png.jpg?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/ante-susnjar/42423",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "Domovinski pokret",
+    "note": "Dana 19. prosinca 2026. odstupio je sa svih dužnosti u stranci. Stranka je isti dan objavila da su ispunjeni uvjeti za njegovo brisanje iz članstva; nije potvrđeno da je i provedeno.",
+    "source": {
+     "url": "https://kamenjar.com/dp-susnjar-sipic-brisanje-iz-clanstva/",
+     "label": "vijest o članstvu"
+    }
+   },
+   "education": [
+    [
+     "2020.",
+     "položio ispit za stečajnog upravitelja"
+    ],
+    [
+     "2009.",
+     "položio pravosudni ispit"
+    ],
+    [
+     "2006.",
+     "diplomirao na Pravnom fakultetu Sveučilišta u Splitu"
+    ]
+   ],
+   "career": [
+    [
+     "2024. –",
+     "ministar gospodarstva"
+    ],
+    [
+     "2020. –",
+     "stečajni upravitelj, uz odvjetničke poslove"
+    ],
+    [
+     "2012. –",
+     "odvjetnik i partner, odvjetničko društvo Potočnjak & Šušnjar"
+    ],
+    [
+     "2010. – 2012.",
+     "samostalni odvjetnik"
+    ],
+    [
+     "",
+     "odvjetnički vježbenik, odvjetničko društvo Bogdanović, Doliči & partneri"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2020. –",
+     "član Domovinskog pokreta"
+    ]
+   ]
+  },
+  {
+   "slug": "vuckovic",
+   "name": "Marija Vučković",
+   "g": "f",
+   "group": "vlada",
+   "role": "Ministrica zaštite okoliša i zelene tranzicije",
+   "coefficient": 6.42,
+   "gross_min": 6080.9,
+   "gross_max": 7297.07,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/6%20%C4%8Clanovi%20Vlade%20-%2016%20Vlada%20RH/vuckovic-4.jpg?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/marija-vuckovic/26403",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ"
+   },
+   "education": [
+    [
+     "2019.",
+     "certifikat za javnu nabavu, Ministarstvo gospodarstva, poduzetništva i obrta"
+    ],
+    [
+     "2016.",
+     "sudska vještakinja za financije i računovodstvo"
+    ],
+    [
+     "2012.",
+     "izbor u zvanje predavača, Sveučilište u Dubrovniku"
+    ],
+    [
+     "2007.",
+     "ispit za ovlaštenog investicijskog savjetnika, HANFA"
+    ],
+    [
+     "2005.",
+     "državni stručni ispit"
+    ],
+    [
+     "1999. – 2002.",
+     "magistra znanosti, Ekonomski fakultet u Zagrebu"
+    ],
+    [
+     "1992. – 1997.",
+     "diplomirana ekonomistica, Ekonomski fakultet u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2024. –",
+     "ministrica zaštite okoliša i zelene tranzicije"
+    ],
+    [
+     "2019. – 2024.",
+     "ministrica poljoprivrede"
+    ],
+    [
+     "2016. – 2019.",
+     "državna tajnica u Ministarstvu poljoprivrede"
+    ],
+    [
+     "2016.",
+     "pomoćnica ministra regionalnog razvoja i fondova EU-a"
+    ],
+    [
+     "2009. – 2016.",
+     "zamjenica dubrovačko-neretvanskog župana"
+    ],
+    [
+     "2005. – 2009.",
+     "rukovoditeljica komercijalnih i financijskih poslova, Luka Ploče Trgovina"
+    ],
+    [
+     "2004. – 2005.",
+     "stručna savjetnica, Ministarstvo vanjskih poslova i europskih integracija"
+    ],
+    [
+     "2002. – 2004.",
+     "rukovoditeljica komercijalnih i financijskih poslova, Luka Ploče Trgovina"
+    ],
+    [
+     "2000. – 2002.",
+     "voditeljica komercijalnih poslova, Luka Ploče Trgovina"
+    ],
+    [
+     "1998. – 2000.",
+     "referentica u Odjelu za marketing, Luka Ploče"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2019. –",
+     "predsjednica Stručnog odbora za regionalni razvoj i EU fondove Županijskog odbora HDZ-a Dubrovačko-neretvanske županije"
+    ],
+    [
+     "2018. –",
+     "predsjednica Gradskog odbora HDZ-a Ploče"
+    ],
+    [
+     "2016. – 2019.",
+     "članica Visokog časnog suda HDZ-a"
+    ],
+    [
+     "2009. – 2017.",
+     "predsjednica Zajednice žena HDZ-a „Katarina Zrinski“ Dubrovačko-neretvanske županije"
+    ]
+   ]
+  },
+  {
+   "slug": "habijan",
+   "name": "Damir Habijan",
+   "g": "m",
+   "group": "vlada",
+   "role": "Ministar pravosuđa, uprave i digitalne transformacije",
+   "coefficient": 6.42,
+   "gross_min": 6080.9,
+   "gross_max": 7297.07,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/5%20%C4%8Clanovi%20Vlade%20-%2015%20Vlada%20RH/Habijan.png?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/damir-habijan/40614",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ",
+    "note": "Prema podacima Sabora za 11. saziv. Životopis na stranicama Vlade ne navodi stranku.",
+    "source": {
+     "url": "https://www.sabor.hr/en/members-parliament/habijan-damir-11-term",
+     "label": "11. saziv Sabora"
+    }
+   },
+   "education": [
+    [
+     "2010.",
+     "položio pravosudni ispit"
+    ],
+    [
+     "2007.",
+     "diplomirani pravnik, Pravni fakultet Sveučilišta u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2024. –",
+     "ministar pravosuđa, uprave i digitalne transformacije"
+    ],
+    [
+     "2023. – 2024.",
+     "ministar gospodarstva i održivog razvoja"
+    ],
+    [
+     "2021. – 2023.",
+     "vijećnik u Gradskom vijeću Varaždina"
+    ],
+    [
+     "2020. – 2023.",
+     "zastupnik u Hrvatskome saboru"
+    ],
+    [
+     "2017. – 2021.",
+     "predsjednik Gradskog vijeća Varaždina"
+    ],
+    [
+     "2007. – 2020.",
+     "odvjetnik, Odvjetničko društvo Uskoković & Partneri"
+    ]
+   ]
+  },
+  {
+   "slug": "fuchs",
+   "name": "Radovan Fuchs",
+   "g": "m",
+   "group": "vlada",
+   "role": "Ministar znanosti, obrazovanja i mladih",
+   "coefficient": 6.42,
+   "gross_min": 6080.9,
+   "gross_max": 7297.07,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/5%20%C4%8Clanovi%20Vlade%20-%2015%20Vlada%20RH/Fuchs.png?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/radovan-fuchs/30010",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ"
+   },
+   "education": [
+    [
+     "1987.",
+     "doktor biomedicinskih znanosti (farmakologija i toksikologija), Biomedical Center, Uppsala, Royal Institute of Technology Stockholm"
+    ],
+    [
+     "1985.",
+     "magistar biomedicinskih znanosti, Sveučilište u Zagrebu"
+    ],
+    [
+     "1978.",
+     "diplomirao na Veterinarskom fakultetu Sveučilišta u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2024. –",
+     "ministar znanosti, obrazovanja i mladih"
+    ],
+    [
+     "2020. – 2024.",
+     "ministar znanosti i obrazovanja"
+    ],
+    [
+     "2018. – 2019.",
+     "posebni savjetnik predsjednika Vlade"
+    ],
+    [
+     "2012. –",
+     "pomoćnik ravnateljice za međunarodnu suradnju, Institut za medicinska istraživanja i medicinu rada"
+    ],
+    [
+     "2009. – 2012.",
+     "ministar znanosti, obrazovanja i športa"
+    ],
+    [
+     "2008. – 2009.",
+     "državni tajnik u Ministarstvu znanosti, obrazovanja i športa"
+    ],
+    [
+     "2004. – 2008.",
+     "pomoćnik ministra znanosti, obrazovanja i športa"
+    ],
+    [
+     "2001. – 2003.",
+     "znanstveni savjetnik, Institut za medicinska istraživanja i medicinu rada"
+    ],
+    [
+     "2000. – 2001.",
+     "direktor, Javno poduzeće ZGOS"
+    ],
+    [
+     "1993. – 2000.",
+     "pomoćnik ministra znanosti i tehnologije"
+    ],
+    [
+     "1991. – 1993.",
+     "znanstveni suradnik, Institut za medicinska istraživanja i medicinu rada"
+    ],
+    [
+     "1988. – 1993.",
+     "viši znanstveni suradnik, Institut za medicinska istraživanja i medicinu rada"
+    ],
+    [
+     "1985. – 1987.",
+     "znanstveni asistent, Biomedical Center, Uppsala"
+    ],
+    [
+     "1979. – 1984.",
+     "znanstveni asistent, Institut za medicinska istraživanja i medicinu rada"
+    ]
+   ],
+   "party_duties": [
+    [
+     "",
+     "član predsjedništva Odbora za znanost i obrazovanje HDZ-a"
+    ]
+   ]
+  },
+  {
+   "slug": "sipic",
+   "name": "Ivan Šipić",
+   "g": "m",
+   "group": "vlada",
+   "role": "Ministar demografije i useljeništva",
+   "coefficient": 6.42,
+   "gross_min": 6080.9,
+   "gross_max": 7297.07,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/6%20%C4%8Clanovi%20Vlade%20-%2016%20Vlada%20RH/Sipic.png.jpg?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/ivan-sipic/42424",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "Domovinski pokret",
+    "note": "Stranka je 19. prosinca 2026. objavila da su ispunjeni uvjeti za njegovo brisanje iz članstva; nije potvrđeno da je i provedeno.",
+    "source": {
+     "url": "https://kamenjar.com/dp-susnjar-sipic-brisanje-iz-clanstva/",
+     "label": "vijest o članstvu"
+    }
+   },
+   "notice": {
+    "text": "Podnio je ostavku 19. prosinca 2026. Prema medijima ostaje na dužnosti do zamjene, koja se očekuje sredinom siječnja 2027.",
+    "source": {
+     "url": "https://dnevnik.hr/vijesti/hrvatska/plenkovic-preslozio-vecinu-sada-trazi-dva-ministra-cini-se-da-nisu-pretjerano-zabrinuti---1022519.html",
+     "label": "dnevnik.hr, 22. 12. 2026."
+    }
+   },
+   "education": [
+    [
+     "1998.",
+     "diplomirani teolog, Katolički bogoslovni fakultet Sveučilišta u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2024. –",
+     "ministar demografije i useljeništva"
+    ],
+    [
+     "2024.",
+     "izabran za zastupnika u 11. sazivu Hrvatskog sabora"
+    ],
+    [
+     "2023. – 2024.",
+     "predsjednik Gradskoga vijeća Trilja"
+    ],
+    [
+     "2021. – 2023.",
+     "vijećnik u Gradskome vijeću Trilja"
+    ],
+    [
+     "2016. – 2020.",
+     "zastupnik u 9. sazivu Hrvatskoga sabora"
+    ],
+    [
+     "2008. – 2021.",
+     "gradonačelnik Trilja"
+    ],
+    [
+     "2005. – 2008.",
+     "zamjenik gradonačelnika Trilja"
+    ],
+    [
+     "2001. – 2005.",
+     "član Gradskog vijeća Trilja"
+    ],
+    [
+     "2000.",
+     "vjeroučitelj u osnovnim školama na području Cetinskog kraja"
+    ]
+   ],
+   "party_duties": [
+    [
+     "",
+     "potpredsjednik županijske organizacije i član predsjedništva Domovinskog pokreta"
+    ]
+   ]
+  },
+  {
+   "slug": "obuljen-korzinek",
+   "name": "Nina Obuljen Koržinek",
+   "g": "f",
+   "group": "vlada",
+   "role": "Ministrica kulture i medija",
+   "coefficient": 6.42,
+   "gross_min": 6080.9,
+   "gross_max": 7297.07,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/5%20%C4%8Clanovi%20Vlade%20-%2015%20Vlada%20RH/Obuljen%20-%20Kor%C5%BEinek.png?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/nina-obuljen-korzinek/19491",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ"
+   },
+   "education": [
+    [
+     "2013.",
+     "doktorica društvenih znanosti (politologija), Fakultet političkih znanosti Sveučilišta u Zagrebu"
+    ],
+    [
+     "2004.",
+     "magistrirala politologiju, Fakultet političkih znanosti Sveučilišta u Zagrebu"
+    ],
+    [
+     "1996.",
+     "diplomirala francuski jezik i komparativnu književnost, Filozofski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "1992.",
+     "diplomirala violinu, Muzička akademija"
+    ]
+   ],
+   "career": [
+    [
+     "2020. –",
+     "ministrica kulture i medija"
+    ],
+    [
+     "2016. – 2020.",
+     "ministrica kulture"
+    ],
+    [
+     "2012. – 2016.",
+     "znanstvena suradnica, Institut za razvoj i međunarodne odnose, Zagreb"
+    ],
+    [
+     "2006. – 2011.",
+     "pomoćnica ministra i državna tajnica u Ministarstvu kulture"
+    ],
+    [
+     "2000. – 2006.",
+     "znanstvena suradnica, Institut za razvoj i međunarodne odnose, Zagreb"
+    ],
+    [
+     "2000.",
+     "načelnica Odjela za UNESCO, Ministarstvo vanjskih poslova"
+    ],
+    [
+     "1998. – 2000.",
+     "šefica Kabineta ministra kulture"
+    ],
+    [
+     "1997. – 1998.",
+     "savjetnica u Uredu za ravnopravnost spolova, UNESCO, Pariz"
+    ],
+    [
+     "1992. – 1996.",
+     "stručna suradnica, Rektorat Sveučilišta u Zagrebu"
+    ]
+   ]
+  },
+  {
+   "slug": "glavina",
+   "name": "Tonči Glavina",
+   "g": "m",
+   "group": "vlada",
+   "role": "Ministar turizma i sporta",
+   "coefficient": 6.42,
+   "gross_min": 6080.9,
+   "gross_max": 7297.07,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/6%20%C4%8Clanovi%20Vlade%20-%2016%20Vlada%20RH/Glavina.png.jpg?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/tonci-glavina/42425",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ"
+   },
+   "education": [
+    [
+     "2003. – 2005.",
+     "magisterij poslovne ekonomije, Wesley College, Dover, SAD"
+    ],
+    [
+     "1999. – 2003.",
+     "studij poslovne ekonomije i marketinga, Wesley College, Dover, SAD"
+    ]
+   ],
+   "career": [
+    [
+     "2024. –",
+     "ministar turizma i sporta"
+    ],
+    [
+     "2017. – 2024.",
+     "državni tajnik u Ministarstvu turizma i sporta"
+    ],
+    [
+     "2014. – 2017.",
+     "direktor, Poduzetnički inkubator Klis"
+    ],
+    [
+     "2007. – 2017.",
+     "direktor strateškog upravljanja, Eklata, Split"
+    ],
+    [
+     "2005. – 2007.",
+     "projektni menadžer, Heritage Building Group, Jamison, SAD"
+    ],
+    [
+     "2003. – 2005.",
+     "direktor studentskog doma, Wesley College, Dover, SAD"
+    ],
+    [
+     "2002. – 2003.",
+     "pripravnik u marketingu i menadžmentu, Mills Corporation, Dover, SAD"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2021. –",
+     "potpredsjednik Zajednice poduzetnika i obrtnika HDZ-a"
+    ],
+    [
+     "2016. –",
+     "član Predsjedništva Županijskog odbora HDZ-a Splitsko-dalmatinske županije"
+    ],
+    [
+     "2014. –",
+     "predsjednik Zajednice poduzetnika i obrtnika HDZ-a Splitsko-dalmatinske županije"
+    ],
+    [
+     "2014. – 2017.",
+     "predsjednik Odbora za turizam HDZ-a Splita"
+    ],
+    [
+     "2012. –",
+     "član Odbora za turizam HDZ-a"
+    ]
+   ]
+  },
+  {
+   "slug": "mikus-zigman",
+   "name": "Nataša Mikuš Žigman",
+   "g": "f",
+   "group": "vlada",
+   "role": "Ministrica regionalnoga razvoja i fondova Europske unije",
+   "coefficient": 6.42,
+   "gross_min": 6080.9,
+   "gross_max": 7297.07,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/6%20%C4%8Clanovi%20Vlade%20-%2016%20Vlada%20RH/natasa_mikus_zigman_.jpg?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/natasa-mikus-zigman/44802",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": null,
+    "note": "Životopis na stranicama Vlade ne navodi stranku, a pouzdan drugi izvor nismo pronašli."
+   },
+   "education": [
+    [
+     "2009. – 2012.",
+     "sveučilišna specijalistica ekonomike Europske unije, Ekonomski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "1999. – 2000.",
+     "magisterij suvremenih europskih studija, Sussex European Institute, Brighton"
+    ],
+    [
+     "1990. – 1998.",
+     "profesorica germanistike i anglistike, Filozofski fakultet Sveučilišta u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2025. –",
+     "ministrica regionalnoga razvoja i fondova Europske unije"
+    ],
+    [
+     "2023. – 2025.",
+     "direktorica sektora Poslovna održivost i zelena transformacija, Podravka"
+    ],
+    [
+     "2020. – 2022.",
+     "državna tajnica u Ministarstvu gospodarstva i održivog razvoja"
+    ],
+    [
+     "2016. – 2020.",
+     "državna tajnica u Ministarstvu gospodarstva, poduzetništva i obrta"
+    ],
+    [
+     "2012. – 2016.",
+     "ravnateljica i zamjenica ravnatelja Središnje agencije za financiranje i ugovaranje programa i projekata EU-a"
+    ],
+    [
+     "2005. – 2011.",
+     "zamjenica državnog tajnika Središnjeg državnog ureda za razvojnu strategiju i koordinaciju fondova EU-a"
+    ],
+    [
+     "2005.",
+     "menadžerica za razvoj poslovanja, British Council"
+    ],
+    [
+     "2000. – 2005.",
+     "stručna suradnica i načelnica Odjela za nacionalne programe, Ministarstvo europskih integracija"
+    ],
+    [
+     "1997. – 1999.",
+     "pomoćnica šefa ureda, BCEOM"
+    ],
+    [
+     "1994. – 1996.",
+     "prevoditeljica i tumačica pri Hrvatskoj misiji podrške Promatračkoj misiji Europske zajednice"
+    ]
+   ]
+  },
+  {
+   "slug": "ruzic",
+   "name": "Alen Ružić",
+   "g": "m",
+   "group": "vlada",
+   "role": "Ministar rada, mirovinskoga sustava, obitelji i socijalne politike",
+   "coefficient": 6.42,
+   "gross_min": 6080.9,
+   "gross_max": 7297.07,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/6%20%C4%8Clanovi%20Vlade%20-%2016%20Vlada%20RH/alen-ruzic.jpg?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/alen-ruzic/46182",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ"
+   },
+   "education": [
+    [
+     "2007. – 2009.",
+     "uža specijalizacija iz kardiologije, KBC Sestre milosrdnice"
+    ],
+    [
+     "2007.",
+     "doktorat znanosti, Medicinski fakultet u Osijeku"
+    ],
+    [
+     "1999. – 2003.",
+     "specijalizacija iz interne medicine, KBC Rijeka"
+    ],
+    [
+     "2000. – 2002.",
+     "specijalistički studij „Interna medicina“, Medicinski fakultet u Rijeci"
+    ],
+    [
+     "1997. – 1999.",
+     "magistarski studij „Biomedicina“, Medicinski fakultet u Rijeci"
+    ],
+    [
+     "1998.",
+     "položio državni ispit"
+    ],
+    [
+     "1997.",
+     "diplomirao na Medicinskom fakultetu u Rijeci"
+    ]
+   ],
+   "career": [
+    [
+     "2026. –",
+     "ministar rada, mirovinskoga sustava, obitelji i socijalne politike"
+    ],
+    [
+     "2026.",
+     "v. d. pročelnika Katedre za internu medicinu, Medicinski fakultet Sveučilišta u Rijeci"
+    ],
+    [
+     "2024. –",
+     "redoviti profesor u trajnom izboru, Medicinski fakultet Sveučilišta u Rijeci"
+    ],
+    [
+     "2022. –",
+     "predstojnik Klinike za bolesti srca i krvnih žila, KBC Rijeka"
+    ],
+    [
+     "2020. – 2026.",
+     "ravnatelj KBC-a Rijeka"
+    ],
+    [
+     "2020. –",
+     "predsjednik Savjeta za znanost Sveučilišta u Rijeci"
+    ],
+    [
+     "2020. – 2025.",
+     "pomoćnik rektorice Sveučilišta u Rijeci za biomedicinu i zdravstvo"
+    ],
+    [
+     "2018. – 2024.",
+     "redoviti profesor, Medicinski fakultet Sveučilišta u Rijeci"
+    ],
+    [
+     "2017. – 2020.",
+     "prorektor Sveučilišta u Rijeci za znanost i umjetnost"
+    ],
+    [
+     "2015. – 2021.",
+     "pročelnik Zavoda za kardiomiopatije, zatajivanje srca i bolesti srčanih zalistaka, KBC Rijeka"
+    ],
+    [
+     "2013. – 2018.",
+     "izvanredni profesor, Medicinski fakultet Sveučilišta u Rijeci"
+    ],
+    [
+     "2008. – 2013.",
+     "docent, Medicinski fakultet Sveučilišta u Rijeci"
+    ],
+    [
+     "2006. – 2011.",
+     "pročelnik Zavoda za kardiologiju i kardiološku rehabilitaciju, Thalassotherapia Opatija"
+    ]
+   ],
+   "party_duties": [
+    [
+     "2021. –",
+     "član Županijskog odbora HDZ-a Primorsko-goranske županije"
+    ],
+    [
+     "2021. –",
+     "član Gradskog odbora HDZ-a Rijeke"
+    ],
+    [
+     "2016. –",
+     "član HDZ-a"
+    ]
+   ]
+  },
+  {
+   "slug": "hrstic",
+   "name": "Irena Hrstić",
+   "g": "f",
+   "group": "vlada",
+   "role": "Ministrica zdravstva",
+   "coefficient": 6.42,
+   "gross_min": 6080.9,
+   "gross_max": 7297.07,
+   "photo": "https://vlada.gov.hr/UserDocsImages/00%20Foto%20mobitel/Europski%20semestar/%C4%8Clanovi%20Vlade/6%20%C4%8Clanovi%20Vlade%20-%2016%20Vlada%20RH/portret_hrstic.jpg?preset=cv-image",
+   "source": {
+    "url": "https://vlada.gov.hr/irena-hrstic/43342",
+    "label": "Životopis na vlada.gov.hr"
+   },
+   "party": {
+    "name": "HDZ",
+    "note": "Prema medijima iz 2024. Životopis na stranicama Vlade ne navodi stranku.",
+    "source": {
+     "url": "https://www.tportal.hr/vijesti/clanak/ostvarila-povijesni-rezultat-za-istarski-hdz-i-sagradila-bolnicu-evo-tko-je-nova-ministrica-zdravstva-foto-20241121",
+     "label": "tportal, 21. 11. 2024."
+    }
+   },
+   "education": [
+    [
+     "2015. – 2016.",
+     "zdravstveni menadžment, Visoko učilište Effectus, Zagreb"
+    ],
+    [
+     "2008.",
+     "doktorica znanosti, Medicinski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "2008.",
+     "usavršavanje, Medical School Hannover"
+    ],
+    [
+     "2005.",
+     "usavršavanje, Toronto University Hospital"
+    ],
+    [
+     "2002.",
+     "usavršavanje, Academic Medical Center Amsterdam"
+    ],
+    [
+     "2001. – 2003.",
+     "uža specijalizacija iz gastroenterologije s hepatologijom, KBC Rebro, Zagreb"
+    ],
+    [
+     "2001.",
+     "magistra znanosti, Medicinski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "1998. – 2000.",
+     "poslijediplomski studij biomedicine, Medicinski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "1997. – 2001.",
+     "specijalizacija iz interne medicine, KBC Rebro, Zagreb"
+    ],
+    [
+     "1988. – 1994.",
+     "Medicinski fakultet Sveučilišta u Zagrebu"
+    ]
+   ],
+   "career": [
+    [
+     "2024. –",
+     "ministrica zdravstva"
+    ],
+    [
+     "2024.",
+     "državna tajnica u Ministarstvu zdravstva"
+    ],
+    [
+     "2019. –",
+     "docentica, Medicinski fakultet Sveučilišta Jurja Dobrile u Puli"
+    ],
+    [
+     "2015. –",
+     "naslovna docentica, Medicinski fakultet Sveučilišta u Rijeci"
+    ],
+    [
+     "2013. – 2024.",
+     "ravnateljica Opće bolnice Pula"
+    ],
+    [
+     "2013. – 2019.",
+     "docentica, Medicinski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "2012. – 2013.",
+     "rukovoditeljica Djelatnosti za internu medicinu, Opća bolnica Pula"
+    ],
+    [
+     "2009. – 2012.",
+     "viša asistentica, Medicinski fakultet Sveučilišta u Zagrebu"
+    ],
+    [
+     "1997. – 2012.",
+     "odjelna liječnica i gastroenterologinja, KBC Zagreb"
+    ],
+    [
+     "1995. – 1997.",
+     "liječnica na stažu, Dom zdravlja Dubrava"
+    ]
+   ]
+  }
+ ]
+}
