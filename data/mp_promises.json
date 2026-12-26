@@ -1,0 +1,3207 @@
+{
+ "generated": "2026-12-26",
+ "graded_count": 10,
+ "listed_count": 44,
+ "provisional": true,
+ "rules": {
+  "what_counts": "Osobno izrečeno, dovoljno konkretno za provjeru, s datumom i poveznicom na izvor. Obećanje u ime stranke broji se samo ako ga je zastupnik/ca izrekao/la osobno. Klupski prijedlozi i amandmani računaju se kao pokušaj.",
+  "wording": "Obećanja su sažeta, nisu doslovni citati.",
+  "min_judged": 3,
+  "no_promise_text": "Nije pronađeno obećanje koje se može provjeriti. To ne znači da ga nije bilo.",
+  "grades": [
+   {
+    "min": 90,
+    "grade": 5
+   },
+   {
+    "min": 70,
+    "grade": 4
+   },
+   {
+    "min": 50,
+    "grade": 3
+   },
+   {
+    "min": 30,
+    "grade": 2
+   },
+   {
+    "min": 0,
+    "grade": 1
+   }
+  ],
+  "coverage": "Pretraženo je svih 150 zastupnika. Ocjenu ima samo 10, jer većina nije dala tri obećanja kojima se može provjeriti ishod.",
+  "provisional_text": "Ocjene su privremene do kraja mandata 2028.",
+  "limits": "Rezultat nije uvijek zasluga zastupnika. Oporbeni zastupnik kojem su svi pokušaji odbijeni ne može dobiti više od 75 bodova, a šest od deset ocijenjenih bilo je na strani vlasti."
+ },
+ "outcomes": {
+  "kept": {
+   "label": "Ispunjeno",
+   "score": 100,
+   "meaning": "Ostvareno je, a zastupnik/ca je glasao/la za to ili pomogao/la."
+  },
+  "on_track": {
+   "label": "Na dobrom putu",
+   "score": 75,
+   "meaning": "Napredak je brži od proteka mandata ili su radovi u tijeku."
+  },
+  "attempted": {
+   "label": "Pokušano, blokirano",
+   "score": 75,
+   "meaning": "Oporba: podržan je prijedlog, amandman ili glasovanje koje je odbijeno ili nije raspravljeno."
+  },
+  "partly": {
+   "label": "Djelomično",
+   "score": 50,
+   "meaning": "Ostvaren je dio ili se za to zalagalo bez punog rezultata."
+  },
+  "behind": {
+   "label": "Kasni",
+   "score": 25,
+   "meaning": "Malo napretka."
+  },
+  "broken": {
+   "label": "Prekršeno",
+   "score": 0,
+   "meaning": "Učinjeno je suprotno od obećanog."
+  },
+  "open": {
+   "label": "Nije ocijenjeno",
+   "score": null,
+   "meaning": "Prerano, nejasno ili nema dovoljno dokaza. Ne ulazi u ocjenu."
+  }
+ },
+ "by_mp": {
+  "938-gordan-jandrokovic": {
+   "grade": 4,
+   "average": 83.3,
+   "judged_count": 3,
+   "no_grade_reason": null,
+   "note": null,
+   "promises": [
+    {
+     "text": "Prosječna plaća od 1.600 eura",
+     "date": "2024-04-05",
+     "said_for_party": true,
+     "source": "https://www.tportal.hr/vijesti/clanak/jandrokovic-kampanja-oporbe-je-destruktivna-nasa-se-temelji-na-jasnim-planovima-20240405",
+     "outcome": "on_track",
+     "score": 75,
+     "what_happened": "Prosječna neto plaća u listopadu 2026. bila je 1.555 eura.",
+     "evidence": [
+      "https://www.nhs.hr/novosti/prosjecna_mjesecna_neto_placa_za_listopad_2026_iznosila_1_555_eura_73400/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Prosječna mirovina od 750 eura",
+     "date": "2024-04-05",
+     "said_for_party": true,
+     "source": "https://www.tportal.hr/vijesti/clanak/jandrokovic-kampanja-oporbe-je-destruktivna-nasa-se-temelji-na-jasnim-planovima-20240405",
+     "outcome": "on_track",
+     "score": 75,
+     "what_happened": "S 577 eura u ožujku 2024. narasla je na 729 eura u lipnju 2026., bez uračunate inflacije.",
+     "evidence": [
+      "https://www.mirovinsko.hr/UserDocsImages/statistika/Osnovni-podatci-2024/osnovni-podatci-2024-4-HR.pdf",
+      "https://www.mirovinsko.hr/UserDocsImages/statistika/Osnovni-podatci-2026/osnovni-podatci-2026-7-HR.pdf"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Godina dana mirovinskog staža po djetetu",
+     "date": "2024-04-05",
+     "said_for_party": true,
+     "source": "https://www.tportal.hr/vijesti/clanak/jandrokovic-kampanja-oporbe-je-destruktivna-nasa-se-temelji-na-jasnim-planovima-20240405",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Dodani staž povećan je sa 6 na 12 mjeseci od 1. srpnja 2025. Glas za zakon.",
+     "evidence": [
+      "https://sabor.hr/en/press/news/parliament-adopts-new-pension-insurance-act-entry-force-1-july"
+     ],
+     "vote_ids": [
+      "136742"
+     ]
+    }
+   ]
+  },
+  "926-arsen-bauk": {
+   "grade": 4,
+   "average": 83.3,
+   "judged_count": 3,
+   "no_grade_reason": null,
+   "note": null,
+   "promises": [
+    {
+     "text": "Bez koalicije s HDZ-om",
+     "date": "2024-04-01",
+     "said_for_party": false,
+     "source": "https://www.nacional.hr/arsen-bauk-bilo-bi-logicno-da-u-sdp-ovoj-vecini-nakon-izbora-budu-i-saborski-zastupnici-nacionalnih-manjina/",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "SDP je ostao u oporbi.",
+     "evidence": [
+      "https://parlametar.hr/zastupnica/926-arsen-bauk"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Novi glavni državni odvjetnik",
+     "date": "2024-04-01",
+     "said_for_party": false,
+     "source": "https://www.nacional.hr/arsen-bauk-bilo-bi-logicno-da-u-sdp-ovoj-vecini-nakon-izbora-budu-i-saborski-zastupnici-nacionalnih-manjina/",
+     "outcome": "attempted",
+     "score": 75,
+     "what_happened": "Glas za prijedlog o razrješenju 11. travnja 2025. Prijedlog nije prošao.",
+     "evidence": [
+      "https://parlametar.hr/zastupnica/926-arsen-bauk"
+     ],
+     "vote_ids": [
+      "136684"
+     ]
+    },
+    {
+     "text": "Ukidanje zakona Lex AP",
+     "date": "2024-04-01",
+     "said_for_party": false,
+     "source": "https://www.nacional.hr/arsen-bauk-bilo-bi-logicno-da-u-sdp-ovoj-vecini-nakon-izbora-budu-i-saborski-zastupnici-nacionalnih-manjina/",
+     "outcome": "attempted",
+     "score": 75,
+     "what_happened": "Klub je predložio zakon (P.Z. 16). U pregledanim zapisnicima još nije raspravljen.",
+     "evidence": [
+      "https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjeni-kaznenog-zakona-s-konacnim-prijedlogom-zakona-hitni-6"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Priuštivi stanovi za najam",
+     "date": "2024-04-01",
+     "said_for_party": false,
+     "source": "https://www.nacional.hr/arsen-bauk-bilo-bi-logicno-da-u-sdp-ovoj-vecini-nakon-izbora-budu-i-saborski-zastupnici-nacionalnih-manjina/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "SDP je u listopadu 2025. predstavio prijedloge, ali zakonski prijedlog nije pronađen.",
+     "evidence": [
+      "https://www.novilist.hr/novosti/hrvatska/mostarac-iznio-prijedloge-sdp-a-za-priustivo-stanovanje-novca-ima-usmjerite-ga-gdje-treba"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "854-miro-bulj": {
+   "grade": 4,
+   "average": 81.2,
+   "judged_count": 4,
+   "no_grade_reason": null,
+   "note": "Dva su obećanja dana u ulozi gradonačelnika Sinja. Ono o porezu na nekretnine još nije u potpunosti potvrđeno.",
+   "promises": [
+    {
+     "text": "Bez poreza na nekretnine u Sinju",
+     "date": "2024-11-30",
+     "said_for_party": false,
+     "source": "https://n1info.hr/vijesti/bulj-necu-uvesti-porez-na-nekretnine-u-sinju-unatoc-mogucim-sankcijama/",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Obećano u ulozi gradonačelnika. Zakonski minimum od 0,60 eura po m² ipak vrijedi, a nije potvrđeno da Grad nije donio odluku.",
+     "evidence": [
+      "https://financije.hr/stize-uplatnica-za-porez-na-nekretnine-koliko-cete-platiti-ovisi-o-lokaciji/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Porez na dohodak u Sinju ispod 18 %",
+     "date": "2024-12-10",
+     "said_for_party": false,
+     "source": "https://parlametar.hr/zastupnica/854-miro-bulj",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Obećano u Saboru, u ulozi gradonačelnika. Stopa je 15 % od 1. siječnja 2027.",
+     "evidence": [
+      "https://narodne-novine.nn.hr/eli/sluzbeni/2026/118/1409/pdf"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Amandmani za cestu, školu i kninsku bolnicu",
+     "date": "2025-12-02",
+     "said_for_party": false,
+     "source": "https://parlametar.hr/zastupnica/854-miro-bulj",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Obećano u Saboru. Pronađen je amandman za cestu, a druga dva nisu.",
+     "evidence": [
+      "https://sabor.hr/sites/default/files/uploads/sabor/2025-11-27/172801/AMANDMAN__Miro_Bulj_HR_CESTE_PRORACUN_2026_9.pdf"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Besplatni vrtići",
+     "date": "2024-04-11",
+     "said_for_party": false,
+     "source": "https://sibenik.in/hrvatska/nikola-grmoja-'necemo-kao-prosla-vlada-sluziti-bankama-korporacijama-i-tajkunima'/",
+     "outcome": "attempted",
+     "score": 75,
+     "what_happened": "Amandman od 100 milijuna eura, koji je obuhvaćao i vatrogastvo, odbijen je.",
+     "evidence": [
+      "https://vijesti.hrt.hr/hrvatska/sabor-o-amandmanima-na-prijedlog-drzavnoga-proracuna-za-2025-11893100"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Šestosatno radno vrijeme za majke",
+     "date": "2024-04-11",
+     "said_for_party": false,
+     "source": "https://sibenik.in/hrvatska/nikola-grmoja-'necemo-kao-prosla-vlada-sluziti-bankama-korporacijama-i-tajkunima'/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Naknada od 308 eura za bake koje čuvaju unuke",
+     "date": "2024-04-11",
+     "said_for_party": false,
+     "source": "https://sibenik.in/hrvatska/nikola-grmoja-'necemo-kao-prosla-vlada-sluziti-bankama-korporacijama-i-tajkunima'/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "922-anamarija-blazevic": {
+   "grade": 4,
+   "average": 81.2,
+   "judged_count": 4,
+   "no_grade_reason": null,
+   "note": null,
+   "promises": [
+    {
+     "text": "Nacionalni plan stambene politike",
+     "date": "2024-04-04",
+     "said_for_party": true,
+     "source": "https://pozeski.hr/hdz-ova-lista-u-petoj-izbornoj-jedinci-ni-jedno-mjesto-u-slavoniji-nece-biti-zaboravljeno/",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Vlada je plan donijela 26. ožujka 2025.",
+     "evidence": [
+      "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_03_56_714.html"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Veća naknada za novorođeno dijete",
+     "date": "2024-04-04",
+     "said_for_party": true,
+     "source": "https://pozeski.hr/hdz-ova-lista-u-petoj-izbornoj-jedinci-ni-jedno-mjesto-u-slavoniji-nece-biti-zaboravljeno/",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Povećana je s 309 na 618 eura. Glas za zakon.",
+     "evidence": [
+      "https://vlada.gov.hr/vijesti/udvostrucuje-se-iznos-jednokratne-naknade-za-novorodjeno-dijete-limit-naknade-za-roditeljski-dopust-raste-na-3000-eura/43719?lang=hr"
+     ],
+     "vote_ids": [
+      "136631"
+     ]
+    },
+    {
+     "text": "Veća roditeljska naknada",
+     "date": "2024-04-04",
+     "said_for_party": true,
+     "source": "https://pozeski.hr/hdz-ova-lista-u-petoj-izbornoj-jedinci-ni-jedno-mjesto-u-slavoniji-nece-biti-zaboravljeno/",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Najviši iznos povećan je s 995 na 3.000 eura. Glas za zakon.",
+     "evidence": [
+      "https://vlada.gov.hr/vijesti/udvostrucuje-se-iznos-jednokratne-naknade-za-novorodjeno-dijete-limit-naknade-za-roditeljski-dopust-raste-na-3000-eura/43719?lang=hr"
+     ],
+     "vote_ids": [
+      "136631"
+     ]
+    },
+    {
+     "text": "Veći dječji doplatak",
+     "date": "2024-04-04",
+     "said_for_party": true,
+     "source": "https://pozeski.hr/hdz-ova-lista-u-petoj-izbornoj-jedinci-ni-jedno-mjesto-u-slavoniji-nece-biti-zaboravljeno/",
+     "outcome": "behind",
+     "score": 25,
+     "what_happened": "Do prosinca 2026. nije povećan. Najavljen je novi zakon.",
+     "evidence": [
+      "https://www.dalmacijadanas.hr/vrijeme-je-darivanja-to-zna-i-vlada-potpore-za-novorodeno-dijete-rastu-ministar-najavio-i-novi-zakon-o-djecjem-doplatku/"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1393-veselko-gabricevic": {
+   "grade": 4,
+   "average": 75.0,
+   "judged_count": 3,
+   "no_grade_reason": null,
+   "note": null,
+   "promises": [
+    {
+     "text": "Godišnji dodatak na mirovinu uređen zakonom",
+     "date": "2024-04-12",
+     "said_for_party": true,
+     "source": "https://www.index.hr/clanak.aspx?id=2555857",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Glas za zakon 27. lipnja 2025. Dodatak je prvi put isplaćen u prosincu 2025.",
+     "evidence": [
+      "https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-mirovinskom-osiguranju-drugo-citanje-pze-br-155?t=154993&tid=213657",
+      "https://www.sabor.hr/sites/default/files/uploads/sabor/2026-06-26/112803/IZVJ_HZMO_2025.pdf"
+     ],
+     "vote_ids": [
+      "136742"
+     ]
+    },
+    {
+     "text": "Mirovine veće za 30 %, prosjek od 750 eura",
+     "date": "2024-04-12",
+     "said_for_party": true,
+     "source": "https://www.index.hr/clanak.aspx?id=2555857",
+     "outcome": "on_track",
+     "score": 75,
+     "what_happened": "Prosječna mirovina veća je za 26 %: sa 577 na 729 eura, bez uračunate inflacije.",
+     "evidence": [
+      "https://www.mirovinsko.hr/UserDocsImages/statistika/Osnovni-podatci-2024/osnovni-podatci-2024-4-HR.pdf",
+      "https://www.mirovinsko.hr/UserDocsImages/statistika/Osnovni-podatci-2026/osnovni-podatci-2026-7-HR.pdf"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Kartica popusta za umirovljenike",
+     "date": "2024-04-12",
+     "said_for_party": true,
+     "source": "https://www.index.hr/clanak.aspx?id=2555857",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Javno zagovarana. Nema potvrde da je kartica izdana.",
+     "evidence": [
+      "https://dnevnik.hr/vijesti/hrvatska/umirovljenici-ce-uskoro-dobiti-nacionalnu-karticu-popusta---927867.html"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1401-sanda-livia-maduna": {
+   "grade": 4,
+   "average": 75.0,
+   "judged_count": 3,
+   "no_grade_reason": null,
+   "note": null,
+   "promises": [
+    {
+     "text": "Nacionalni plan stambene politike",
+     "date": "2024-04-03",
+     "said_for_party": true,
+     "source": "https://plusportal.hr/politika/parlamentarni_izbori_2024/drustvo-je-dugo-ulagalo-u-moju-karijeru-sad-ja-zelim-pomoci-mladima-52375",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Vlada je plan donijela 26. ožujka 2025.",
+     "evidence": [
+      "https://narodne-novine.nn.hr/clanci/sluzbeni/2025_03_56_714.html"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Veća roditeljska naknada",
+     "date": "2024-04-03",
+     "said_for_party": true,
+     "source": "https://plusportal.hr/politika/parlamentarni_izbori_2024/drustvo-je-dugo-ulagalo-u-moju-karijeru-sad-ja-zelim-pomoci-mladima-52375",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Najviši iznos povećan je s 995 na 3.000 eura. Glas za zakon.",
+     "evidence": [
+      "https://vlada.gov.hr/vijesti/udvostrucuje-se-iznos-jednokratne-naknade-za-novorodjeno-dijete-limit-naknade-za-roditeljski-dopust-raste-na-3000-eura/43719?lang=hr"
+     ],
+     "vote_ids": [
+      "136631"
+     ]
+    },
+    {
+     "text": "Veći dječji doplatak",
+     "date": "2024-04-03",
+     "said_for_party": true,
+     "source": "https://plusportal.hr/politika/parlamentarni_izbori_2024/drustvo-je-dugo-ulagalo-u-moju-karijeru-sad-ja-zelim-pomoci-mladima-52375",
+     "outcome": "behind",
+     "score": 25,
+     "what_happened": "Do prosinca 2026. nije povećan. Najavljen je novi zakon.",
+     "evidence": [
+      "https://www.dalmacijadanas.hr/vrijeme-je-darivanja-to-zna-i-vlada-potpore-za-novorodeno-dijete-rastu-ministar-najavio-i-novi-zakon-o-djecjem-doplatku/"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1407-ivana-markovic": {
+   "grade": 3,
+   "average": 68.8,
+   "judged_count": 4,
+   "no_grade_reason": null,
+   "note": null,
+   "promises": [
+    {
+     "text": "Smjena glavnog državnog odvjetnika",
+     "date": "2024-04-06",
+     "said_for_party": false,
+     "source": "https://www.dalmacijadanas.hr/intervju-rijeke-pravde-dolaze-ivana-markovic-na-trecem-je-mjestu-liste-sdp-ove-koalicije-u-x-izbornoj-jedinici-ovo-mi-je-cast-i-velika-odgovornost",
+     "outcome": "attempted",
+     "score": 75,
+     "what_happened": "Glas za prijedlog o razrješenju 11. travnja 2025. Prijedlog nije prošao.",
+     "evidence": [
+      "https://parlametar.hr/zastupnica/1407-ivana-markovic"
+     ],
+     "vote_ids": [
+      "136684"
+     ]
+    },
+    {
+     "text": "Ukidanje zakona Lex AP",
+     "date": "2024-04-06",
+     "said_for_party": false,
+     "source": "https://www.dalmacijadanas.hr/intervju-rijeke-pravde-dolaze-ivana-markovic-na-trecem-je-mjestu-liste-sdp-ove-koalicije-u-x-izbornoj-jedinici-ovo-mi-je-cast-i-velika-odgovornost",
+     "outcome": "attempted",
+     "score": 75,
+     "what_happened": "Klub je predložio zakon (P.Z. 16). U pregledanim zapisnicima još nije raspravljen.",
+     "evidence": [
+      "https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjeni-kaznenog-zakona-s-konacnim-prijedlogom-zakona-hitni-6"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Novi način usklađivanja mirovina",
+     "date": "2024-04-06",
+     "said_for_party": false,
+     "source": "https://www.dalmacijadanas.hr/intervju-rijeke-pravde-dolaze-ivana-markovic-na-trecem-je-mjestu-liste-sdp-ove-koalicije-u-x-izbornoj-jedinici-ovo-mi-je-cast-i-velika-odgovornost",
+     "outcome": "attempted",
+     "score": 75,
+     "what_happened": "Klupski zakon o potpunom usklađivanju mirovina odbijen je 11. listopada 2024.",
+     "evidence": [
+      "https://www.mirovina.hr/mirovine/uskladivanje-mirovina-jedini-nacin-kako-umirovljenici-ne-bi-ovisili-o-plenkovicevim-lunch-paketima/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Besplatni vrtići",
+     "date": "2024-04-06",
+     "said_for_party": false,
+     "source": "https://www.dalmacijadanas.hr/intervju-rijeke-pravde-dolaze-ivana-markovic-na-trecem-je-mjestu-liste-sdp-ove-koalicije-u-x-izbornoj-jedinici-ovo-mi-je-cast-i-velika-odgovornost",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Klub je tražio 20 milijuna eura više za vrtiće u proračunu za 2026. To nije dovoljno za besplatne vrtiće.",
+     "evidence": [
+      "https://www.index.hr/vijesti/clanak/254-amandmana-na-proracun-cetiri-sdpova-su-teska-630-milijuna-eura/2735862.aspx"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Javna gradnja priuštivih stanova",
+     "date": "2024-04-06",
+     "said_for_party": false,
+     "source": "https://www.dalmacijadanas.hr/intervju-rijeke-pravde-dolaze-ivana-markovic-na-trecem-je-mjestu-liste-sdp-ove-koalicije-u-x-izbornoj-jedinici-ovo-mi-je-cast-i-velika-odgovornost",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Besplatan trajekt za profesionalne vatrogasce s otoka kad putuju na posao",
+     "date": "2024-04-06",
+     "said_for_party": false,
+     "source": "https://www.dalmacijadanas.hr/intervju-rijeke-pravde-dolaze-ivana-markovic-na-trecem-je-mjestu-liste-sdp-ove-koalicije-u-x-izbornoj-jedinici-ovo-mi-je-cast-i-velika-odgovornost",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "939-ivan-penava": {
+   "grade": 3,
+   "average": 68.8,
+   "judged_count": 4,
+   "no_grade_reason": null,
+   "note": null,
+   "promises": [
+    {
+     "text": "Bez vlade s Možemo i SDSS-om",
+     "date": "2024-04-10",
+     "said_for_party": true,
+     "source": "https://www.novilist.hr/novosti/penava-za-novi-list-nakon-izbora-cemo-odluciti-s-kim-cemo-u-vladu-neprihvatljivi-su-nam-samo-mozemo-i-sdss/",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "DP je bio u vladi s HDZ-om do prosinca 2026.",
+     "evidence": [
+      "https://scena.ba/domovinski-pokret-napusta-plenkovicevu-koaliciju/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Ograničenje radnih dozvola",
+     "date": "2024-04-10",
+     "said_for_party": true,
+     "source": "https://www.novilist.hr/novosti/penava-za-novi-list-nakon-izbora-cemo-odluciti-s-kim-cemo-u-vladu-neprihvatljivi-su-nam-samo-mozemo-i-sdss/",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Glas za zakon od 21. veljače 2025., koji broj dozvola veže uz broj domaćih radnika.",
+     "evidence": [
+      "https://filrecruit.hr/2025/05/27/sto-mijenja-novi-zakon-o-stranim-radnicima-iz-veljace-2025/"
+     ],
+     "vote_ids": [
+      "136624"
+     ]
+    },
+    {
+     "text": "Kredit za prvi stan mladih obitelji",
+     "date": "2024-04-10",
+     "said_for_party": true,
+     "source": "https://www.novilist.hr/novosti/penava-za-novi-list-nakon-izbora-cemo-odluciti-s-kim-cemo-u-vladu-neprihvatljivi-su-nam-samo-mozemo-i-sdss/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Umjesto kredita uveden je povrat poreza za kupce mlađe od 45 godina.",
+     "evidence": [
+      "https://vlada.gov.hr/vijesti/bacic-za-htv-povrat-poreza-mladima-i-jeftiniji-pos-stanovi/43841"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Zabrana prodaje šuma i poljoprivrednog zemljišta",
+     "date": "2024-04-10",
+     "said_for_party": true,
+     "source": "https://www.novilist.hr/novosti/penava-za-novi-list-nakon-izbora-cemo-odluciti-s-kim-cemo-u-vladu-neprihvatljivi-su-nam-samo-mozemo-i-sdss/",
+     "outcome": "behind",
+     "score": 25,
+     "what_happened": "Zabrana nije pronađena. U listopadu 2025. glas za zakon koji strancima olakšava nasljeđivanje poljoprivrednog zemljišta.",
+     "evidence": [
+      "https://vijesti.hrt.hr/hrvatska/zakon-o-poljoprivrednom-zemljistu-izazvao-podjele-u-saboru-12390395"
+     ],
+     "vote_ids": [
+      "136831"
+     ]
+    },
+    {
+     "text": "Državni otkup poljoprivrednih proizvoda",
+     "date": "2024-04-10",
+     "said_for_party": true,
+     "source": "https://www.novilist.hr/novosti/penava-za-novi-list-nakon-izbora-cemo-odluciti-s-kim-cemo-u-vladu-neprihvatljivi-su-nam-samo-mozemo-i-sdss/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "919-sabina-glasovac": {
+   "grade": 3,
+   "average": 58.3,
+   "judged_count": 3,
+   "no_grade_reason": null,
+   "note": null,
+   "promises": [
+    {
+     "text": "Dječji doplatak za svako dijete",
+     "date": "2024-04-06",
+     "said_for_party": false,
+     "source": "https://www.nacional.hr/zadar-rijeke-pravde-najvaznije-je-da-postavimo-hrvatsku-na-zdrave-noge-ovo-su-tri-kljucna-prioriteta/",
+     "outcome": "attempted",
+     "score": 75,
+     "what_happened": "Klub je tražio 400 milijuna eura u proračunu za 2026.",
+     "evidence": [
+      "https://www.novilist.hr/novosti/sdp-trazi-novac-za-djecji-doplatak-i-dopunsko-mozemo-za-sibenske-radnike-karlovacku-zvijezdu/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Besplatni vrtići",
+     "date": "2024-04-06",
+     "said_for_party": false,
+     "source": "https://www.nacional.hr/zadar-rijeke-pravde-najvaznije-je-da-postavimo-hrvatsku-na-zdrave-noge-ovo-su-tri-kljucna-prioriteta/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Klub je tražio 20 milijuna eura više za vrtiće u proračunu za 2026. To nije dovoljno za besplatne vrtiće.",
+     "evidence": [
+      "https://www.index.hr/vijesti/clanak/254-amandmana-na-proracun-cetiri-sdpova-su-teska-630-milijuna-eura/2735862.aspx"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Mirovine veće za 50 %",
+     "date": "2024-04-06",
+     "said_for_party": false,
+     "source": "https://www.nacional.hr/zadar-rijeke-pravde-najvaznije-je-da-postavimo-hrvatsku-na-zdrave-noge-ovo-su-tri-kljucna-prioriteta/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Klub je predložio potpuno usklađivanje mirovina, što je manje od obećanog. Prijedlog je odbijen.",
+     "evidence": [
+      "https://www.mirovina.hr/mirovine/uskladivanje-mirovina-jedini-nacin-kako-umirovljenici-ne-bi-ovisili-o-plenkovicevim-lunch-paketima/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Priuštivi stanovi za mlade",
+     "date": "2024-04-06",
+     "said_for_party": false,
+     "source": "https://www.nacional.hr/zadar-rijeke-pravde-najvaznije-je-da-postavimo-hrvatsku-na-zdrave-noge-ovo-su-tri-kljucna-prioriteta/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Manji porezi za poslodavce",
+     "date": "2024-04-06",
+     "said_for_party": false,
+     "source": "https://www.nacional.hr/zadar-rijeke-pravde-najvaznije-je-da-postavimo-hrvatsku-na-zdrave-noge-ovo-su-tri-kljucna-prioriteta/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1373-armin-hodzic": {
+   "grade": 3,
+   "average": 56.2,
+   "judged_count": 4,
+   "no_grade_reason": null,
+   "note": "Program je na mrežnoj stranici datiran nakon izbora, a dio dokaza objavila je sama zajednica.",
+   "promises": [
+    {
+     "text": "Ispravak narodnosne oznake u popisu birača",
+     "date": null,
+     "said_for_party": false,
+     "source": "https://www.arminhodzic.hr/program-en/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Osnovano je povjerenstvo. Ishod nije pronađen.",
+     "evidence": [
+      "https://noviglas.hr/osnovano-povjerenstvo-za-provedbu-operativnog-programa-za-bosnjacku-nacionalnu-manjinu/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Medijski centar i radio",
+     "date": null,
+     "said_for_party": false,
+     "source": "https://www.arminhodzic.hr/program-en/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Prostor je kupljen, a radio još ne radi.",
+     "evidence": [
+      "https://bosna.hr/prije-godinu-dana-rekli-smo-sto-zelimo-postici-danas-pokazujemo-sto-smo-ostvarili/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Kulturni centri",
+     "date": null,
+     "said_for_party": false,
+     "source": "https://www.arminhodzic.hr/program-en/",
+     "outcome": "on_track",
+     "score": 75,
+     "what_happened": "Kupljeni su u Sisku, Vojniću i Rijeci. Pula i Dubrovnik su u planu.",
+     "evidence": [
+      "https://bosna.hr/prije-godinu-dana-rekli-smo-sto-zelimo-postici-danas-pokazujemo-sto-smo-ostvarili/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Udžbenik bosanskog jezika",
+     "date": null,
+     "said_for_party": false,
+     "source": "https://www.arminhodzic.hr/program-en/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Udžbenik je u postupku ocjenjivanja.",
+     "evidence": [
+      "https://bosna.hr/prije-godinu-dana-rekli-smo-sto-zelimo-postici-danas-pokazujemo-sto-smo-ostvarili/"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1394-zeljko-glavic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 3,
+   "no_grade_reason": "Sva tri obećanja izrečena su u jednoj rečenici, pa se za ocjenu broje kao jedno.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Gradnja dječjih vrtića",
+     "date": "2024-04-04",
+     "said_for_party": false,
+     "source": "https://pozeski.hr/hdz-ova-lista-u-petoj-izbornoj-jedinci-ni-jedno-mjesto-u-slavoniji-nece-biti-zaboravljeno/",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Novi vrtić za 126 djece otvoren je u Požegi u ožujku 2025., dok je Glavić bio na čelu grada. Gradnja je počela prije kampanje.",
+     "evidence": [
+      "https://glas-slavonije.hr/regija/2025/03/13/otvorena-jos-jedna-nova-zgrada-djecjeg-vrtica-pozega-za-126-malisana-681423/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Škole bez rada u smjenama",
+     "date": "2024-04-04",
+     "said_for_party": false,
+     "source": "https://pozeski.hr/hdz-ova-lista-u-petoj-izbornoj-jedinci-ni-jedno-mjesto-u-slavoniji-nece-biti-zaboravljeno/",
+     "outcome": "on_track",
+     "score": 75,
+     "what_happened": "U Požegi se gradi nova škola. Županija očekuje da će dio škola prijeći na jednu smjenu od 2028./29.",
+     "evidence": [
+      "https://rva.hr/vijest/2026/uoci-dana-pozesko-slavonske-zupanije-veliki-projekti-u-poljoprivredi-obrazovanju-prometu-i-turizmu-u-fokusu/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Sportske dvorane",
+     "date": "2024-04-04",
+     "said_for_party": false,
+     "source": "https://pozeski.hr/hdz-ova-lista-u-petoj-izbornoj-jedinci-ni-jedno-mjesto-u-slavoniji-nece-biti-zaboravljeno/",
+     "outcome": "on_track",
+     "score": 75,
+     "what_happened": "Počela je gradnja dvorane s rokom do kraja 2027., nakon Glavićeva mandata na čelu grada.",
+     "evidence": [
+      "https://glas-slavonije.hr/regija/2026/11/12/pozega-dobiva-novu-skolsku-sportsku-dvoranu-radovi-bi-trebali-zavrsiti-do-kraja-2027-godine-797368/"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "903-sandra-bencic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 2,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Smjena glavnog državnog odvjetnika",
+     "date": "2024-03-17",
+     "said_for_party": true,
+     "source": "https://www.index.hr/clanak.aspx?id=2548176",
+     "outcome": "attempted",
+     "score": 75,
+     "what_happened": "Glas za prijedlog o razrješenju 11. travnja 2025. Prijedlog nije prošao.",
+     "evidence": [
+      "https://parlametar.hr/zastupnica/903-sandra-bencic"
+     ],
+     "vote_ids": [
+      "136684"
+     ]
+    },
+    {
+     "text": "Zabrana oglašavanja kockanja",
+     "date": "2024-03-17",
+     "said_for_party": true,
+     "source": "https://www.index.hr/clanak.aspx?id=2548176",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Oglasi su zabranjeni u tisku te danju na radiju, televiziji i internetu. Glas za zakon.",
+     "evidence": [
+      "https://www.tportal.hr/vijesti/clanak/zabranjuju-se-kladomati-u-kaficima-jos-se-nekoliko-stvari-mijenja-kod-igara-na-srecu-20250403"
+     ],
+     "vote_ids": [
+      "136692"
+     ]
+    },
+    {
+     "text": "Pravo glasa sa 16 godina",
+     "date": "2024-03-17",
+     "said_for_party": true,
+     "source": "https://www.index.hr/clanak.aspx?id=2548176",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Zakonski prijedlog nije pronađen.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "862-nikola-grmoja": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Bez koalicije s HDZ-om",
+     "date": "2024-04-17",
+     "said_for_party": true,
+     "source": "https://www.index.hr/vijesti/clanak/iz-mosta-nece-s-hdzom-i-mozemo-grmoja-prilazilo-mi-je-puno-starih-ljevicara/2557278.aspx",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Izrečeno u izbornoj noći. Most je ostao u oporbi.",
+     "evidence": [
+      "https://parlametar.hr/zastupnica/862-nikola-grmoja"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1387-ivica-kukavica": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Bez suradnje s Možemo i SDSS-om",
+     "date": "2024-04-22",
+     "said_for_party": true,
+     "source": "https://www.index.hr/clanak.aspx?id=2558613",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Izrečeno nakon izbora. DP je bio u vladi s HDZ-om do prosinca 2026.",
+     "evidence": [
+      "https://scena.ba/domovinski-pokret-napusta-plenkovicevu-koaliciju/"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1418-tomislav-suta": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Prag za ulazak u sustav PDV-a 50.000 eura",
+     "date": "2024-04-02",
+     "said_for_party": false,
+     "source": "https://www.dalmacijadanas.hr/hdz-predstavio-listu-za-x-izbornu-jedinicu-u-hrvatskoj-se-danas-bolje-zivi-povecali-smo-place-mirovine-i-minimalac/",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Prag je podignut na 60.000 eura. Glas za zakon.",
+     "evidence": [
+      "https://narodne-novine.nn.hr/clanci/sluzbeni/2024_12_152_2508.html"
+     ],
+     "vote_ids": [
+      "136567"
+     ]
+    }
+   ]
+  },
+  "875-dario-zurovec": {
+   "grade": null,
+   "average": null,
+   "judged_count": 0,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Prag za PDV od 70.000 eura",
+     "date": "2024-04-21",
+     "said_for_party": false,
+     "source": "https://dnevnik.hr/vijesti/hrvatska/dario-zurovec-objavio-politike-na-kojima-ce-inzistirati---844243.html",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Dio je proveden vladinim zakonom, ali ovaj zastupnik nije glasovao.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "13. mirovina",
+     "date": "2024-04-21",
+     "said_for_party": false,
+     "source": "https://dnevnik.hr/vijesti/hrvatska/dario-zurovec-objavio-politike-na-kojima-ce-inzistirati---844243.html",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Dio je proveden vladinim zakonom, ali ovaj zastupnik nije glasovao.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "PDV od 13 % na pića u kafićima",
+     "date": "2024-04-21",
+     "said_for_party": false,
+     "source": "https://dnevnik.hr/vijesti/hrvatska/dario-zurovec-objavio-politike-na-kojima-ce-inzistirati---844243.html",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "PDV od 5 % na proizvodnju hrane",
+     "date": "2024-04-21",
+     "said_for_party": false,
+     "source": "https://dnevnik.hr/vijesti/hrvatska/dario-zurovec-objavio-politike-na-kojima-ce-inzistirati---844243.html",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Rad malih trgovina nedjeljom",
+     "date": "2024-04-21",
+     "said_for_party": false,
+     "source": "https://dnevnik.hr/vijesti/hrvatska/dario-zurovec-objavio-politike-na-kojima-ce-inzistirati---844243.html",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Bez poreza na reinvestiranu dobit",
+     "date": "2024-04-21",
+     "said_for_party": false,
+     "source": "https://dnevnik.hr/vijesti/hrvatska/dario-zurovec-objavio-politike-na-kojima-ce-inzistirati---844243.html",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Građevinska dozvola u 15 dana",
+     "date": "2024-04-21",
+     "said_for_party": false,
+     "source": "https://dnevnik.hr/vijesti/hrvatska/dario-zurovec-objavio-politike-na-kojima-ce-inzistirati---844243.html",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Zdravstveni vaučeri",
+     "date": "2024-04-21",
+     "said_for_party": false,
+     "source": "https://dnevnik.hr/vijesti/hrvatska/dario-zurovec-objavio-politike-na-kojima-ce-inzistirati---844243.html",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Bez poreza na prvu nekretninu",
+     "date": "2024-04-21",
+     "said_for_party": false,
+     "source": "https://dnevnik.hr/vijesti/hrvatska/dario-zurovec-objavio-politike-na-kojima-ce-inzistirati---844243.html",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Porez na dohodak od 10 %",
+     "date": "2024-04-21",
+     "said_for_party": false,
+     "source": "https://dnevnik.hr/vijesti/hrvatska/dario-zurovec-objavio-politike-na-kojima-ce-inzistirati---844243.html",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "912-stipo-mlinaric": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Bez potpore vladi koja ne ukine Istanbulsku konvenciju",
+     "date": "2024-03-08",
+     "said_for_party": false,
+     "source": "https://dalmatinskiportal.hr/hrvatska/mlinaric--prvi-uvjet-za-podrusku-bilo-kojoj-vladi-bit-ce-ukidanje-istanbulske-konvencije/197262",
+     "outcome": "broken",
+     "score": 0,
+     "what_happened": "Glas za vladu 17. svibnja 2024. Ta je vlada u rujnu 2024. odbila izlazak iz konvencije.",
+     "evidence": [
+      "https://hrvatska-danas.com/2024/09/24/plenkoviceva-i-penavina-vlada-rh-protiv-deratifikacije-istanbulske-konvencije-pavlicek-krece-u-prikupljanje-potpisa/"
+     ],
+     "vote_ids": [
+      "136251"
+     ]
+    },
+    {
+     "text": "Otpis dijela stambenog kredita za svako dijete, a cijelog nakon trećeg",
+     "date": "2024-04-05",
+     "said_for_party": false,
+     "source": "https://www.dalmacijadanas.hr/intervju-stipo-mlinaric-cipe-moja-jedina-zelja-je-da-ova-drzava-i-narod-zive-i-nakon-sto-ode-moja-generacija/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Takva mjera nije pronađena.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Zakon o 70 % domaćih proizvoda u trgovinama",
+     "date": "2024-04-04",
+     "said_for_party": false,
+     "source": "https://dalmatinskiportal.hr/intervju-stipo-mlinaric-cipe--zelimo-mlade-obitelji-oslobadati-tereta-stambenih-kredita-za-svako-novorodeno-dijete",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Takav zakon nije pronađen.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "911-anka-mrak-taritas": {
+   "grade": null,
+   "average": null,
+   "judged_count": 2,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Smjena glavnog državnog odvjetnika",
+     "date": "2024-04-04",
+     "said_for_party": true,
+     "source": "https://www.tportal.hr/vijesti/clanak/rijeke-pravde-u-2-izbornoj-jedinici-dosta-je-hdz-ove-stabilnosti-u-korupciji-foto-20240404",
+     "outcome": "attempted",
+     "score": 75,
+     "what_happened": "Glas za prijedlog o razrješenju 11. travnja 2025. Prijedlog nije prošao.",
+     "evidence": [
+      "https://parlametar.hr/zastupnica/911-anka-mrak-taritas"
+     ],
+     "vote_ids": [
+      "136684"
+     ]
+    },
+    {
+     "text": "Trajno povećanje mirovina",
+     "date": "2024-04-04",
+     "said_for_party": true,
+     "source": "https://www.tportal.hr/vijesti/clanak/rijeke-pravde-u-2-izbornoj-jedinici-dosta-je-hdz-ove-stabilnosti-u-korupciji-foto-20240404",
+     "outcome": "attempted",
+     "score": 75,
+     "what_happened": "Glas za SDP-ov mirovinski zakon u listopadu 2024. Prijedlog je odbijen.",
+     "evidence": [
+      "https://www.mirovina.hr/mirovine/uskladivanje-mirovina-jedini-nacin-kako-umirovljenici-ne-bi-ovisili-o-plenkovicevim-lunch-paketima/"
+     ],
+     "vote_ids": [
+      "136446"
+     ]
+    },
+    {
+     "text": "Ukidanje zakona Lex AP",
+     "date": "2024-04-04",
+     "said_for_party": true,
+     "source": "https://www.tportal.hr/vijesti/clanak/rijeke-pravde-u-2-izbornoj-jedinici-dosta-je-hdz-ove-stabilnosti-u-korupciji-foto-20240404",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "920-boris-lalovac": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Mirovine veće za 10 % kao prva zadaća",
+     "date": "2024-04-04",
+     "said_for_party": true,
+     "source": "https://www.tportal.hr/vijesti/clanak/rijeke-pravde-u-2-izbornoj-jedinici-dosta-je-hdz-ove-stabilnosti-u-korupciji-foto-20240404",
+     "outcome": "attempted",
+     "score": 75,
+     "what_happened": "Glas za SDP-ov mirovinski zakon u listopadu 2024. Prijedlog je odbijen.",
+     "evidence": [
+      "https://www.mirovina.hr/mirovine/uskladivanje-mirovina-jedini-nacin-kako-umirovljenici-ne-bi-ovisili-o-plenkovicevim-lunch-paketima/"
+     ],
+     "vote_ids": [
+      "136446"
+     ]
+    }
+   ]
+  },
+  "1249-zeljko-lackovic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Zalaganje za nacionalni park na Dravi",
+     "date": "2024-04-07",
+     "said_for_party": false,
+     "source": "https://www.icv.hr/2024/04/zeljko-lackovic-ljudi-iz-ovoga-kraja-u-saboru-nisu-imali-u-fokusu-interese-ovdasnjeg-covjeka-mi-smo-tu-da-unesemo-ne-samo-lokalni-nego-i-interes-hrvatskog-covjeka/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Prijedlog nije prošao na županijskoj skupštini u lipnju 2024.",
+     "evidence": [
+      "https://www.index.hr/vijesti/clanak/sdp-nije-uspjela-inicijativa-za-proglasenje-nacionalnog-parka-drave/2577837.aspx"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "861-josip-akic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Trodijelna sportska dvorana u Pitomači",
+     "date": "2024-04-08",
+     "said_for_party": false,
+     "source": "https://www.icv.hr/2024/04/veliki-predizborni-skup-hdz-a-u-pitomaci-svi-vitalni-i-krucijalni-projekti-koji-su-izgradeni-na-podrucju-opcine-i-koji-ce-se-graditi-u-buducnosti-izgradeni-su-u-vrijeme-hdz-a/",
+     "outcome": "on_track",
+     "score": 75,
+     "what_happened": "Gradi se, rok je lipanj 2027.",
+     "evidence": [
+      "https://www.vpz.hr/2026/03/poceli-radovi-na-gradnji-nove-podrucne-os-petar-preradovic-i-trodijelne-sportske-dvorane-u-jesen-2027-godine-sva-djeca-u-pitomaci-ce-ici-u-jednu-smjenu/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Nova ambulanta u Pitomači",
+     "date": "2024-04-08",
+     "said_for_party": false,
+     "source": "https://www.icv.hr/2024/04/veliki-predizborni-skup-hdz-a-u-pitomaci-svi-vitalni-i-krucijalni-projekti-koji-su-izgradeni-na-podrucju-opcine-i-koji-ce-se-graditi-u-buducnosti-izgradeni-su-u-vrijeme-hdz-a/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "986-branka-juricev-martincev": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Skori početak radova na odvodnji Vodice, Tribunj i Srima",
+     "date": "2024-04-14",
+     "said_for_party": false,
+     "source": "https://www.infovodice.com/hr/vijesti-novo/izbori/1668-branka-juricev-martincev-u-emisiji-izbori-2024-razgovor-o-postignucima-i-buducim-planovima-aktualne-vlade",
+     "outcome": "behind",
+     "score": 25,
+     "what_happened": "U studenome 2026. natječaj je još trajao. Godinu prije postavljeno je pitanje ministru.",
+     "evidence": [
+      "https://sibenik.in/vodice/produljen-rok-za-natjecaj-vrijedan-654-milijuna-eura-za-aglomeraciju-vodice-tribunj-srima/",
+      "https://www.infovodice.com/hr/vijesti-novo/5193-zastupnicko-pitanje-branke-juricev-martincev-kad-ce-poceti-radovi-na-sustavu-odvodnje-vodice-tribunj-srima?highlight=WzIwMjZd"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1523-zlatko-komadina": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Prvo završiti mandat župana, tek onda u Sabor",
+     "date": "2024-04-02",
+     "said_for_party": false,
+     "source": "https://www.glasistre.hr/politika/2024/04/02/predstavljena-lista-sdp-ove-koalicije-iz-rijeke-ce-poteci-rijeke-pravde-i-maknuti-one-koji-su-oplj-925014",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Mandat u Saboru počeo je u lipnju 2025.",
+     "evidence": [
+      "https://www.tportal.hr/vijesti/clanak/mandati-mu-trajali-24-godine-odlazi-jedan-od-najdugovjecnijih-hrvatskih-zupana-ali-u-sabor-specijal-106-20250602"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1007-boska-ban": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Potpora edukacijskom i rehabilitacijskom centru u Čakovcu",
+     "date": "2024-05-18",
+     "said_for_party": false,
+     "source": "https://zagorje-international.hr/2024/05/18/ovih-14-ljudi-uslo-je-u-saborski-ring-te-najavljuju-zestoku-borbu-za-projekte-u-3-izbornoj-jedinici/",
+     "outcome": "kept",
+     "score": 100,
+     "what_happened": "Centar je otvoren 30. rujna 2025.",
+     "evidence": [
+      "https://medjimurska-zupanija.hr/2025/09/30/otvoren-regionalni-edukacijsko-rehabilitacijski-centar-u-cakovcu-dokaz-da-je-suradnjom-drzave-i-regionalne-uprave-svaki-cilj-dostizan/"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "974-zvonimir-troskot": {
+   "grade": null,
+   "average": null,
+   "judged_count": 2,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Vojska na granici",
+     "date": "2024-04-09",
+     "said_for_party": false,
+     "source": "https://presstres.com/2024/04/09/zvonimir-troskot-bit-cemo-najsnazniji-glas-vii-izborne-jedinice/",
+     "outcome": "attempted",
+     "score": 75,
+     "what_happened": "Klupski amandman od 5 milijuna eura odbijen je.",
+     "evidence": [
+      "https://vijesti.hrt.hr/hrvatska/sabor-o-amandmanima-na-prijedlog-drzavnoga-proracuna-za-2025-11893100"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Potpuna zaštita Karlovca od poplava",
+     "date": "2024-04-09",
+     "said_for_party": false,
+     "source": "https://presstres.com/2024/04/09/zvonimir-troskot-bit-cemo-najsnazniji-glas-vii-izborne-jedinice/",
+     "outcome": "on_track",
+     "score": 75,
+     "what_happened": "U travnju 2026. počela je gradnja nasipa uz Kupu.",
+     "evidence": [
+      "https://www.tportal.hr/vijesti/clanak/ministrica-vuckovic-karlovac-jaca-obranu-od-poplava-izgradnjom-nasipa-na-kupi-20260428"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Manji porezi za obitelji",
+     "date": "2024-04-09",
+     "said_for_party": false,
+     "source": "https://presstres.com/2024/04/09/zvonimir-troskot-bit-cemo-najsnazniji-glas-vii-izborne-jedinice/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1526-maria-blazina": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Više mjesta u domovima za starije",
+     "date": "2024-04-08",
+     "said_for_party": false,
+     "source": "https://istrain.hr/index/politika-arhiva/51512-rijeke-pravde-protekle-kroz-rovinj-cetvero-kandidata-istaknulo-svoje-planove-za-razdoblje-nakon-izbora",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Klub je za 2026. tražio 100 milijuna eura za cijene smještaja u domovima, a ne za nova mjesta.",
+     "evidence": [
+      "https://www.novilist.hr/novosti/sdp-trazi-novac-za-djecji-doplatak-i-dopunsko-mozemo-za-sibenske-radnike-karlovacku-zvijezdu/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Jeftiniji javni prijevoz za umirovljenike",
+     "date": "2024-04-08",
+     "said_for_party": false,
+     "source": "https://istrain.hr/index/politika-arhiva/51512-rijeke-pravde-protekle-kroz-rovinj-cetvero-kandidata-istaknulo-svoje-planove-za-razdoblje-nakon-izbora",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Škole u jednoj smjeni",
+     "date": "2024-04-08",
+     "said_for_party": false,
+     "source": "https://istrain.hr/index/politika-arhiva/51512-rijeke-pravde-protekle-kroz-rovinj-cetvero-kandidata-istaknulo-svoje-planove-za-razdoblje-nakon-izbora",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "961-sanja-radolovic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Priuštivo stanovanje",
+     "date": "2024-04-08",
+     "said_for_party": false,
+     "source": "https://istrain.hr/index/politika-arhiva/51512-rijeke-pravde-protekle-kroz-rovinj-cetvero-kandidata-istaknulo-svoje-planove-za-razdoblje-nakon-izbora",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Traženo u Saboru od svibnja 2024. Suzdržan glas o vladinu zakonu u travnju 2026.",
+     "evidence": [
+      "https://parlametar.hr/zastupnica/961-sanja-radolovic"
+     ],
+     "vote_ids": [
+      "137023"
+     ]
+    },
+    {
+     "text": "Dostupnije zdravstvo i socijalna skrb",
+     "date": "2024-04-08",
+     "said_for_party": false,
+     "source": "https://istrain.hr/index/politika-arhiva/51512-rijeke-pravde-protekle-kroz-rovinj-cetvero-kandidata-istaknulo-svoje-planove-za-razdoblje-nakon-izbora",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1234-sasa-ujic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 0,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Najniža mirovina od 750 eura",
+     "date": "2024-04-10",
+     "said_for_party": true,
+     "source": "https://www.novilist.hr/rijeka-regija/rijeke-pravde-predstavile-kandidate-u-novom-vinodolskom/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Program za prvi stan mladih",
+     "date": "2024-04-10",
+     "said_for_party": true,
+     "source": "https://www.novilist.hr/rijeka-regija/rijeke-pravde-predstavile-kandidate-u-novom-vinodolskom/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "918-misel-jaksic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 0,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Veće plaće kroz manja davanja poslodavaca",
+     "date": "2024-04-14",
+     "said_for_party": true,
+     "source": "https://epodravina.hr/sdp-u-koprivnici-jaksic-nas-kraj-od-hdz-a-slusa-samo-obecanja-a-jedino-sto-znaju-je-doci-u-podravku-i-odnijeti-novce/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Novi priuštivi stanovi",
+     "date": "2024-04-14",
+     "said_for_party": true,
+     "source": "https://epodravina.hr/sdp-u-koprivnici-jaksic-nas-kraj-od-hdz-a-slusa-samo-obecanja-a-jedino-sto-znaju-je-doci-u-podravku-i-odnijeti-novce/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1000-marin-piletic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 2,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Mjesto u vrtiću za svako dijete",
+     "date": "2024-04-03",
+     "said_for_party": true,
+     "source": "https://www.index.hr/vijesti/clanak/hdz-nijedan-grad-u-slavoniji-nece-biti-zaboravljen/2553225.aspx",
+     "outcome": "on_track",
+     "score": 75,
+     "what_happened": "Vladin je rok 2030.",
+     "evidence": [
+      "https://www.glas-slavonije.hr/novosti/hrvatska/2026/05/12/do-2030-sva-djeca-ce-imati-osigurano-mjesto-u-djecjem-vrticu-763420/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Škole u jednoj smjeni",
+     "date": "2024-04-03",
+     "said_for_party": true,
+     "source": "https://www.index.hr/vijesti/clanak/hdz-nijedan-grad-u-slavoniji-nece-biti-zaboravljen/2553225.aspx",
+     "outcome": "on_track",
+     "score": 75,
+     "what_happened": "Vlada očekuje 92 % škola u jednoj smjeni do početka školske godine 2027./28.",
+     "evidence": [
+      "https://www.glas-slavonije.hr/novosti/hrvatska/2026/05/12/do-2030-sva-djeca-ce-imati-osigurano-mjesto-u-djecjem-vrticu-763420/"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "955-pero-cosic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Širenje Sveučilišta u Slavonskom Brodu",
+     "date": "2024-04-03",
+     "said_for_party": false,
+     "source": "https://plusportal.hr/politika/parlamentarni_izbori_2024/drustvo-je-dugo-ulagalo-u-moju-karijeru-sad-ja-zelim-pomoci-mladima-52375",
+     "outcome": "on_track",
+     "score": 75,
+     "what_happened": "U veljači 2026. počeo je projekt studentskog doma sa 183 kreveta.",
+     "evidence": [
+      "https://plusportal.hr/obrazovanje_/krenula-provedba-akademskog-projekta-vrijednog-oko-14-milijuna-eura-59902"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Modernizacija željeznice i riječnog prometa",
+     "date": "2024-04-03",
+     "said_for_party": false,
+     "source": "https://plusportal.hr/politika/parlamentarni_izbori_2024/drustvo-je-dugo-ulagalo-u-moju-karijeru-sad-ja-zelim-pomoci-mladima-52375",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1491-ivica-ledenko": {
+   "grade": null,
+   "average": null,
+   "judged_count": 0,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Stara šibenska bolnica kao lječilište",
+     "date": "2024-04-11",
+     "said_for_party": false,
+     "source": "https://sibenik.in/hrvatska/nikola-grmoja-'necemo-kao-prosla-vlada-sluziti-bankama-korporacijama-i-tajkunima'/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1389-dubravko-bilic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 2,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Amandmani za ceste, željeznicu, bolnice i vrtiće",
+     "date": "2024-05-18",
+     "said_for_party": false,
+     "source": "https://zagorje-international.hr/2024/05/18/ovih-14-ljudi-uslo-je-u-saborski-ring-te-najavljuju-zestoku-borbu-za-projekte-u-3-izbornoj-jedinici/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "U proračun za 2027. ušlo je 150.000 eura za brzu cestu i 300.000 eura za školu u Ludbregu.",
+     "evidence": [
+      "https://evarazdin.hr/magazin/sredistu/bilic-podrska-drzavnom-proracunu-je-podrska-razvojnim-projektima-ludbreske-podravine-429289/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Promjena financiranja lokalne samouprave",
+     "date": "2024-05-18",
+     "said_for_party": false,
+     "source": "https://zagorje-international.hr/2024/05/18/ovih-14-ljudi-uslo-je-u-saborski-ring-te-najavljuju-zestoku-borbu-za-projekte-u-3-izbornoj-jedinici/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Traženo u Saboru, bez zakonskog prijedloga.",
+     "evidence": [
+      "https://parlametar.hr/zastupnica/1389-dubravko-bilic"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1372-ivica-baksa": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Vraćanje županijskih bolnica županijama",
+     "date": "2024-05-18",
+     "said_for_party": false,
+     "source": "https://zagorje-international.hr/2024/05/18/ovih-14-ljudi-uslo-je-u-saborski-ring-te-najavljuju-zestoku-borbu-za-projekte-u-3-izbornoj-jedinici/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Tema je pokrenuta u Saboru u rujnu 2024. Zakon nije promijenjen.",
+     "evidence": [
+      "https://parlametar.hr/zastupnica/1372-ivica-baksa"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Ceste i željeznica na sjeveru",
+     "date": "2024-05-18",
+     "said_for_party": false,
+     "source": "https://zagorje-international.hr/2024/05/18/ovih-14-ljudi-uslo-je-u-saborski-ring-te-najavljuju-zestoku-borbu-za-projekte-u-3-izbornoj-jedinici/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1365-dubravka-novak": {
+   "grade": null,
+   "average": null,
+   "judged_count": 2,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Promjena pedagoškog standarda iz 2008.",
+     "date": "2024-05-18",
+     "said_for_party": false,
+     "source": "https://zagorje-international.hr/2024/05/18/ovih-14-ljudi-uslo-je-u-saborski-ring-te-najavljuju-zestoku-borbu-za-projekte-u-3-izbornoj-jedinici/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Traženo u Saboru, zadnji put 26. rujna 2025. Zakonski prijedlog nije pronađen.",
+     "evidence": [
+      "https://parlametar.hr/zastupnica/1365-dubravka-novak"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Stručni pomoćnici u školama",
+     "date": "2024-05-18",
+     "said_for_party": false,
+     "source": "https://zagorje-international.hr/2024/05/18/ovih-14-ljudi-uslo-je-u-saborski-ring-te-najavljuju-zestoku-borbu-za-projekte-u-3-izbornoj-jedinici/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "U Saboru je 31. listopada 2025. upozoreno da pravilnik o pomoćnicima još nije donesen.",
+     "evidence": [
+      "https://parlametar.hr/zastupnica/1365-dubravka-novak"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1406-miroslav-markovic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 0,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Stanovi za mlade u Varaždinu",
+     "date": "2024-05-18",
+     "said_for_party": false,
+     "source": "https://zagorje-international.hr/2024/05/18/ovih-14-ljudi-uslo-je-u-saborski-ring-te-najavljuju-zestoku-borbu-za-projekte-u-3-izbornoj-jedinici/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Bolja prometna povezanost",
+     "date": "2024-05-18",
+     "said_for_party": false,
+     "source": "https://zagorje-international.hr/2024/05/18/ovih-14-ljudi-uslo-je-u-saborski-ring-te-najavljuju-zestoku-borbu-za-projekte-u-3-izbornoj-jedinici/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "877-ljubomir-kolarek": {
+   "grade": null,
+   "average": null,
+   "judged_count": 0,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Program za male poljoprivredne parcele",
+     "date": "2024-05-18",
+     "said_for_party": false,
+     "source": "https://zagorje-international.hr/2024/05/18/ovih-14-ljudi-uslo-je-u-saborski-ring-te-najavljuju-zestoku-borbu-za-projekte-u-3-izbornoj-jedinici/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1381-anita-curis-krok": {
+   "grade": null,
+   "average": null,
+   "judged_count": 0,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Ostanak na čelu općine, a ušteda na plaći za lokalne projekte",
+     "date": "2024-05-18",
+     "said_for_party": false,
+     "source": "https://zagorje-international.hr/2024/05/18/ovih-14-ljudi-uslo-je-u-saborski-ring-te-najavljuju-zestoku-borbu-za-projekte-u-3-izbornoj-jedinici/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1006-barbara-antolic-vupora": {
+   "grade": null,
+   "average": null,
+   "judged_count": 0,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Više novca za sjever Hrvatske",
+     "date": "2024-05-18",
+     "said_for_party": false,
+     "source": "https://zagorje-international.hr/2024/05/18/ovih-14-ljudi-uslo-je-u-saborski-ring-te-najavljuju-zestoku-borbu-za-projekte-u-3-izbornoj-jedinici/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1366-dalibor-paus": {
+   "grade": null,
+   "average": null,
+   "judged_count": 2,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": "Obećanja su dana u ime IDS-a, koji je Paus napustio 30. studenoga 2026.",
+   "promises": [
+    {
+     "text": "Zajamčeno mjesto u vrtiću za svako dijete",
+     "date": "2024-04-02",
+     "said_for_party": true,
+     "source": "https://www.glasistre.hr/promo/2024/04/02/ids-predstavio-izborni-program-borit-cemo-se-za-daljnju-decentralizaciju-i-jos-bolji-zivot-u-istri-925061",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "U Saboru je 1. listopada 2025. tražena državna pomoć za vrtiće, bez zakonskog prijedloga.",
+     "evidence": [
+      "https://radiolabin.hr/news_details.php?id=31674"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Više ovlasti i novca lokalnoj samoupravi",
+     "date": "2024-04-02",
+     "said_for_party": true,
+     "source": "https://www.glasistre.hr/promo/2024/04/02/ids-predstavio-izborni-program-borit-cemo-se-za-daljnju-decentralizaciju-i-jos-bolji-zivot-u-istri-925061",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Traženo u Saboru, bez zakonskog prijedloga.",
+     "evidence": [
+      "https://radiolabin.hr/news_details.php?id=31674"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Novi domovi za starije",
+     "date": "2024-04-02",
+     "said_for_party": true,
+     "source": "https://www.glasistre.hr/promo/2024/04/02/ids-predstavio-izborni-program-borit-cemo-se-za-daljnju-decentralizaciju-i-jos-bolji-zivot-u-istri-925061",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Željeznički tunel kroz Učku",
+     "date": "2024-04-02",
+     "said_for_party": true,
+     "source": "https://www.glasistre.hr/promo/2024/04/02/ids-predstavio-izborni-program-borit-cemo-se-za-daljnju-decentralizaciju-i-jos-bolji-zivot-u-istri-925061",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    },
+    {
+     "text": "Putnički pomorski terminal u Puli",
+     "date": "2024-04-02",
+     "said_for_party": true,
+     "source": "https://www.glasistre.hr/promo/2024/04/02/ids-predstavio-izborni-program-borit-cemo-se-za-daljnju-decentralizaciju-i-jos-bolji-zivot-u-istri-925061",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1396-kristina-ikic-banicek": {
+   "grade": null,
+   "average": null,
+   "judged_count": 2,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Besplatni vrtići",
+     "date": "2024-04",
+     "said_for_party": true,
+     "source": "https://www.radiomoslavina.hr/2024/04/koalicija-rijeke-pravde-predstavila-kandidate-na-gradskoj-trznici-u-kutini/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Klub je tražio 20 milijuna eura više za vrtiće u proračunu za 2026. To nije dovoljno za besplatne vrtiće.",
+     "evidence": [
+      "https://www.index.hr/vijesti/clanak/254-amandmana-na-proracun-cetiri-sdpova-su-teska-630-milijuna-eura/2735862.aspx"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Mirovine od 750 eura",
+     "date": "2024-04",
+     "said_for_party": true,
+     "source": "https://www.radiomoslavina.hr/2024/04/koalicija-rijeke-pravde-predstavila-kandidate-na-gradskoj-trznici-u-kutini/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "Klub je predložio mirovinski zakon, koji je odbijen. Bez glasa na tom glasovanju.",
+     "evidence": [
+      "https://www.mirovina.hr/mirovine/uskladivanje-mirovina-jedini-nacin-kako-umirovljenici-ne-bi-ovisili-o-plenkovicevim-lunch-paketima/"
+     ],
+     "vote_ids": [
+      "136446"
+     ]
+    }
+   ]
+  },
+  "1374-drazenka-polovic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 1,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Brza željeznica od Zagreba do Karlovca i Rijeke",
+     "date": "2024-03-28",
+     "said_for_party": false,
+     "source": "https://www.sisak.info/2024/03/28/mozemo-vladu-ne-zanimaju-stvarni-problemi-stanovnika-banije/",
+     "outcome": "partly",
+     "score": 50,
+     "what_happened": "U Saboru je 28. siječnja 2025. postavljeno pitanje o pruzi prema Karlovcu. Nizinska pruga još se projektira.",
+     "evidence": [
+      "https://www.teklic.hr/aktualno/aktualno-hrvatska/projekt-nizinske-pruge-ulazi-u-novu-fazu-stigle-ponude-za-kljucni-ugovor/325114/",
+      "https://parlametar.hr/zastupnica/1374-drazenka-polovic"
+     ],
+     "vote_ids": []
+    }
+   ]
+  },
+  "934-damir-bakic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 0,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Dovršetak obnove kuća nakon potresa",
+     "date": "2024-03-28",
+     "said_for_party": false,
+     "source": "https://www.sisak.info/2024/03/28/mozemo-vladu-ne-zanimaju-stvarni-problemi-stanovnika-banije/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Obećanje je vrijedilo samo ako Možemo bude u vladi.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  },
+  "1367-ivan-matic": {
+   "grade": null,
+   "average": null,
+   "judged_count": 0,
+   "no_grade_reason": "Manje od tri obećanja kojima se može provjeriti ishod.",
+   "note": null,
+   "promises": [
+    {
+     "text": "Ostanak u rodnom kraju umjesto selidbe u Zagreb",
+     "date": "2024-05-21",
+     "said_for_party": false,
+     "source": "https://klikni.news/aktualno-news/2024/05/21/ivan-matic-ne-planiram-se-seliti-u-zagreb-bit-cu-glasnogovornik-lokalne-zajednice/",
+     "outcome": "open",
+     "score": null,
+     "what_happened": "Ishod nije provjeren ili za njega nema dovoljno dokaza.",
+     "evidence": [],
+     "vote_ids": []
+    }
+   ]
+  }
+ },
+ "party": [
+  {
+   "party": "HDZ",
+   "text": "Udvostručiti naknadu za novorođenče i plaćeni očinski dopust",
+   "source": "https://www.novilist.hr/novosti/hrvatska/hdz-predstavlja-liste-i-program-na-listama-i-nova-imena-alemka-markotic-general-josip-lucic-i-sin-blage-zadre/",
+   "vote_id": "136631",
+   "vote_date": "2025-02-21",
+   "in_line_vote": "za",
+   "fit": "full",
+   "what_the_vote_did": "Naknada je povećana s 309 na 618 eura, a očinski dopust s 10 na 20 dana.",
+   "evidence": [
+    "https://vlada.gov.hr/vijesti/udvostrucuje-se-iznos-jednokratne-naknade-za-novorodjeno-dijete-limit-naknade-za-roditeljski-dopust-raste-na-3000-eura/43719?lang=hr"
+   ],
+   "mps": {
+    "922-anamarija-blazevic": "backed",
+    "1005-andro-krstulovic-opara": "backed",
+    "1494-anelka-salopek": "backed",
+    "1487-ante-babic": "backed",
+    "927-ante-deur": "backed",
+    "925-ante-sanader": "backed",
+    "883-anton-kliman": "backed",
+    "986-branka-juricev-martincev": "backed",
+    "1403-dalibor-milan": "backed",
+    "1402-damir-mandic": "backed",
+    "981-danica-baricevic": "backed",
+    "1371-danijela-blazanovic": "backed",
+    "1413-dario-pusic": "backed",
+    "936-darko-sobota": "backed",
+    "901-goran-ivanovic": "backed",
+    "1395-goran-kaniski": "backed",
+    "938-gordan-jandrokovic": "backed",
+    "865-hrvoje-zekanovic": "backed",
+    "1390-ivan-bosancic": "backed",
+    "869-ivan-budalic": "backed",
+    "1391-ivan-bugarin": "backed",
+    "1392-ivan-dabo": "backed",
+    "1012-ivan-malenica": "backed",
+    "887-ivan-radic": "backed",
+    "1419-jasna-vojnic": "backed",
+    "964-josip-boric": "backed",
+    "861-josip-akic": "backed",
+    "1404-josip-ostrogovic": "backed",
+    "840-kresimir-ackar": "backed",
+    "944-krunoslav-katicic": "backed",
+    "1358-ljubica-jembrih": "backed",
+    "977-ljubica-lukacic": "backed",
+    "877-ljubomir-kolarek": "backed",
+    "1004-magdalena-komes": "backed",
+    "996-majda-buric": "backed",
+    "1415-maksimilijan-simrak": "backed",
+    "878-marijana-petir": "backed",
+    "949-marin-mandaric": "backed",
+    "966-marko-pavic": "backed",
+    "871-mato-frankovic": "backed",
+    "842-miro-totgergeli": "backed",
+    "1420-mislav-herman": "backed",
+    "909-natasa-tramisak": "backed",
+    "953-nevenko-barbaric": "backed",
+    "992-nikola-mazar": "backed",
+    "954-nikolina-baradic": "backed",
+    "955-pero-cosic": "backed",
+    "1498-petar-simic": "backed",
+    "1401-sanda-livia-maduna": "backed",
+    "880-tomislav-klaric": "backed",
+    "1418-tomislav-suta": "backed",
+    "980-vesna-bedekovic": "backed",
+    "844-zdravka-busic": "backed",
+    "1141-zoran-gregurovic": "backed",
+    "1394-zeljko-glavic": "backed",
+    "984-zeljko-reiner": "backed",
+    "1495-zeljko-turk": "backed"
+   },
+   "votes": {
+    "922-anamarija-blazevic": "za",
+    "1005-andro-krstulovic-opara": "za",
+    "1494-anelka-salopek": "za",
+    "1487-ante-babic": "za",
+    "927-ante-deur": "za",
+    "925-ante-sanader": "za",
+    "883-anton-kliman": "za",
+    "986-branka-juricev-martincev": "za",
+    "1403-dalibor-milan": "za",
+    "1402-damir-mandic": "za",
+    "981-danica-baricevic": "za",
+    "1371-danijela-blazanovic": "za",
+    "1413-dario-pusic": "za",
+    "936-darko-sobota": "za",
+    "901-goran-ivanovic": "za",
+    "1395-goran-kaniski": "za",
+    "938-gordan-jandrokovic": "za",
+    "865-hrvoje-zekanovic": "za",
+    "1390-ivan-bosancic": "za",
+    "869-ivan-budalic": "za",
+    "1391-ivan-bugarin": "za",
+    "1392-ivan-dabo": "za",
+    "1012-ivan-malenica": "za",
+    "887-ivan-radic": "za",
+    "1419-jasna-vojnic": "za",
+    "964-josip-boric": "za",
+    "861-josip-akic": "za",
+    "1404-josip-ostrogovic": "za",
+    "840-kresimir-ackar": "za",
+    "944-krunoslav-katicic": "za",
+    "1358-ljubica-jembrih": "za",
+    "977-ljubica-lukacic": "za",
+    "877-ljubomir-kolarek": "za",
+    "1004-magdalena-komes": "za",
+    "996-majda-buric": "za",
+    "1415-maksimilijan-simrak": "za",
+    "878-marijana-petir": "za",
+    "949-marin-mandaric": "za",
+    "966-marko-pavic": "za",
+    "871-mato-frankovic": "za",
+    "842-miro-totgergeli": "za",
+    "1420-mislav-herman": "za",
+    "909-natasa-tramisak": "za",
+    "953-nevenko-barbaric": "za",
+    "992-nikola-mazar": "za",
+    "954-nikolina-baradic": "za",
+    "955-pero-cosic": "za",
+    "1498-petar-simic": "za",
+    "1401-sanda-livia-maduna": "za",
+    "880-tomislav-klaric": "za",
+    "1418-tomislav-suta": "za",
+    "980-vesna-bedekovic": "za",
+    "844-zdravka-busic": "za",
+    "1141-zoran-gregurovic": "za",
+    "1394-zeljko-glavic": "za",
+    "984-zeljko-reiner": "za",
+    "1495-zeljko-turk": "za"
+   }
+  },
+  {
+   "party": "HDZ",
+   "text": "Usklađivanje mirovina po formuli 85:15",
+   "source": "https://www.novilist.hr/novosti/hrvatska/hdz-predstavlja-liste-i-program-na-listama-i-nova-imena-alemka-markotic-general-josip-lucic-i-sin-blage-zadre/",
+   "vote_id": "136742",
+   "vote_date": "2025-06-27",
+   "in_line_vote": "za",
+   "fit": "full",
+   "what_the_vote_did": "Donesen je novi mirovinski zakon s formulom 85:15.",
+   "evidence": [
+    "https://www.nacional.hr/u-penziju-cemo-nikad-uskoro-na-snagu-stupaju-nove-promjene-s-mirovinama-evo-detalja/"
+   ],
+   "mps": {
+    "922-anamarija-blazevic": "backed",
+    "1005-andro-krstulovic-opara": "backed",
+    "1494-anelka-salopek": "backed",
+    "1487-ante-babic": "backed",
+    "927-ante-deur": "backed",
+    "925-ante-sanader": "backed",
+    "883-anton-kliman": "backed",
+    "986-branka-juricev-martincev": "backed",
+    "1403-dalibor-milan": "backed",
+    "1402-damir-mandic": "backed",
+    "981-danica-baricevic": "backed",
+    "1371-danijela-blazanovic": "backed",
+    "1413-dario-pusic": "backed",
+    "936-darko-sobota": "backed",
+    "1395-goran-kaniski": "backed",
+    "938-gordan-jandrokovic": "backed",
+    "865-hrvoje-zekanovic": "backed",
+    "869-ivan-budalic": "backed",
+    "1391-ivan-bugarin": "backed",
+    "1392-ivan-dabo": "backed",
+    "1012-ivan-malenica": "backed",
+    "887-ivan-radic": "backed",
+    "1522-ivo-zelic": "backed",
+    "1419-jasna-vojnic": "backed",
+    "964-josip-boric": "backed",
+    "861-josip-akic": "backed",
+    "1404-josip-ostrogovic": "backed",
+    "840-kresimir-ackar": "backed",
+    "944-krunoslav-katicic": "backed",
+    "1358-ljubica-jembrih": "backed",
+    "977-ljubica-lukacic": "backed",
+    "877-ljubomir-kolarek": "backed",
+    "1004-magdalena-komes": "backed",
+    "996-majda-buric": "backed",
+    "1415-maksimilijan-simrak": "backed",
+    "878-marijana-petir": "backed",
+    "949-marin-mandaric": "backed",
+    "966-marko-pavic": "backed",
+    "871-mato-frankovic": "backed",
+    "842-miro-totgergeli": "backed",
+    "1420-mislav-herman": "backed",
+    "953-nevenko-barbaric": "backed",
+    "992-nikola-mazar": "backed",
+    "954-nikolina-baradic": "backed",
+    "955-pero-cosic": "backed",
+    "1498-petar-simic": "backed",
+    "1401-sanda-livia-maduna": "backed",
+    "900-stipan-saslin": "backed",
+    "880-tomislav-klaric": "backed",
+    "1418-tomislav-suta": "backed",
+    "1521-tomislav-zadro": "backed",
+    "980-vesna-bedekovic": "backed",
+    "844-zdravka-busic": "backed",
+    "1141-zoran-gregurovic": "backed",
+    "1394-zeljko-glavic": "backed",
+    "984-zeljko-reiner": "backed",
+    "1495-zeljko-turk": "backed"
+   },
+   "votes": {
+    "922-anamarija-blazevic": "za",
+    "1005-andro-krstulovic-opara": "za",
+    "1494-anelka-salopek": "za",
+    "1487-ante-babic": "za",
+    "927-ante-deur": "za",
+    "925-ante-sanader": "za",
+    "883-anton-kliman": "za",
+    "986-branka-juricev-martincev": "za",
+    "1403-dalibor-milan": "za",
+    "1402-damir-mandic": "za",
+    "981-danica-baricevic": "za",
+    "1371-danijela-blazanovic": "za",
+    "1413-dario-pusic": "za",
+    "936-darko-sobota": "za",
+    "1395-goran-kaniski": "za",
+    "938-gordan-jandrokovic": "za",
+    "865-hrvoje-zekanovic": "za",
+    "869-ivan-budalic": "za",
+    "1391-ivan-bugarin": "za",
+    "1392-ivan-dabo": "za",
+    "1012-ivan-malenica": "za",
+    "887-ivan-radic": "za",
+    "1522-ivo-zelic": "za",
+    "1419-jasna-vojnic": "za",
+    "964-josip-boric": "za",
+    "861-josip-akic": "za",
+    "1404-josip-ostrogovic": "za",
+    "840-kresimir-ackar": "za",
+    "944-krunoslav-katicic": "za",
+    "1358-ljubica-jembrih": "za",
+    "977-ljubica-lukacic": "za",
+    "877-ljubomir-kolarek": "za",
+    "1004-magdalena-komes": "za",
+    "996-majda-buric": "za",
+    "1415-maksimilijan-simrak": "za",
+    "878-marijana-petir": "za",
+    "949-marin-mandaric": "za",
+    "966-marko-pavic": "za",
+    "871-mato-frankovic": "za",
+    "842-miro-totgergeli": "za",
+    "1420-mislav-herman": "za",
+    "953-nevenko-barbaric": "za",
+    "992-nikola-mazar": "za",
+    "954-nikolina-baradic": "za",
+    "955-pero-cosic": "za",
+    "1498-petar-simic": "za",
+    "1401-sanda-livia-maduna": "za",
+    "900-stipan-saslin": "za",
+    "880-tomislav-klaric": "za",
+    "1418-tomislav-suta": "za",
+    "1521-tomislav-zadro": "za",
+    "980-vesna-bedekovic": "za",
+    "844-zdravka-busic": "za",
+    "1141-zoran-gregurovic": "za",
+    "1394-zeljko-glavic": "za",
+    "984-zeljko-reiner": "za",
+    "1495-zeljko-turk": "za"
+   }
+  },
+  {
+   "party": "HDZ",
+   "text": "Nacionalna stambena politika",
+   "source": "https://www.novilist.hr/novosti/hrvatska/hdz-predstavlja-liste-i-program-na-listama-i-nova-imena-alemka-markotic-general-josip-lucic-i-sin-blage-zadre/",
+   "vote_id": "137023",
+   "vote_date": "2026-04-21",
+   "in_line_vote": "za",
+   "fit": "partial",
+   "what_the_vote_did": "Zakon o priuštivom stanovanju donesen je dvije godine nakon izbora. Obećana je politika u roku od šest mjeseci.",
+   "evidence": [],
+   "mps": {
+    "922-anamarija-blazevic": "backed",
+    "1005-andro-krstulovic-opara": "backed",
+    "1494-anelka-salopek": "backed",
+    "1487-ante-babic": "backed",
+    "927-ante-deur": "backed",
+    "925-ante-sanader": "backed",
+    "883-anton-kliman": "backed",
+    "1007-boska-ban": "backed",
+    "986-branka-juricev-martincev": "backed",
+    "1403-dalibor-milan": "backed",
+    "1402-damir-mandic": "backed",
+    "981-danica-baricevic": "backed",
+    "1371-danijela-blazanovic": "backed",
+    "1413-dario-pusic": "backed",
+    "936-darko-sobota": "backed",
+    "1395-goran-kaniski": "backed",
+    "938-gordan-jandrokovic": "backed",
+    "865-hrvoje-zekanovic": "backed",
+    "869-ivan-budalic": "backed",
+    "1391-ivan-bugarin": "backed",
+    "1392-ivan-dabo": "backed",
+    "1012-ivan-malenica": "backed",
+    "887-ivan-radic": "backed",
+    "1522-ivo-zelic": "backed",
+    "1419-jasna-vojnic": "backed",
+    "964-josip-boric": "backed",
+    "861-josip-akic": "backed",
+    "1404-josip-ostrogovic": "backed",
+    "840-kresimir-ackar": "backed",
+    "944-krunoslav-katicic": "backed",
+    "1358-ljubica-jembrih": "backed",
+    "977-ljubica-lukacic": "backed",
+    "877-ljubomir-kolarek": "backed",
+    "1004-magdalena-komes": "backed",
+    "996-majda-buric": "backed",
+    "1415-maksimilijan-simrak": "backed",
+    "878-marijana-petir": "backed",
+    "949-marin-mandaric": "backed",
+    "1000-marin-piletic": "backed",
+    "966-marko-pavic": "backed",
+    "871-mato-frankovic": "backed",
+    "842-miro-totgergeli": "backed",
+    "1420-mislav-herman": "backed",
+    "953-nevenko-barbaric": "backed",
+    "992-nikola-mazar": "backed",
+    "954-nikolina-baradic": "backed",
+    "955-pero-cosic": "backed",
+    "1401-sanda-livia-maduna": "backed",
+    "900-stipan-saslin": "backed",
+    "880-tomislav-klaric": "backed",
+    "1418-tomislav-suta": "backed",
+    "1521-tomislav-zadro": "backed",
+    "980-vesna-bedekovic": "backed",
+    "844-zdravka-busic": "backed",
+    "1141-zoran-gregurovic": "backed",
+    "1394-zeljko-glavic": "backed",
+    "984-zeljko-reiner": "backed",
+    "1495-zeljko-turk": "backed"
+   },
+   "votes": {
+    "922-anamarija-blazevic": "za",
+    "1005-andro-krstulovic-opara": "za",
+    "1494-anelka-salopek": "za",
+    "1487-ante-babic": "za",
+    "927-ante-deur": "za",
+    "925-ante-sanader": "za",
+    "883-anton-kliman": "za",
+    "1007-boska-ban": "za",
+    "986-branka-juricev-martincev": "za",
+    "1403-dalibor-milan": "za",
+    "1402-damir-mandic": "za",
+    "981-danica-baricevic": "za",
+    "1371-danijela-blazanovic": "za",
+    "1413-dario-pusic": "za",
+    "936-darko-sobota": "za",
+    "1395-goran-kaniski": "za",
+    "938-gordan-jandrokovic": "za",
+    "865-hrvoje-zekanovic": "za",
+    "869-ivan-budalic": "za",
+    "1391-ivan-bugarin": "za",
+    "1392-ivan-dabo": "za",
+    "1012-ivan-malenica": "za",
+    "887-ivan-radic": "za",
+    "1522-ivo-zelic": "za",
+    "1419-jasna-vojnic": "za",
+    "964-josip-boric": "za",
+    "861-josip-akic": "za",
+    "1404-josip-ostrogovic": "za",
+    "840-kresimir-ackar": "za",
+    "944-krunoslav-katicic": "za",
+    "1358-ljubica-jembrih": "za",
+    "977-ljubica-lukacic": "za",
+    "877-ljubomir-kolarek": "za",
+    "1004-magdalena-komes": "za",
+    "996-majda-buric": "za",
+    "1415-maksimilijan-simrak": "za",
+    "878-marijana-petir": "za",
+    "949-marin-mandaric": "za",
+    "1000-marin-piletic": "za",
+    "966-marko-pavic": "za",
+    "871-mato-frankovic": "za",
+    "842-miro-totgergeli": "za",
+    "1420-mislav-herman": "za",
+    "953-nevenko-barbaric": "za",
+    "992-nikola-mazar": "za",
+    "954-nikolina-baradic": "za",
+    "955-pero-cosic": "za",
+    "1401-sanda-livia-maduna": "za",
+    "900-stipan-saslin": "za",
+    "880-tomislav-klaric": "za",
+    "1418-tomislav-suta": "za",
+    "1521-tomislav-zadro": "za",
+    "980-vesna-bedekovic": "za",
+    "844-zdravka-busic": "za",
+    "1141-zoran-gregurovic": "za",
+    "1394-zeljko-glavic": "za",
+    "984-zeljko-reiner": "za",
+    "1495-zeljko-turk": "za"
+   }
+  },
+  {
+   "party": "HDZ",
+   "text": "Porez na nekretnine tek u drugoj fazi, minimalan za vlasnike jedne nekretnine",
+   "source": "https://baustela.hr/nekretnine/vijesti/4617/parlamentarni-izbori-2024-ako-je-suditi-iz-programa-hoce-li-biti-poreza-na-nekretnine/vijest",
+   "vote_id": "136569",
+   "vote_date": "2024-12-13",
+   "in_line_vote": "za",
+   "fit": "partial",
+   "what_the_vote_did": "Porez na nekretnine zamijenio je porez na kuće za odmor. Nekretnine za stalno stanovanje su izuzete.",
+   "evidence": [
+    "https://vijesti.hrt.hr/hrvatska/sabor-glasanjem-zavrsava-jesensko-zasjedanje-11907363"
+   ],
+   "mps": {
+    "922-anamarija-blazevic": "backed",
+    "1005-andro-krstulovic-opara": "backed",
+    "1494-anelka-salopek": "backed",
+    "1487-ante-babic": "backed",
+    "927-ante-deur": "backed",
+    "925-ante-sanader": "backed",
+    "883-anton-kliman": "backed",
+    "986-branka-juricev-martincev": "backed",
+    "1403-dalibor-milan": "backed",
+    "1402-damir-mandic": "backed",
+    "981-danica-baricevic": "backed",
+    "1371-danijela-blazanovic": "backed",
+    "1413-dario-pusic": "backed",
+    "936-darko-sobota": "backed",
+    "901-goran-ivanovic": "backed",
+    "1395-goran-kaniski": "backed",
+    "938-gordan-jandrokovic": "backed",
+    "865-hrvoje-zekanovic": "backed",
+    "1390-ivan-bosancic": "backed",
+    "869-ivan-budalic": "backed",
+    "1391-ivan-bugarin": "backed",
+    "1392-ivan-dabo": "backed",
+    "1012-ivan-malenica": "backed",
+    "887-ivan-radic": "backed",
+    "1419-jasna-vojnic": "backed",
+    "964-josip-boric": "backed",
+    "861-josip-akic": "backed",
+    "1404-josip-ostrogovic": "backed",
+    "840-kresimir-ackar": "backed",
+    "944-krunoslav-katicic": "backed",
+    "1358-ljubica-jembrih": "backed",
+    "977-ljubica-lukacic": "backed",
+    "877-ljubomir-kolarek": "backed",
+    "1004-magdalena-komes": "backed",
+    "996-majda-buric": "backed",
+    "1415-maksimilijan-simrak": "backed",
+    "878-marijana-petir": "backed",
+    "949-marin-mandaric": "backed",
+    "966-marko-pavic": "backed",
+    "871-mato-frankovic": "backed",
+    "842-miro-totgergeli": "backed",
+    "1420-mislav-herman": "backed",
+    "909-natasa-tramisak": "backed",
+    "953-nevenko-barbaric": "backed",
+    "992-nikola-mazar": "backed",
+    "954-nikolina-baradic": "backed",
+    "955-pero-cosic": "backed",
+    "1498-petar-simic": "backed",
+    "1401-sanda-livia-maduna": "backed",
+    "880-tomislav-klaric": "backed",
+    "1418-tomislav-suta": "backed",
+    "980-vesna-bedekovic": "backed",
+    "844-zdravka-busic": "backed",
+    "1141-zoran-gregurovic": "backed",
+    "1394-zeljko-glavic": "backed",
+    "984-zeljko-reiner": "backed",
+    "1495-zeljko-turk": "backed"
+   },
+   "votes": {
+    "922-anamarija-blazevic": "za",
+    "1005-andro-krstulovic-opara": "za",
+    "1494-anelka-salopek": "za",
+    "1487-ante-babic": "za",
+    "927-ante-deur": "za",
+    "925-ante-sanader": "za",
+    "883-anton-kliman": "za",
+    "986-branka-juricev-martincev": "za",
+    "1403-dalibor-milan": "za",
+    "1402-damir-mandic": "za",
+    "981-danica-baricevic": "za",
+    "1371-danijela-blazanovic": "za",
+    "1413-dario-pusic": "za",
+    "936-darko-sobota": "za",
+    "901-goran-ivanovic": "za",
+    "1395-goran-kaniski": "za",
+    "938-gordan-jandrokovic": "za",
+    "865-hrvoje-zekanovic": "za",
+    "1390-ivan-bosancic": "za",
+    "869-ivan-budalic": "za",
+    "1391-ivan-bugarin": "za",
+    "1392-ivan-dabo": "za",
+    "1012-ivan-malenica": "za",
+    "887-ivan-radic": "za",
+    "1419-jasna-vojnic": "za",
+    "964-josip-boric": "za",
+    "861-josip-akic": "za",
+    "1404-josip-ostrogovic": "za",
+    "840-kresimir-ackar": "za",
+    "944-krunoslav-katicic": "za",
+    "1358-ljubica-jembrih": "za",
+    "977-ljubica-lukacic": "za",
+    "877-ljubomir-kolarek": "za",
+    "1004-magdalena-komes": "za",
+    "996-majda-buric": "za",
+    "1415-maksimilijan-simrak": "za",
+    "878-marijana-petir": "za",
+    "949-marin-mandaric": "za",
+    "966-marko-pavic": "za",
+    "871-mato-frankovic": "za",
+    "842-miro-totgergeli": "za",
+    "1420-mislav-herman": "za",
+    "909-natasa-tramisak": "za",
+    "953-nevenko-barbaric": "za",
+    "992-nikola-mazar": "za",
+    "954-nikolina-baradic": "za",
+    "955-pero-cosic": "za",
+    "1498-petar-simic": "za",
+    "1401-sanda-livia-maduna": "za",
+    "880-tomislav-klaric": "za",
+    "1418-tomislav-suta": "za",
+    "980-vesna-bedekovic": "za",
+    "844-zdravka-busic": "za",
+    "1141-zoran-gregurovic": "za",
+    "1394-zeljko-glavic": "za",
+    "984-zeljko-reiner": "za",
+    "1495-zeljko-turk": "za"
+   }
+  },
+  {
+   "party": "SDP",
+   "text": "Smjena glavnog državnog odvjetnika",
+   "source": "https://www.sdp.hr/wp/wp-content/uploads/2024/03/sdp_program_2024.pdf",
+   "vote_id": "136684",
+   "vote_date": "2025-04-11",
+   "in_line_vote": "za",
+   "fit": "full",
+   "what_the_vote_did": "Prijedlog SDP-a za razrješenje Ivana Turudića je odbijen.",
+   "evidence": [],
+   "mps": {
+    "1410-ana-puz-kukuljan": "no_vote",
+    "1381-anita-curis-krok": "backed",
+    "926-arsen-bauk": "backed",
+    "1006-barbara-antolic-vupora": "no_vote",
+    "920-boris-lalovac": "backed",
+    "1409-boris-pilizota": "backed",
+    "1007-boska-ban": "backed",
+    "1397-branko-kolaric": "backed",
+    "1383-dalibor-domitrovic": "backed",
+    "1385-irena-dragic": "backed",
+    "1417-ivan-racan": "backed",
+    "1407-ivana-markovic": "backed",
+    "1490-ivana-ribaric-majanovic": "backed",
+    "1405-ivica-lukanovic": "backed",
+    "1368-jasenka-augustan-pentek": "backed",
+    "1396-kristina-ikic-banicek": "backed",
+    "1416-marija-lugaric": "backed",
+    "1408-mario-milinkovic": "backed",
+    "930-martina-vlasic-iljkic": "backed",
+    "1414-mate-vukusic": "no_vote",
+    "1240-mihael-zmajlovic": "backed",
+    "873-mirela-ahmetovic": "backed",
+    "1406-miroslav-markovic": "backed",
+    "918-misel-jaksic": "backed",
+    "1399-miso-krsticevic": "backed",
+    "897-pea-grbin": "backed",
+    "1258-ranko-ostojic": "backed",
+    "919-sabina-glasovac": "backed",
+    "1400-sandra-krpan": "backed",
+    "1376-sanja-bjezancevic": "backed",
+    "961-sanja-radolovic": "backed",
+    "1234-sasa-ujic": "backed",
+    "971-sinisa-hajdas-doncic": "backed",
+    "1412-tanja-sokolic": "backed",
+    "1421-tomislav-golubic": "backed",
+    "1411-tonci-restovic": "backed",
+    "1256-zeljko-jovanovic": "backed"
+   },
+   "votes": {
+    "1410-ana-puz-kukuljan": null,
+    "1381-anita-curis-krok": "za",
+    "926-arsen-bauk": "za",
+    "1006-barbara-antolic-vupora": null,
+    "920-boris-lalovac": "za",
+    "1409-boris-pilizota": "za",
+    "1007-boska-ban": "za",
+    "1397-branko-kolaric": "za",
+    "1383-dalibor-domitrovic": "za",
+    "1385-irena-dragic": "za",
+    "1417-ivan-racan": "za",
+    "1407-ivana-markovic": "za",
+    "1490-ivana-ribaric-majanovic": "za",
+    "1405-ivica-lukanovic": "za",
+    "1368-jasenka-augustan-pentek": "za",
+    "1396-kristina-ikic-banicek": "za",
+    "1416-marija-lugaric": "za",
+    "1408-mario-milinkovic": "za",
+    "930-martina-vlasic-iljkic": "za",
+    "1414-mate-vukusic": null,
+    "1240-mihael-zmajlovic": "za",
+    "873-mirela-ahmetovic": "za",
+    "1406-miroslav-markovic": "za",
+    "918-misel-jaksic": "za",
+    "1399-miso-krsticevic": "za",
+    "897-pea-grbin": "za",
+    "1258-ranko-ostojic": "za",
+    "919-sabina-glasovac": "za",
+    "1400-sandra-krpan": "za",
+    "1376-sanja-bjezancevic": "za",
+    "961-sanja-radolovic": "za",
+    "1234-sasa-ujic": "za",
+    "971-sinisa-hajdas-doncic": "za",
+    "1412-tanja-sokolic": "za",
+    "1421-tomislav-golubic": "za",
+    "1411-tonci-restovic": "za",
+    "1256-zeljko-jovanovic": "za"
+   }
+  },
+  {
+   "party": "SDP",
+   "text": "20 radnih dana očinskog dopusta",
+   "source": "https://www.sdp.hr/wp/wp-content/uploads/2024/03/sdp_program_2024.pdf",
+   "vote_id": "136631",
+   "vote_date": "2025-02-21",
+   "in_line_vote": "za",
+   "fit": "full",
+   "what_the_vote_did": "Očinski dopust produljen je s 10 na 20 dana.",
+   "evidence": [
+    "https://vlada.gov.hr/vijesti/udvostrucuje-se-iznos-jednokratne-naknade-za-novorodjeno-dijete-limit-naknade-za-roditeljski-dopust-raste-na-3000-eura/43719?lang=hr"
+   ],
+   "mps": {
+    "1410-ana-puz-kukuljan": "backed",
+    "1381-anita-curis-krok": "backed",
+    "926-arsen-bauk": "backed",
+    "1006-barbara-antolic-vupora": "no_vote",
+    "920-boris-lalovac": "backed",
+    "1409-boris-pilizota": "no_vote",
+    "1007-boska-ban": "no_vote",
+    "1397-branko-kolaric": "backed",
+    "1383-dalibor-domitrovic": "backed",
+    "1385-irena-dragic": "backed",
+    "1417-ivan-racan": "backed",
+    "1407-ivana-markovic": "backed",
+    "1490-ivana-ribaric-majanovic": "backed",
+    "1405-ivica-lukanovic": "backed",
+    "1368-jasenka-augustan-pentek": "backed",
+    "1396-kristina-ikic-banicek": "backed",
+    "1416-marija-lugaric": "backed",
+    "1408-mario-milinkovic": "backed",
+    "930-martina-vlasic-iljkic": "backed",
+    "1414-mate-vukusic": "backed",
+    "1240-mihael-zmajlovic": "no_vote",
+    "873-mirela-ahmetovic": "backed",
+    "1406-miroslav-markovic": "backed",
+    "918-misel-jaksic": "backed",
+    "1399-miso-krsticevic": "no_vote",
+    "897-pea-grbin": "no_vote",
+    "1258-ranko-ostojic": "backed",
+    "919-sabina-glasovac": "no_vote",
+    "1400-sandra-krpan": "no_vote",
+    "1376-sanja-bjezancevic": "no_vote",
+    "961-sanja-radolovic": "no_vote",
+    "1234-sasa-ujic": "no_vote",
+    "971-sinisa-hajdas-doncic": "no_vote",
+    "1412-tanja-sokolic": "backed",
+    "1421-tomislav-golubic": "backed",
+    "1411-tonci-restovic": "backed",
+    "1256-zeljko-jovanovic": "no_vote"
+   },
+   "votes": {
+    "1410-ana-puz-kukuljan": "za",
+    "1381-anita-curis-krok": "za",
+    "926-arsen-bauk": "za",
+    "1006-barbara-antolic-vupora": null,
+    "920-boris-lalovac": "za",
+    "1409-boris-pilizota": null,
+    "1007-boska-ban": null,
+    "1397-branko-kolaric": "za",
+    "1383-dalibor-domitrovic": "za",
+    "1385-irena-dragic": "za",
+    "1417-ivan-racan": "za",
+    "1407-ivana-markovic": "za",
+    "1490-ivana-ribaric-majanovic": "za",
+    "1405-ivica-lukanovic": "za",
+    "1368-jasenka-augustan-pentek": "za",
+    "1396-kristina-ikic-banicek": "za",
+    "1416-marija-lugaric": "za",
+    "1408-mario-milinkovic": "za",
+    "930-martina-vlasic-iljkic": "za",
+    "1414-mate-vukusic": "za",
+    "1240-mihael-zmajlovic": null,
+    "873-mirela-ahmetovic": "za",
+    "1406-miroslav-markovic": "za",
+    "918-misel-jaksic": "za",
+    "1399-miso-krsticevic": null,
+    "897-pea-grbin": null,
+    "1258-ranko-ostojic": "za",
+    "919-sabina-glasovac": null,
+    "1400-sandra-krpan": null,
+    "1376-sanja-bjezancevic": null,
+    "961-sanja-radolovic": null,
+    "1234-sasa-ujic": null,
+    "971-sinisa-hajdas-doncic": null,
+    "1412-tanja-sokolic": "za",
+    "1421-tomislav-golubic": "za",
+    "1411-tonci-restovic": "za",
+    "1256-zeljko-jovanovic": null
+   }
+  },
+  {
+   "party": "SDP",
+   "text": "Trajni dodatak na mirovinu i nova formula usklađivanja",
+   "source": "https://www.index.hr/vijesti/clanak/pitali-smo-sdp-kako-ce-poboljsati-zivot-gradjana-izgradit-cemo-15000-stanova/2555460.aspx",
+   "vote_id": "136742",
+   "vote_date": "2025-06-27",
+   "in_line_vote": "za",
+   "fit": "partial",
+   "what_the_vote_did": "Vladin zakon donio je trajni dodatak i formulu 85:15. SDP je obećao veći rast.",
+   "evidence": [
+    "https://www.nacional.hr/u-penziju-cemo-nikad-uskoro-na-snagu-stupaju-nove-promjene-s-mirovinama-evo-detalja/"
+   ],
+   "mps": {
+    "1410-ana-puz-kukuljan": "no_vote",
+    "1381-anita-curis-krok": "no_vote",
+    "926-arsen-bauk": "abstained",
+    "1006-barbara-antolic-vupora": "no_vote",
+    "920-boris-lalovac": "abstained",
+    "1409-boris-pilizota": "no_vote",
+    "1397-branko-kolaric": "no_vote",
+    "1383-dalibor-domitrovic": "no_vote",
+    "1519-denis-kralj": "abstained",
+    "1385-irena-dragic": "abstained",
+    "1417-ivan-racan": "no_vote",
+    "1407-ivana-markovic": "no_vote",
+    "1490-ivana-ribaric-majanovic": "abstained",
+    "1368-jasenka-augustan-pentek": "abstained",
+    "1396-kristina-ikic-banicek": "no_vote",
+    "1416-marija-lugaric": "abstained",
+    "1408-mario-milinkovic": "abstained",
+    "930-martina-vlasic-iljkic": "abstained",
+    "1414-mate-vukusic": "abstained",
+    "1520-matej-mostarac": "no_vote",
+    "1240-mihael-zmajlovic": "no_vote",
+    "873-mirela-ahmetovic": "abstained",
+    "1406-miroslav-markovic": "abstained",
+    "918-misel-jaksic": "abstained",
+    "1399-miso-krsticevic": "abstained",
+    "897-pea-grbin": "abstained",
+    "1258-ranko-ostojic": "no_vote",
+    "919-sabina-glasovac": "abstained",
+    "1400-sandra-krpan": "abstained",
+    "1376-sanja-bjezancevic": "abstained",
+    "961-sanja-radolovic": "abstained",
+    "1234-sasa-ujic": "abstained",
+    "971-sinisa-hajdas-doncic": "no_vote",
+    "1412-tanja-sokolic": "abstained",
+    "1411-tonci-restovic": "abstained",
+    "1523-zlatko-komadina": "abstained"
+   },
+   "votes": {
+    "1410-ana-puz-kukuljan": null,
+    "1381-anita-curis-krok": null,
+    "926-arsen-bauk": "suzdržan",
+    "1006-barbara-antolic-vupora": null,
+    "920-boris-lalovac": "suzdržan",
+    "1409-boris-pilizota": null,
+    "1397-branko-kolaric": null,
+    "1383-dalibor-domitrovic": null,
+    "1519-denis-kralj": "suzdržan",
+    "1385-irena-dragic": "suzdržan",
+    "1417-ivan-racan": null,
+    "1407-ivana-markovic": null,
+    "1490-ivana-ribaric-majanovic": "suzdržan",
+    "1368-jasenka-augustan-pentek": "suzdržan",
+    "1396-kristina-ikic-banicek": null,
+    "1416-marija-lugaric": "suzdržan",
+    "1408-mario-milinkovic": "suzdržan",
+    "930-martina-vlasic-iljkic": "suzdržan",
+    "1414-mate-vukusic": "suzdržan",
+    "1520-matej-mostarac": null,
+    "1240-mihael-zmajlovic": null,
+    "873-mirela-ahmetovic": "suzdržan",
+    "1406-miroslav-markovic": "suzdržan",
+    "918-misel-jaksic": "suzdržan",
+    "1399-miso-krsticevic": "suzdržan",
+    "897-pea-grbin": "suzdržan",
+    "1258-ranko-ostojic": null,
+    "919-sabina-glasovac": "suzdržan",
+    "1400-sandra-krpan": "suzdržan",
+    "1376-sanja-bjezancevic": "suzdržan",
+    "961-sanja-radolovic": "suzdržan",
+    "1234-sasa-ujic": "suzdržan",
+    "971-sinisa-hajdas-doncic": null,
+    "1412-tanja-sokolic": "suzdržan",
+    "1411-tonci-restovic": "suzdržan",
+    "1523-zlatko-komadina": "suzdržan"
+   }
+  },
+  {
+   "party": "SDP",
+   "text": "Javna gradnja priuštivih stanova",
+   "source": "https://www.index.hr/vijesti/clanak/pitali-smo-sdp-kako-ce-poboljsati-zivot-gradjana-izgradit-cemo-15000-stanova/2555460.aspx",
+   "vote_id": "137023",
+   "vote_date": "2026-04-21",
+   "in_line_vote": "za",
+   "fit": "partial",
+   "what_the_vote_did": "Glasalo se o vladinu zakonu o stanovanju, a ne o SDP-ovu planu za 15.000 stanova.",
+   "evidence": [],
+   "mps": {
+    "1410-ana-puz-kukuljan": "abstained",
+    "1381-anita-curis-krok": "abstained",
+    "926-arsen-bauk": "abstained",
+    "1006-barbara-antolic-vupora": "abstained",
+    "920-boris-lalovac": "no_vote",
+    "1409-boris-pilizota": "abstained",
+    "1397-branko-kolaric": "no_vote",
+    "1383-dalibor-domitrovic": "abstained",
+    "1519-denis-kralj": "abstained",
+    "1385-irena-dragic": "abstained",
+    "1417-ivan-racan": "no_vote",
+    "1407-ivana-markovic": "abstained",
+    "1490-ivana-ribaric-majanovic": "abstained",
+    "1368-jasenka-augustan-pentek": "abstained",
+    "1396-kristina-ikic-banicek": "no_vote",
+    "1526-maria-blazina": "abstained",
+    "1416-marija-lugaric": "abstained",
+    "1408-mario-milinkovic": "abstained",
+    "930-martina-vlasic-iljkic": "abstained",
+    "1414-mate-vukusic": "opposed",
+    "1520-matej-mostarac": "abstained",
+    "1240-mihael-zmajlovic": "abstained",
+    "873-mirela-ahmetovic": "abstained",
+    "1406-miroslav-markovic": "abstained",
+    "918-misel-jaksic": "abstained",
+    "1399-miso-krsticevic": "abstained",
+    "1258-ranko-ostojic": "abstained",
+    "919-sabina-glasovac": "abstained",
+    "1400-sandra-krpan": "abstained",
+    "1376-sanja-bjezancevic": "abstained",
+    "961-sanja-radolovic": "abstained",
+    "1234-sasa-ujic": "abstained",
+    "971-sinisa-hajdas-doncic": "no_vote",
+    "1412-tanja-sokolic": "abstained",
+    "1411-tonci-restovic": "no_vote",
+    "1523-zlatko-komadina": "no_vote"
+   },
+   "votes": {
+    "1410-ana-puz-kukuljan": "suzdržan",
+    "1381-anita-curis-krok": "suzdržan",
+    "926-arsen-bauk": "suzdržan",
+    "1006-barbara-antolic-vupora": "suzdržan",
+    "920-boris-lalovac": null,
+    "1409-boris-pilizota": "suzdržan",
+    "1397-branko-kolaric": null,
+    "1383-dalibor-domitrovic": "suzdržan",
+    "1519-denis-kralj": "suzdržan",
+    "1385-irena-dragic": "suzdržan",
+    "1417-ivan-racan": null,
+    "1407-ivana-markovic": "suzdržan",
+    "1490-ivana-ribaric-majanovic": "suzdržan",
+    "1368-jasenka-augustan-pentek": "suzdržan",
+    "1396-kristina-ikic-banicek": null,
+    "1526-maria-blazina": "suzdržan",
+    "1416-marija-lugaric": "suzdržan",
+    "1408-mario-milinkovic": "suzdržan",
+    "930-martina-vlasic-iljkic": "suzdržan",
+    "1414-mate-vukusic": "protiv",
+    "1520-matej-mostarac": "suzdržan",
+    "1240-mihael-zmajlovic": "suzdržan",
+    "873-mirela-ahmetovic": "suzdržan",
+    "1406-miroslav-markovic": "suzdržan",
+    "918-misel-jaksic": "suzdržan",
+    "1399-miso-krsticevic": "suzdržan",
+    "1258-ranko-ostojic": "suzdržan",
+    "919-sabina-glasovac": "suzdržan",
+    "1400-sandra-krpan": "suzdržan",
+    "1376-sanja-bjezancevic": "suzdržan",
+    "961-sanja-radolovic": "suzdržan",
+    "1234-sasa-ujic": "suzdržan",
+    "971-sinisa-hajdas-doncic": null,
+    "1412-tanja-sokolic": "suzdržan",
+    "1411-tonci-restovic": null,
+    "1523-zlatko-komadina": null
+   }
+  },
+  {
+   "party": "SDP",
+   "text": "Uvođenje poreza na nekretnine",
+   "source": "https://www.index.hr/vijesti/clanak/pitali-smo-sdp-kako-ce-poboljsati-zivot-gradjana-izgradit-cemo-15000-stanova/2555460.aspx",
+   "vote_id": "136569",
+   "vote_date": "2024-12-13",
+   "in_line_vote": "za",
+   "fit": "partial",
+   "what_the_vote_did": "Glasalo se o vladinoj inačici poreza. SDP se protivio tome da dio prihoda ide državi.",
+   "evidence": [
+    "https://vijesti.hrt.hr/hrvatska/sabor-glasanjem-zavrsava-jesensko-zasjedanje-11907363"
+   ],
+   "mps": {
+    "1410-ana-puz-kukuljan": "opposed",
+    "1381-anita-curis-krok": "opposed",
+    "926-arsen-bauk": "opposed",
+    "1006-barbara-antolic-vupora": "opposed",
+    "920-boris-lalovac": "opposed",
+    "1409-boris-pilizota": "opposed",
+    "1007-boska-ban": "opposed",
+    "1397-branko-kolaric": "no_vote",
+    "1383-dalibor-domitrovic": "opposed",
+    "1385-irena-dragic": "opposed",
+    "1417-ivan-racan": "no_vote",
+    "1407-ivana-markovic": "opposed",
+    "1490-ivana-ribaric-majanovic": "opposed",
+    "1405-ivica-lukanovic": "opposed",
+    "1368-jasenka-augustan-pentek": "opposed",
+    "1396-kristina-ikic-banicek": "opposed",
+    "1416-marija-lugaric": "opposed",
+    "1408-mario-milinkovic": "opposed",
+    "930-martina-vlasic-iljkic": "opposed",
+    "1414-mate-vukusic": "no_vote",
+    "1240-mihael-zmajlovic": "opposed",
+    "873-mirela-ahmetovic": "opposed",
+    "1406-miroslav-markovic": "opposed",
+    "918-misel-jaksic": "opposed",
+    "1399-miso-krsticevic": "opposed",
+    "897-pea-grbin": "no_vote",
+    "1258-ranko-ostojic": "opposed",
+    "919-sabina-glasovac": "opposed",
+    "1400-sandra-krpan": "opposed",
+    "1376-sanja-bjezancevic": "opposed",
+    "961-sanja-radolovic": "opposed",
+    "1234-sasa-ujic": "opposed",
+    "971-sinisa-hajdas-doncic": "opposed",
+    "1412-tanja-sokolic": "opposed",
+    "1421-tomislav-golubic": "opposed",
+    "1411-tonci-restovic": "opposed",
+    "1256-zeljko-jovanovic": "opposed"
+   },
+   "votes": {
+    "1410-ana-puz-kukuljan": "protiv",
+    "1381-anita-curis-krok": "protiv",
+    "926-arsen-bauk": "protiv",
+    "1006-barbara-antolic-vupora": "protiv",
+    "920-boris-lalovac": "protiv",
+    "1409-boris-pilizota": "protiv",
+    "1007-boska-ban": "protiv",
+    "1397-branko-kolaric": null,
+    "1383-dalibor-domitrovic": "protiv",
+    "1385-irena-dragic": "protiv",
+    "1417-ivan-racan": null,
+    "1407-ivana-markovic": "protiv",
+    "1490-ivana-ribaric-majanovic": "protiv",
+    "1405-ivica-lukanovic": "protiv",
+    "1368-jasenka-augustan-pentek": "protiv",
+    "1396-kristina-ikic-banicek": "protiv",
+    "1416-marija-lugaric": "protiv",
+    "1408-mario-milinkovic": "protiv",
+    "930-martina-vlasic-iljkic": "protiv",
+    "1414-mate-vukusic": null,
+    "1240-mihael-zmajlovic": "protiv",
+    "873-mirela-ahmetovic": "protiv",
+    "1406-miroslav-markovic": "protiv",
+    "918-misel-jaksic": "protiv",
+    "1399-miso-krsticevic": "protiv",
+    "897-pea-grbin": null,
+    "1258-ranko-ostojic": "protiv",
+    "919-sabina-glasovac": "protiv",
+    "1400-sandra-krpan": "protiv",
+    "1376-sanja-bjezancevic": "protiv",
+    "961-sanja-radolovic": "protiv",
+    "1234-sasa-ujic": "protiv",
+    "971-sinisa-hajdas-doncic": "protiv",
+    "1412-tanja-sokolic": "protiv",
+    "1421-tomislav-golubic": "protiv",
+    "1411-tonci-restovic": "protiv",
+    "1256-zeljko-jovanovic": "protiv"
+   }
+  },
+  {
+   "party": "Možemo!",
+   "text": "Smjena glavnog državnog odvjetnika",
+   "source": "https://www.index.hr/clanak.aspx?id=2548176",
+   "vote_id": "136684",
+   "vote_date": "2025-04-11",
+   "in_line_vote": "za",
+   "fit": "full",
+   "what_the_vote_did": "Prijedlog SDP-a za razrješenje Ivana Turudića je odbijen.",
+   "evidence": [],
+   "mps": {
+    "934-damir-bakic": "backed",
+    "1374-drazenka-polovic": "backed",
+    "1365-dubravka-novak": "backed",
+    "1380-dusica-radojcic": "no_vote",
+    "1001-ivana-kekin": "backed",
+    "1065-jelena-milos": "backed",
+    "1493-marin-zivkovic": "backed",
+    "956-rada-boric": "backed",
+    "903-sandra-bencic": "backed",
+    "994-ursa-raukar-gamulin": "backed"
+   },
+   "votes": {
+    "934-damir-bakic": "za",
+    "1374-drazenka-polovic": "za",
+    "1365-dubravka-novak": "za",
+    "1380-dusica-radojcic": null,
+    "1001-ivana-kekin": "za",
+    "1065-jelena-milos": "za",
+    "1493-marin-zivkovic": "za",
+    "956-rada-boric": "za",
+    "903-sandra-bencic": "za",
+    "994-ursa-raukar-gamulin": "za"
+   }
+  },
+  {
+   "party": "Možemo!",
+   "text": "Zabrana oglašavanja kockanja",
+   "source": "https://www.index.hr/clanak.aspx?id=2548176",
+   "vote_id": "136692",
+   "vote_date": "2025-04-11",
+   "in_line_vote": "za",
+   "fit": "partial",
+   "what_the_vote_did": "Oglasi su zabranjeni u tisku te od 6 do 23 sata na radiju, televiziji i internetu, ali ne u potpunosti.",
+   "evidence": [
+    "https://www.tportal.hr/vijesti/clanak/zabranjuju-se-kladomati-u-kaficima-jos-se-nekoliko-stvari-mijenja-kod-igara-na-srecu-20250403"
+   ],
+   "mps": {
+    "934-damir-bakic": "backed",
+    "1374-drazenka-polovic": "backed",
+    "1365-dubravka-novak": "backed",
+    "1380-dusica-radojcic": "no_vote",
+    "1001-ivana-kekin": "no_vote",
+    "1065-jelena-milos": "backed",
+    "1493-marin-zivkovic": "backed",
+    "956-rada-boric": "backed",
+    "903-sandra-bencic": "backed",
+    "994-ursa-raukar-gamulin": "backed"
+   },
+   "votes": {
+    "934-damir-bakic": "za",
+    "1374-drazenka-polovic": "za",
+    "1365-dubravka-novak": "za",
+    "1380-dusica-radojcic": null,
+    "1001-ivana-kekin": null,
+    "1065-jelena-milos": "za",
+    "1493-marin-zivkovic": "za",
+    "956-rada-boric": "za",
+    "903-sandra-bencic": "za",
+    "994-ursa-raukar-gamulin": "za"
+   }
+  },
+  {
+   "party": "Možemo!",
+   "text": "Progresivni porez na treću i svaku sljedeću nekretninu",
+   "source": "https://baustela.hr/nekretnine/vijesti/4617/parlamentarni-izbori-2024-ako-je-suditi-iz-programa-hoce-li-biti-poreza-na-nekretnine/vijest",
+   "vote_id": "136569",
+   "vote_date": "2024-12-13",
+   "in_line_vote": "za",
+   "fit": "partial",
+   "what_the_vote_did": "Vladina inačica oporezuje po kvadratu, a ne progresivno prema broju nekretnina.",
+   "evidence": [
+    "https://vijesti.hrt.hr/hrvatska/sabor-glasanjem-zavrsava-jesensko-zasjedanje-11907363"
+   ],
+   "mps": {
+    "934-damir-bakic": "abstained",
+    "1374-drazenka-polovic": "abstained",
+    "1365-dubravka-novak": "abstained",
+    "1380-dusica-radojcic": "abstained",
+    "1001-ivana-kekin": "no_vote",
+    "1065-jelena-milos": "abstained",
+    "1493-marin-zivkovic": "abstained",
+    "956-rada-boric": "abstained",
+    "903-sandra-bencic": "no_vote",
+    "994-ursa-raukar-gamulin": "no_vote"
+   },
+   "votes": {
+    "934-damir-bakic": "suzdržan",
+    "1374-drazenka-polovic": "suzdržan",
+    "1365-dubravka-novak": "suzdržan",
+    "1380-dusica-radojcic": "suzdržan",
+    "1001-ivana-kekin": null,
+    "1065-jelena-milos": "suzdržan",
+    "1493-marin-zivkovic": "suzdržan",
+    "956-rada-boric": "suzdržan",
+    "903-sandra-bencic": null,
+    "994-ursa-raukar-gamulin": null
+   }
+  },
+  {
+   "party": "Most",
+   "text": "Bez novog poreza na nekretnine",
+   "source": "https://www.tportal.hr/biznis/clanak/je-li-vrijeme-za-porez-na-nekretnine-evo-sto-ove-tri-stranke-misle-o-tome-foto-20240327",
+   "vote_id": "136569",
+   "vote_date": "2024-12-13",
+   "in_line_vote": "protiv",
+   "fit": "full",
+   "what_the_vote_did": "Porez na nekretnine je uveden.",
+   "evidence": [
+    "https://vijesti.hrt.hr/hrvatska/sabor-glasanjem-zavrsava-jesensko-zasjedanje-11907363"
+   ],
+   "mps": {
+    "928-ante-kujundzic": "backed",
+    "931-bozo-petrov": "no_vote",
+    "1491-ivica-ledenko": "backed",
+    "1369-josip-jurcevic": "backed",
+    "866-marin-miletic": "backed",
+    "854-miro-bulj": "backed",
+    "862-nikola-grmoja": "backed",
+    "974-zvonimir-troskot": "backed"
+   },
+   "votes": {
+    "928-ante-kujundzic": "protiv",
+    "931-bozo-petrov": null,
+    "1491-ivica-ledenko": "protiv",
+    "1369-josip-jurcevic": "protiv",
+    "866-marin-miletic": "protiv",
+    "854-miro-bulj": "protiv",
+    "862-nikola-grmoja": "protiv",
+    "974-zvonimir-troskot": "protiv"
+   }
+  },
+  {
+   "party": "Most",
+   "text": "Prag za PDV od 60.000 eura",
+   "source": "https://assets-global.website-files.com/65ed9eafd9252c7b9c174f55/65fa0e2d2c6b098ca48cb69b_Most_izborni_program.pdf",
+   "vote_id": "136567",
+   "vote_date": "2024-12-13",
+   "in_line_vote": "za",
+   "fit": "full",
+   "what_the_vote_did": "Prag je podignut na 60.000 eura.",
+   "evidence": [
+    "https://vijesti.hrt.hr/hrvatska/sabor-glasanjem-zavrsava-jesensko-zasjedanje-11907363"
+   ],
+   "mps": {
+    "928-ante-kujundzic": "no_vote",
+    "931-bozo-petrov": "no_vote",
+    "1491-ivica-ledenko": "opposed",
+    "1369-josip-jurcevic": "opposed",
+    "866-marin-miletic": "no_vote",
+    "854-miro-bulj": "no_vote",
+    "862-nikola-grmoja": "no_vote",
+    "974-zvonimir-troskot": "opposed"
+   },
+   "votes": {
+    "928-ante-kujundzic": null,
+    "931-bozo-petrov": null,
+    "1491-ivica-ledenko": "protiv",
+    "1369-josip-jurcevic": "protiv",
+    "866-marin-miletic": null,
+    "854-miro-bulj": null,
+    "862-nikola-grmoja": null,
+    "974-zvonimir-troskot": "protiv"
+   }
+  },
+  {
+   "party": "Domovinski pokret",
+   "text": "Bez poreza na nekretnine",
+   "source": "https://baustela.hr/nekretnine/vijesti/4617/parlamentarni-izbori-2024-ako-je-suditi-iz-programa-hoce-li-biti-poreza-na-nekretnine/vijest",
+   "vote_id": "136569",
+   "vote_date": "2024-12-13",
+   "in_line_vote": "protiv",
+   "fit": "full",
+   "what_the_vote_did": "Porez na nekretnine je uveden.",
+   "evidence": [
+    "https://vijesti.hrt.hr/hrvatska/sabor-glasanjem-zavrsava-jesensko-zasjedanje-11907363"
+   ],
+   "mps": {
+    "1388-dubravka-lipovac-pehar": "opposed",
+    "939-ivan-penava": "opposed",
+    "1484-ivana-mujkic": "opposed",
+    "1387-ivica-kukavica": "opposed",
+    "1492-ivica-mesic": "opposed",
+    "1497-predrag-misic": "opposed",
+    "912-stipo-mlinaric": "opposed",
+    "1386-tomislav-josic": "opposed"
+   },
+   "votes": {
+    "1388-dubravka-lipovac-pehar": "za",
+    "939-ivan-penava": "za",
+    "1484-ivana-mujkic": "za",
+    "1387-ivica-kukavica": "za",
+    "1492-ivica-mesic": "za",
+    "1497-predrag-misic": "za",
+    "912-stipo-mlinaric": "za",
+    "1386-tomislav-josic": "za"
+   }
+  },
+  {
+   "party": "Domovinski pokret",
+   "text": "Prag za PDV od 60.000 eura",
+   "source": "https://dp.hr/wp-content/uploads/2024/03/Politicki-pogram-Domovinskog-pokreta.pdf",
+   "vote_id": "136567",
+   "vote_date": "2024-12-13",
+   "in_line_vote": "za",
+   "fit": "full",
+   "what_the_vote_did": "Prag je podignut na 60.000 eura.",
+   "evidence": [
+    "https://vijesti.hrt.hr/hrvatska/sabor-glasanjem-zavrsava-jesensko-zasjedanje-11907363"
+   ],
+   "mps": {
+    "1388-dubravka-lipovac-pehar": "backed",
+    "939-ivan-penava": "backed",
+    "1484-ivana-mujkic": "backed",
+    "1387-ivica-kukavica": "backed",
+    "1492-ivica-mesic": "backed",
+    "1497-predrag-misic": "backed",
+    "912-stipo-mlinaric": "backed",
+    "1386-tomislav-josic": "backed"
+   },
+   "votes": {
+    "1388-dubravka-lipovac-pehar": "za",
+    "939-ivan-penava": "za",
+    "1484-ivana-mujkic": "za",
+    "1387-ivica-kukavica": "za",
+    "1492-ivica-mesic": "za",
+    "1497-predrag-misic": "za",
+    "912-stipo-mlinaric": "za",
+    "1386-tomislav-josic": "za"
+   }
+  },
+  {
+   "party": "Domovinski pokret",
+   "text": "Osobni odbitak od 700 eura",
+   "source": "https://dp.hr/wp-content/uploads/2024/03/Politicki-pogram-Domovinskog-pokreta.pdf",
+   "vote_id": "136570",
+   "vote_date": "2024-12-13",
+   "in_line_vote": "za",
+   "fit": "partial",
+   "what_the_vote_did": "Odbitak je povećan s 560 na 600 eura.",
+   "evidence": [
+    "https://vijesti.hrt.hr/hrvatska/sabor-glasanjem-zavrsava-jesensko-zasjedanje-11907363"
+   ],
+   "mps": {
+    "1388-dubravka-lipovac-pehar": "backed",
+    "939-ivan-penava": "backed",
+    "1484-ivana-mujkic": "backed",
+    "1387-ivica-kukavica": "backed",
+    "1492-ivica-mesic": "backed",
+    "1497-predrag-misic": "backed",
+    "912-stipo-mlinaric": "backed",
+    "1386-tomislav-josic": "backed"
+   },
+   "votes": {
+    "1388-dubravka-lipovac-pehar": "za",
+    "939-ivan-penava": "za",
+    "1484-ivana-mujkic": "za",
+    "1387-ivica-kukavica": "za",
+    "1492-ivica-mesic": "za",
+    "1497-predrag-misic": "za",
+    "912-stipo-mlinaric": "za",
+    "1386-tomislav-josic": "za"
+   }
+  },
+  {
+   "party": "Domovinski pokret",
+   "text": "Obvezni vojni rok od četiri mjeseca",
+   "source": "https://dp.hr/wp-content/uploads/2024/03/Politicki-pogram-Domovinskog-pokreta.pdf",
+   "vote_id": "136836",
+   "vote_date": "2025-10-24",
+   "in_line_vote": "za",
+   "fit": "partial",
+   "what_the_vote_did": "Uvedena je obvezna temeljna obuka od dva mjeseca, a ne četiri.",
+   "evidence": [
+    "https://informator.hr/vijesti/sabor-danas-donosi-zakone-za-uvodenje-temeljnog-vojnog-osposobljavanja"
+   ],
+   "mps": {
+    "1388-dubravka-lipovac-pehar": "backed",
+    "939-ivan-penava": "backed",
+    "1387-ivica-kukavica": "backed",
+    "1492-ivica-mesic": "backed",
+    "1384-josip-dabro": "backed",
+    "1497-predrag-misic": "backed",
+    "912-stipo-mlinaric": "backed",
+    "1386-tomislav-josic": "backed"
+   },
+   "votes": {
+    "1388-dubravka-lipovac-pehar": "za",
+    "939-ivan-penava": "za",
+    "1387-ivica-kukavica": "za",
+    "1492-ivica-mesic": "za",
+    "1384-josip-dabro": "za",
+    "1497-predrag-misic": "za",
+    "912-stipo-mlinaric": "za",
+    "1386-tomislav-josic": "za"
+   }
+  },
+  {
+   "party": "Domovinski pokret",
+   "text": "Bez novih poreza",
+   "source": "https://dp.hr/wp-content/uploads/2024/03/Politicki-pogram-Domovinskog-pokreta.pdf",
+   "vote_id": "137182",
+   "vote_date": "2026-09-25",
+   "in_line_vote": "protiv",
+   "fit": "partial",
+   "what_the_vote_did": "Prvo čitanje: veći porez za paušalne obrte s prometom iznad 40.000 eura godišnje.",
+   "evidence": [],
+   "mps": {
+    "1388-dubravka-lipovac-pehar": "opposed",
+    "939-ivan-penava": "opposed",
+    "1387-ivica-kukavica": "opposed",
+    "1492-ivica-mesic": "opposed",
+    "1384-josip-dabro": "opposed",
+    "1497-predrag-misic": "opposed",
+    "912-stipo-mlinaric": "opposed",
+    "1386-tomislav-josic": "opposed"
+   },
+   "votes": {
+    "1388-dubravka-lipovac-pehar": "za",
+    "939-ivan-penava": "za",
+    "1387-ivica-kukavica": "za",
+    "1492-ivica-mesic": "za",
+    "1384-josip-dabro": "za",
+    "1497-predrag-misic": "za",
+    "912-stipo-mlinaric": "za",
+    "1386-tomislav-josic": "za"
+   }
+  }
+ ]
+}
