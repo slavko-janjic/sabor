@@ -1,10 +1,10 @@
 {
  "generated": "2026-12-26",
- "graded_count": 10,
+ "graded_count": 11,
  "listed_count": 44,
  "provisional": true,
  "rules": {
-  "what_counts": "Osobno izrečeno, dovoljno konkretno za provjeru, s datumom i poveznicom na izvor. Obećanje u ime stranke broji se samo ako ga je zastupnik/ca izrekao/la osobno. Klupski prijedlozi i amandmani računaju se kao pokušaj.",
+  "what_counts": "Osobno izrečeno, dovoljno konkretno za provjeru, s datumom i poveznicom na izvor. Obećanje u ime stranke broji se samo ako ga je zastupnik/ca izrekao/la osobno. Klupski prijedlozi i amandmani računaju se kao pokušaj. Različite stvari obećane u istoj rečenici broje se zasebno.",
   "wording": "Obećanja su sažeta, nisu doslovni citati.",
   "min_judged": 3,
   "no_promise_text": "Nije pronađeno obećanje koje se može provjeriti. To ne znači da ga nije bilo.",
@@ -30,9 +30,9 @@
     "grade": 1
    }
   ],
-  "coverage": "Pretraženo je svih 150 zastupnika. Ocjenu ima samo 10, jer većina nije dala tri obećanja kojima se može provjeriti ishod.",
+  "coverage": "Pretraženo je svih 150 zastupnika. Ocjenu ima samo 11, jer većina nije dala tri obećanja kojima se može provjeriti ishod.",
   "provisional_text": "Ocjene su privremene do kraja mandata 2028.",
-  "limits": "Rezultat nije uvijek zasluga zastupnika. Oporbeni zastupnik kojem su svi pokušaji odbijeni ne može dobiti više od 75 bodova, a šest od deset ocijenjenih bilo je na strani vlasti."
+  "limits": "Rezultat nije uvijek zasluga zastupnika. Oporbeni zastupnik kojem su svi pokušaji odbijeni ne može dobiti više od 75 bodova, a sedam od 11 ocijenjenih bilo je na strani vlasti."
  },
  "outcomes": {
   "kept": {
@@ -729,10 +729,10 @@
    ]
   },
   "1394-zeljko-glavic": {
-   "grade": null,
-   "average": null,
+   "grade": 4,
+   "average": 83.3,
    "judged_count": 3,
-   "no_grade_reason": "Sva tri obećanja izrečena su u jednoj rečenici, pa se za ocjenu broje kao jedno.",
+   "no_grade_reason": null,
    "note": null,
    "promises": [
     {

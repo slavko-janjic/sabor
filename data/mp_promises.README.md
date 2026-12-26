@@ -1,6 +1,6 @@
 # mp_promises.json
-- Pho saw the write-up and said to go ahead (26 Dec 2026). Pho checks the finished pages before they go live.
-- 10 graded. Željko Glavić is listed without a grade: three promises in one sentence are counted as one.
+- Pho saw the write-up and approved publishing (26 Dec 2026).
+- 11 graded. Different things promised in one sentence count separately, for everyone (Pho, 26 Dec 2026). A promise to table several amendments is one promise.
 - `by_mp` lists only MPs with a promise. For the others show `rules.no_promise_text`.
 - `outcome` "open" means not judged. Never show it as broken. Labels and meanings are in `outcomes`.
 - Promise texts are short Croatian summaries, not quotes.
