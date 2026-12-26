@@ -472,6 +472,20 @@
   .cost-notes li + li { margin-top: 4px; }
   .cost-total { background: var(--gray-1); padding-top: 18px; padding-bottom: 18px; flex-wrap: wrap; }
   .cost-total .cost-value { font-family: var(--font-display); font-size: calc(clamp(1.375rem, 4vw, 1.875rem) * var(--font-scale)); letter-spacing: -0.01em; }
+  .promise-list { list-style: none; border: 1px solid var(--gray-2); }
+  .promise { padding: 16px; border-bottom: 1px solid var(--gray-2); }
+  .promise:last-child { border-bottom: none; }
+  .promise-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 16px; }
+  .promise-title { flex: 1 1 260px; font-size: calc(0.9375rem * var(--font-scale)); font-weight: 600; line-height: 1.4; }
+  .promise-text { font-size: calc(0.875rem * var(--font-scale)); line-height: 1.5; margin-top: 8px; max-width: 80ch; }
+  .promise-note { font-size: calc(0.75rem * var(--font-scale)); color: var(--gray-4); margin-top: 4px; }
+  .promise .vote-row-who { margin-top: 8px; }
+  .grade { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 18px 16px; background: var(--gray-1); border: 1px solid var(--gray-2); }
+  .grade-num { font-family: var(--font-display); font-size: calc(3rem * var(--font-scale)); font-weight: 700; line-height: 1; }
+  .grade-word { font-size: calc(1.0625rem * var(--font-scale)); font-weight: 600; }
+  .grade-scale { margin: 10px 0 14px; border-collapse: collapse; font-size: calc(0.8125rem * var(--font-scale)); line-height: 1.45; }
+  .grade-scale th, .grade-scale td { text-align: left; vertical-align: top; padding: 6px 14px 6px 0; border-bottom: 1px solid var(--gray-2); }
+  .grade-scale td:nth-child(2) { font-family: var(--font-mono); text-align: right; }
   .cost-group { font-family: var(--font-mono); font-size: calc(0.6875rem * var(--font-scale)); font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--gray-4); padding: 14px 16px 0; }
   /* Searchable vote lists on club pages and profiles */
   .record-controls { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-flow: column; grid-auto-columns: auto; gap: 10px; margin-bottom: 8px; }
@@ -1909,6 +1923,7 @@ function buildMpProfile(slug) {
     life?.since_first_day.total_min != null
       ? [`Trošak od ${life.since_first_day.counted_from.slice(0, 4)}. (procjena)`, range(life.since_first_day.total_min, life.since_first_day.total_max), 'mp-card-range']
       : ['Trošak 2025.', cost?.y2025?.total_min != null ? range(cost.y2025.total_min, cost.y2025.total_max) : '—', 'mp-card-range'],
+    ...(promisesOf(slug)?.grade ? [['Ocjena obećanja', `${promisesOf(slug).grade} od 5 (privremena)`, 'mp-card-range']] : []),
     ...(cost?.monthly_now ? [['Bruto plaća mjesečno', range(cost.monthly_now.gross_min, cost.monthly_now.gross_max), 'mp-card-range']] : []),
   ];
   const dashboard = statCards(cards);
@@ -1952,8 +1967,10 @@ function buildMpProfile(slug) {
       <h3 class="section-label">Položaj u Saboru</h3>
       <div class="hemicycle-wrap">${buildMpSeating(slug)}</div>
     </div>`;
+  const promises = buildPromises(slug, r.active);
   const tabs = [
     ['', 'Pregled', overview],
+    ...(promises ? [['obecanja', 'Obećanja', promises]] : []),
     ['glasanja', 'Glasanja', recordShell('Sva glasanja')],
     ...(cost || life ? [['trosak', 'Trošak', buildLifetime(life) + buildCost(slug, cost) + buildAfterOffice(life)]] : []),
     ...(aboutSection ? [['osoba', aboutTitle, aboutSection]] : []),
@@ -1976,6 +1993,80 @@ function buildMpProfile(slug) {
     ${subnav(tabs, tab)}
     ${tab[2]}
   `;
+}
+
+// ── Promises: an MP's own, with a grade where there is enough evidence, then the party's
+// next to how the MP voted. Method and limits: data/mp_promises.README.md
+
+const FINDING = {   // label, points, badge colour, meaning
+  kept:     ['Ispunjeno', 100, 'prihvaceno', 'Ostvareno je, a zastupnik je glasao za to ili tome pridonio.'],
+  on_track: ['Na dobrom putu', 75, 'nepoznato', 'Mjerljiv napredak brži je od proteka mandata.'],
+  blocked:  ['Pokušano, ali blokirano', 75, 'nepoznato', 'Oporbeni zastupnik podržao je zakon, amandman ili prijedlog koji je odbijen ili o kojem se nije raspravljalo.'],
+  partly:   ['Djelomično', 50, 'nepoznato', 'Dio je ostvaren ili se zastupnik za to zalagao bez punog rezultata.'],
+  behind:   ['Kasni', 25, 'nepoznato', 'Malo napretka ili slabo zalaganje.'],
+  broken:   ['Nije ispunjeno', 0, 'odbijeno', 'Prekršeno je ili nakon potpune pretrage nije pronađen nikakav trag.'],
+  open:     ['Nije ocijenjeno', null, 'nepoznato', 'Prerano je, nejasno ili nema dovoljno dokaza. Ne ulazi u prosjek.'],
+};
+const GRADE_WORD = ['', 'Nedovoljan', 'Dovoljan', 'Dobar', 'Vrlo dobar', 'Odličan'];
+const evidenceLinks = urls => urls?.length ? `<p class="cost-sources">${urls.map((u, i) => sourceLink(u, urls.length > 1 ? `dokaz ${i + 1}` : 'dokaz')).join(' ')}</p>` : '';
+
+function buildPromises(slug, active) {
+  const all = profile.promises;
+  if (!all) return '';
+  const own = promisesOf(slug);
+  const party = all.party.filter(p => p.mps[slug]).sort((a, b) => (a.fit === 'full' ? 0 : 1) - (b.fit === 'full' ? 0 : 1));
+  if (!active && !own && !party.length) return '';      // promises were collected for current MPs
+  const list = own?.promises ?? [], judged = list.filter(p => p.score != null).length;
+  const total = computeScorecard().filter(r => r.active).length;
+  const few = `Ocjenu ima samo ${all.graded_count} od ${total} zastupnika. Za ostale nisu pronađena barem tri obećanja koja se mogu provjeriti, pa ocjena ne bi bila poštena.`;
+  const grade = own?.grade
+    ? `<div class="grade"><div class="grade-num">${own.grade}</div><div><div class="grade-word">${GRADE_WORD[own.grade]}, privremena ocjena</div><div class="cost-note">Prosjek ${own.average.toLocaleString('hr-HR', { maximumFractionDigits: 0 })} od 100 · ocijenjenih obećanja: ${judged}</div></div></div>`
+    : `<div class="grade"><div><div class="grade-word">Bez ocjene</div><div class="cost-note">${esc(own?.no_grade_reason || (list.length ? 'Manje od tri obećanja moglo se ocijeniti.' : 'Nije pronađeno nijedno obećanje koje se može provjeriti.'))}</div></div></div>`;
+  const item = p => {
+    const f = FINDING[p.outcome];
+    const meta = [p.date && fmt(p.date), p.after_vote && 'nakon izbora', p.said_for_party && 'u ime stranke'].filter(Boolean).join(' · ');
+    return `<li class="promise">
+        <div class="promise-head"><h4 class="promise-title">${esc(p.text)}</h4><span class="badge badge-${f[2]}">${f[0]}${p.score != null ? ` · ${p.score}` : ''}</span></div>
+        <div class="promise-note">${meta}${p.source ? `${meta ? ' · ' : ''}${sourceLink(p.source, 'gdje je obećano')}` : ''}</div>
+        ${p.what_happened ? `<p class="promise-text"><strong>Što je bilo:</strong> ${esc(p.what_happened)}</p>` : ''}
+        ${evidenceLinks(p.evidence)}
+      </li>`;
+  };
+  const partyItem = p => {
+    const st = p.mps[slug], key = { backed: p.in_line_vote, opposed: p.in_line_vote === 'za' ? 'protiv' : 'za', abstained: 'suzdrzani', absent: 'odsutni' }[st];
+    const raw = { za: 'for', protiv: 'against', suzdrzani: 'abstain', odsutni: 'absent' }[key];
+    // A vote on a law that only touches the promise doesn't show whether it was kept.
+    const verdict = p.fit !== 'full' ? '' : st === 'backed' ? ' · u skladu s obećanjem' : st === 'opposed' ? ' · suprotno obećanju' : '';
+    const v = votes.find(x => x.vote_id === (aliases[p.vote_id] ?? p.vote_id));
+    return `<li class="promise">
+        <h4 class="promise-title">${esc(p.text)}</h4>
+        <div class="promise-note">${esc(p.party)}, izbori 2024. · ${sourceLink(p.source, 'program')}</div>
+        <p class="promise-text"><strong>Glasanje ${fmt(p.vote_date)}:</strong> ${v ? `<a href="#/glasanje/${esc(v.vote_id)}">${esc(p.what_the_vote_did)}</a>` : esc(p.what_the_vote_did)}${p.fit === 'full' ? '' : '. Samo se djelomično tiče obećanja, pa ne pokazuje je li ispunjeno.'}</p>
+        ${whoLine(`<strong>${mpVoteLabel({ mp_slug: slug, vote: raw })}</strong>${verdict}`, key)}
+        ${evidenceLinks(p.evidence)}
+      </li>`;
+  };
+  return `
+    <div class="section">
+      <h3 class="section-label">Osobna obećanja</h3>
+      ${grade}
+      <p class="mp-subnote" style="margin-bottom:14px">${few}</p>
+      ${list.length ? `<ul class="promise-list">${list.map(item).join('')}</ul>`
+        : '<p class="mp-subnote">To ne znači da obećanja nije bilo, nego da nisu pronađena u pregledanim izvorima.</p>'}
+    </div>
+    <div class="section">
+      <h3 class="section-label">Obećanja stranke i glasovi</h3>
+      ${party.length ? `<p class="mp-subnote" style="margin-bottom:14px">Ne ulaze u ocjenu. Glasalo se o cijelim zakonima, pa je razlog za glas mogao biti i neki drugi dio zakona.</p>
+      <ul class="promise-list">${party.map(partyItem).join('')}</ul>`
+        : '<p class="mp-subnote">Obećanja stranaka uspoređena su s glasovima samo za klubove HDZ-a, SDP-a, Možemo!, Mosta i Domovinskog pokreta.</p>'}
+    </div>
+    <div class="section">
+      <h3 class="section-label">Kako se ocjenjuje</h3>
+      <p class="promise-text">Računa se samo ono što je zastupnik sam rekao ili potpisao i što se može provjeriti. Prosjek bodova daje školsku ocjenu: 90 i više je 5, od 70 je 4, od 50 je 3, od 30 je 2, a manje je 1. Ocjene su privremene do kraja mandata 2028.</p>
+      <table class="grade-scale"><thead><tr><th scope="col">Nalaz</th><th scope="col">Bodovi</th><th scope="col">Značenje</th></tr></thead>
+        <tbody>${Object.values(FINDING).map(f => `<tr><th scope="row">${f[0]}</th><td>${f[1] ?? '—'}</td><td>${f[3]}</td></tr>`).join('')}</tbody></table>
+      <p class="mp-subnote">Rezultat nije uvijek zasluga ni krivnja jedne osobe. Oporbeni zastupnik čiji su svi pokušaji blokirani ne može dobiti više od 75 bodova.</p>
+    </div>`;
 }
 
 const eur = n => n.toLocaleString('hr-HR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
@@ -2179,11 +2270,13 @@ async function loadData() {
 // A profile still opens when one of these fails; it just leaves that part out.
 const costOf = slug => profile.costByPid?.get(pid(slug));   // the cost file may use an older spelling of a slug
 const lifetimeOf = slug => profile.lifetimeByPid?.get(pid(slug));
+const promisesOf = slug => profile.promisesByPid?.get(pid(slug));
 async function loadProfileData() {
-  const [info, cost, expenses, lifetime] = await Promise.all(['mp_info', 'mp_cost', 'expenses_2025', 'mp_lifetime'].map(f => getJson(`data/${f}.json`).catch(e => { console.error(e); return null; })));
+  const [info, cost, expenses, lifetime, promises] = await Promise.all(['mp_info', 'mp_cost', 'expenses_2025', 'mp_lifetime', 'mp_promises'].map(f => getJson(`data/${f}.json`).catch(e => { console.error(e); return null; })));
   const costByPid = new Map(Object.entries(cost?.by_mp ?? {}).map(([slug, c]) => [pid(slug), c]));
   const lifetimeByPid = new Map(Object.entries(lifetime?.by_mp ?? {}).map(([slug, c]) => [pid(slug), c]));
-  Object.assign(profile, { info, cost, costByPid, expenses, lifetime, lifetimeByPid, ready: true });
+  const promisesByPid = new Map(Object.entries(promises?.by_mp ?? {}).map(([slug, p]) => [pid(slug), p]));
+  Object.assign(profile, { info, cost, costByPid, expenses, lifetime, lifetimeByPid, promises, promisesByPid, ready: true });
 }
 
 render();   // show the right (empty) view while the data loads
