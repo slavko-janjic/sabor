@@ -1,0 +1,1140 @@
+{
+ "checked": "2026-12-26",
+ "source": {
+  "url": "https://trezor.hr/",
+  "label": "Trezor"
+ },
+ "register": {
+  "url": "https://www.sukobinteresa.hr/",
+  "label": "Povjerenstvo za odlučivanje o sukobu interesa"
+ },
+ "people": {
+  "918": {
+   "page": "misel-jaksic-pkcrbvg4",
+   "filed": "2026-01-30",
+   "filed_as": "gradonačelnik Koprivnice",
+   "net_monthly": 4835.22,
+   "gross_monthly": 7236.28,
+   "other_annual": 381.82,
+   "savings": 6000,
+   "debt": 254000,
+   "debt_payment": 1735.44,
+   "property_total": 280000,
+   "property": [
+    {
+     "type": "Kuća s okućnicom",
+     "area": 509,
+     "value": 280000,
+     "joint": true,
+     "how": [
+      "prodaja druge imovine",
+      "kredit",
+      "kupnja od štednje"
+     ]
+    }
+   ],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "Alfa Romeo Giulietta",
+     "year": 2010,
+     "value": 5000
+    },
+    {
+     "type": "Automobil",
+     "name": "Peugeot 408",
+     "year": 2024,
+     "value": 30000
+    }
+   ]
+  },
+  "919": {
+   "page": "sabina-glasovac-pn0lf964",
+   "filed": "2026-01-29",
+   "net_monthly": 4744.64,
+   "gross_monthly": 7303.9,
+   "other_annual": 331.82,
+   "savings": 110000,
+   "debt": 0,
+   "debt_payment": 58.38,
+   "property_total": 0,
+   "property": [],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "Opel Insignia",
+     "year": 2016,
+     "value": 12000
+    }
+   ]
+  },
+  "938": {
+   "page": "gordan-jandrokovic-pkefp0ar",
+   "filed": "2026-01-30",
+   "net_monthly": 5525.67,
+   "gross_monthly": 8822.14,
+   "other_annual": 199.1,
+   "savings": 185000,
+   "debt": 18000,
+   "debt_payment": 379.43,
+   "property_total": 465200,
+   "property": [
+    {
+     "type": "Stan",
+     "area": 149.8,
+     "value": 449400,
+     "joint": true,
+     "how": [
+      "kupnja od plaće",
+      "prodaja druge imovine",
+      "kredit"
+     ]
+    },
+    {
+     "type": "Garaža",
+     "area": 15.8,
+     "value": 15800,
+     "joint": true,
+     "how": [
+      "kupnja od plaće",
+      "prodaja druge imovine",
+      "kredit"
+     ]
+    }
+   ],
+   "movables": []
+  },
+  "984": {
+   "page": "zeljko-reiner-pkh02b6p",
+   "filed": "2026-01-28",
+   "net_monthly": 5678.2,
+   "gross_monthly": 8115.45,
+   "other_annual": 2256.1,
+   "savings": 0,
+   "debt": 0,
+   "debt_payment": 0,
+   "property_total": 578843.34,
+   "property": [
+    {
+     "type": "Kuća s okućnicom",
+     "area": 766,
+     "value": 252173.34,
+     "joint": true,
+     "how": [
+      "kupnja od plaće",
+      "kupnja od drugih prihoda"
+     ]
+    },
+    {
+     "type": "Stan",
+     "area": 109,
+     "value": 286670,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Poljoprivredno zemljište i šume",
+     "count": 1,
+     "area": 35000,
+     "value": 40000,
+     "how": [
+      "nasljedstvo"
+     ]
+    }
+   ],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "KIA Sportage",
+     "year": 2012,
+     "value": 9000
+    },
+    {
+     "type": "Automobil",
+     "name": "SsangYong Rexton",
+     "year": 2024,
+     "value": 45000
+    },
+    {
+     "type": "Umjetnine",
+     "name": "slike i kipovi",
+     "value": 13272.28
+    }
+   ]
+  },
+  "1373": {
+   "page": "armin-hodzic-pkwryo7b",
+   "filed": "2026-01-10",
+   "net_monthly": 3902.55,
+   "gross_monthly": 6111.3,
+   "other_annual": 434.66,
+   "savings": 0,
+   "debt": 53476.68,
+   "debt_payment": 1186.15,
+   "property_total": 0,
+   "property": [],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "Peugeot 308",
+     "year": 2017,
+     "value": 9000
+    }
+   ]
+  },
+  "milanovic": {
+   "page": "zoran-milanovic-plzbe8bs",
+   "filed": "2026-01-30",
+   "net_monthly": 6470.85,
+   "gross_monthly": 10262.23,
+   "other_annual": 0,
+   "savings": 260000,
+   "debt": 92905.97,
+   "debt_payment": 597.25,
+   "property_total": 312538.31,
+   "property": [
+    {
+     "type": "Stan",
+     "area": 127,
+     "value": 252836.95,
+     "joint": true,
+     "how": [
+      "kredit"
+     ]
+    },
+    {
+     "type": "Stan",
+     "area": 77.56,
+     "value": 26533.94,
+     "share": 16.66,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Garaža",
+     "area": 14.25,
+     "value": 2211.16,
+     "share": 16.66,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Vikendica",
+     "area": 92,
+     "value": 13266.97,
+     "share": 16.66,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Vikendica",
+     "area": 91,
+     "value": 13266.97,
+     "share": 16.66,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Poljoprivredno zemljište i šume",
+     "count": 2,
+     "area": 90,
+     "value": 4422.32,
+     "how": [
+      "nasljedstvo"
+     ],
+     "shares": true
+    }
+   ],
+   "movables": []
+  },
+  "plenkovic": {
+   "page": "andrej-plenkovic-pl7iuo6i",
+   "filed": "2026-01-29",
+   "net_monthly": 5738.45,
+   "gross_monthly": 8598.78,
+   "other_annual": 0,
+   "savings": 257205.96,
+   "debt": 0,
+   "debt_payment": 0,
+   "property_total": 605025,
+   "property": [
+    {
+     "type": "Stan",
+     "area": 191.53,
+     "value": 600000,
+     "how": [
+      "kupnja od plaće",
+      "prodaja druge imovine"
+     ]
+    },
+    {
+     "type": "Druge nekretnine",
+     "count": 2,
+     "area": 30.63,
+     "value": 5025,
+     "how": [
+      "kupnja od plaće",
+      "prodaja druge imovine",
+      "nasljedstvo"
+     ],
+     "shares": true
+    }
+   ],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "VW Passat",
+     "year": 2011,
+     "value": 10000
+    }
+   ]
+  },
+  "medved": {
+   "page": "tomo-medved-pkm3tvx5",
+   "filed": "2026-01-29",
+   "net_monthly": 5711,
+   "gross_monthly": null,
+   "other_annual": 2034.99,
+   "savings": 0,
+   "debt": 33900,
+   "debt_payment": 350.01,
+   "property_total": 230574.34,
+   "property": [
+    {
+     "type": "Stan",
+     "area": 86.21,
+     "value": 215654.31,
+     "how": [
+      "kupnja od drugih prihoda"
+     ]
+    },
+    {
+     "type": "Poljoprivredno zemljište i šume",
+     "count": 13,
+     "area": 79735,
+     "value": 14146.22,
+     "how": [
+      "nasljedstvo"
+     ],
+     "shares": true
+    },
+    {
+     "type": "Druge nekretnine",
+     "count": 2,
+     "area": 16397,
+     "value": 773.81,
+     "how": [
+      "nasljedstvo"
+     ],
+     "shares": true
+    }
+   ],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "VW Passat",
+     "year": 2003,
+     "value": 1800
+    },
+    {
+     "type": "Automobil",
+     "name": "VW Passat",
+     "year": 2015,
+     "value": 12000
+    }
+   ]
+  },
+  "bozinovic": {
+   "page": "davor-bozinovic-pkqj8n0l",
+   "filed": "2026-01-30",
+   "net_monthly": 5186.78,
+   "gross_monthly": 8047.81,
+   "other_annual": 597.29,
+   "savings": 43876.01,
+   "debt": 0,
+   "debt_payment": 0,
+   "property_total": 364535,
+   "property": [
+    {
+     "type": "Stan",
+     "area": 132.35,
+     "value": 330875,
+     "how": [
+      "kredit"
+     ]
+    },
+    {
+     "type": "Građevinsko zemljište",
+     "count": 1,
+     "area": 209,
+     "value": 1320,
+     "how": [
+      "nasljedstvo"
+     ],
+     "shares": true
+    },
+    {
+     "type": "Poljoprivredno zemljište i šume",
+     "count": 2,
+     "area": 17153,
+     "value": 19140,
+     "how": [
+      "nasljedstvo"
+     ],
+     "shares": true
+    },
+    {
+     "type": "Druge nekretnine",
+     "count": 1,
+     "area": 11.25,
+     "value": 13200,
+     "how": [
+      "kredit"
+     ]
+    }
+   ],
+   "movables": []
+  },
+  "butkovic": {
+   "page": "oleg-butkovic-pmbsq7ud",
+   "filed": "2026-02-06",
+   "net_monthly": 5025.06,
+   "gross_monthly": null,
+   "other_annual": 0,
+   "savings": 0,
+   "debt": 240825.98,
+   "debt_payment": 1576.94,
+   "property_total": 900023.9,
+   "property": [
+    {
+     "type": "Stan",
+     "area": 116.69,
+     "value": 300000,
+     "how": [
+      "kredit"
+     ]
+    },
+    {
+     "type": "Kuća s okućnicom",
+     "area": 1011,
+     "value": 600000,
+     "how": [
+      "ugovor o doživotnom uzdržavanju"
+     ]
+    },
+    {
+     "type": "Poljoprivredno zemljište i šume",
+     "count": 2,
+     "area": 10149,
+     "value": 23.9,
+     "how": [
+      "ugovor o doživotnom uzdržavanju"
+     ],
+     "shares": true
+    }
+   ],
+   "movables": [
+    {
+     "type": "Motocikl",
+     "name": "Piaggio NRG Power 50",
+     "year": 2017,
+     "value": 1400
+    }
+   ]
+  },
+  "anusic": {
+   "page": "ivan-anusic-pmg3tluv",
+   "filed": "2026-01-25",
+   "net_monthly": 5349.12,
+   "gross_monthly": 7168.64,
+   "other_annual": 0,
+   "savings": 20000,
+   "debt": 39816.84,
+   "debt_payment": 331.81,
+   "property_total": 0,
+   "property": [],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "BMW 635",
+     "year": 1987,
+     "value": 15926.73
+    }
+   ]
+  },
+  "bacic": {
+   "page": "branko-bacic-pmxrd16z",
+   "filed": "2026-01-26",
+   "net_monthly": 5047.88,
+   "gross_monthly": 8115.45,
+   "other_annual": 0,
+   "savings": 76868.46,
+   "debt": 0,
+   "debt_payment": 0,
+   "property_total": 494240.47,
+   "property": [
+    {
+     "type": "Kuća s okućnicom",
+     "area": 183,
+     "value": 98214.88,
+     "how": [
+      "darovanje",
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Vikendica",
+     "area": 511,
+     "value": 192448.07,
+     "how": [
+      "kupnja od plaće",
+      "kredit"
+     ]
+    },
+    {
+     "type": "Stan",
+     "area": 66,
+     "value": 129404.74,
+     "how": [
+      "prodaja druge imovine",
+      "kredit"
+     ]
+    },
+    {
+     "type": "Kuća",
+     "area": 245,
+     "value": 1893.79,
+     "share": 4.17,
+     "how": [
+      "darovanje",
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Građevinsko zemljište",
+     "count": 4,
+     "area": 1738,
+     "value": 56147.39,
+     "how": [
+      "darovanje",
+      "nasljedstvo"
+     ],
+     "shares": true
+    },
+    {
+     "type": "Poljoprivredno zemljište i šume",
+     "count": 20,
+     "area": 243965,
+     "value": 16131.6,
+     "how": [
+      "darovanje",
+      "nasljedstvo"
+     ],
+     "shares": true
+    }
+   ],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "VW Polo",
+     "year": 2008,
+     "value": 4645.3
+    }
+   ]
+  },
+  "coric": {
+   "page": "tomislav-coric-pk6pzpf5",
+   "filed": "2026-03-06",
+   "filed_as": "viceguverner HNB-a, pri odlasku s te dužnosti",
+   "net_monthly": 7433.7,
+   "gross_monthly": 12210.89,
+   "other_annual": 19968.53,
+   "savings": 70000,
+   "debt": 319050,
+   "debt_payment": 2138.35,
+   "property_total": 280000,
+   "property": [
+    {
+     "type": "Stan",
+     "area": 80.44,
+     "value": 280000,
+     "how": [
+      "kupnja od plaće",
+      "pozajmica",
+      "kredit"
+     ]
+    }
+   ],
+   "movables": [
+    {
+     "type": "Brod",
+     "name": "pasara s kabinom",
+     "year": 1976,
+     "value": 35000
+    }
+   ]
+  },
+  "grlic-radman": {
+   "page": "gordan-grlic-radman-pmn33nie",
+   "filed": "2026-01-28",
+   "net_monthly": 4672.36,
+   "gross_monthly": 7297.06,
+   "other_annual": 724262.55,
+   "savings": 1400000,
+   "debt": 0,
+   "debt_payment": 0,
+   "property_total": 1745000,
+   "property": [
+    {
+     "type": "Vikendica",
+     "area": 12375,
+     "value": 95000,
+     "how": [
+      "darovanje"
+     ]
+    },
+    {
+     "type": "Kuća s okućnicom",
+     "area": 607,
+     "value": 360000,
+     "how": [
+      "darovanje",
+      "kupnja od kapitala"
+     ]
+    },
+    {
+     "type": "Kuća s okućnicom",
+     "area": 1151,
+     "value": 1200000,
+     "how": [
+      "darovanje",
+      "kupnja od štednje"
+     ]
+    },
+    {
+     "type": "Građevinsko zemljište",
+     "count": 1,
+     "area": 1116,
+     "value": 60000,
+     "how": [
+      "darovanje",
+      "kupnja od kapitala"
+     ],
+     "shares": true
+    },
+    {
+     "type": "Poljoprivredno zemljište i šume",
+     "count": 1,
+     "area": 483,
+     "value": 30000,
+     "how": [
+      "darovanje",
+      "kupnja od kapitala"
+     ],
+     "shares": true
+    }
+   ],
+   "movables": [
+    {
+     "type": "Sat",
+     "name": "IWC",
+     "value": 3000
+    }
+   ]
+  },
+  "susnjar": {
+   "page": "ante-susnjar-pn27txju",
+   "filed": "2026-02-02",
+   "net_monthly": 4524.55,
+   "gross_monthly": 7721.82,
+   "other_annual": 2110,
+   "savings": 443900,
+   "debt": 0,
+   "debt_payment": 0,
+   "property_total": 888160.85,
+   "property": [
+    {
+     "type": "Kuća s okućnicom",
+     "area": 500,
+     "value": 99990,
+     "share": 33.33,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Kuća s okućnicom",
+     "area": 3179,
+     "value": 30000,
+     "how": [
+      "kupnja od štednje"
+     ]
+    },
+    {
+     "type": "Kuća s okućnicom",
+     "area": 655,
+     "value": 6250,
+     "share": 12.5,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Kuća s okućnicom",
+     "area": 61517,
+     "value": 75000,
+     "share": 25,
+     "how": [
+      "kupnja od štednje"
+     ]
+    },
+    {
+     "type": "Kuća s okućnicom",
+     "area": 41813,
+     "value": 1588,
+     "share": 3.97,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Kuća s okućnicom",
+     "area": 8290,
+     "value": 333,
+     "share": 3.33,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Stan",
+     "area": 146.85,
+     "value": 400000,
+     "how": [
+      "pozajmica"
+     ]
+    },
+    {
+     "type": "Kuća s okućnicom",
+     "area": 857.6,
+     "value": 150000,
+     "how": [
+      "darovanje"
+     ]
+    },
+    {
+     "type": "Poljoprivredno zemljište i šume",
+     "count": 13,
+     "area": 64314,
+     "value": 124999.85,
+     "how": [
+      "darovanje",
+      "nasljedstvo",
+      "kupnja od štednje",
+      "kupnja od plaće"
+     ],
+     "shares": true
+    }
+   ],
+   "movables": []
+  },
+  "vuckovic": {
+   "page": "marija-vuckovic-pmm46ped",
+   "filed": "2026-01-30",
+   "net_monthly": 4698.82,
+   "gross_monthly": 6901.81,
+   "other_annual": 0,
+   "savings": 0,
+   "debt": 88000,
+   "debt_payment": 854.32,
+   "property_total": 0,
+   "property": [],
+   "movables": []
+  },
+  "habijan": {
+   "page": "damir-habijan-plzc2zcb",
+   "filed": "2026-01-30",
+   "net_monthly": 4306.65,
+   "gross_monthly": 6614.95,
+   "other_annual": 0,
+   "savings": 0,
+   "debt": 102745.77,
+   "debt_payment": 1055.87,
+   "property_total": 130000,
+   "property": [
+    {
+     "type": "Stan",
+     "area": 46.12,
+     "value": 130000,
+     "how": [
+      "kredit"
+     ]
+    }
+   ],
+   "movables": []
+  },
+  "fuchs": {
+   "page": "radovan-fuchs-pmkqe7au",
+   "filed": "2026-01-30",
+   "net_monthly": 4609.23,
+   "gross_monthly": 7297.06,
+   "other_annual": 0,
+   "savings": 72200,
+   "debt": 0,
+   "debt_payment": 0,
+   "property_total": 650424.15,
+   "property": [
+    {
+     "type": "Kuća s okućnicom",
+     "area": 357,
+     "value": 291990.18,
+     "share": 40,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Stan",
+     "area": 46,
+     "value": 25549.14,
+     "share": 50,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Stan",
+     "area": 42,
+     "value": 23359.22,
+     "share": 50,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Stan",
+     "area": 80,
+     "value": 43798.53,
+     "share": 50,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Građevinsko zemljište",
+     "count": 6,
+     "area": 959,
+     "value": 183104.39,
+     "how": [
+      "nasljedstvo"
+     ],
+     "shares": true
+    },
+    {
+     "type": "Poljoprivredno zemljište i šume",
+     "count": 5,
+     "area": 8146,
+     "value": 82622.69,
+     "how": [
+      "kupnja od plaće",
+      "darovanje",
+      "drugi način"
+     ],
+     "shares": true
+    }
+   ],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "Land Rover Defender",
+     "year": 2005,
+     "value": 1250
+    },
+    {
+     "type": "Umjetnine",
+     "name": "zbirka umjetnina",
+     "value": 152631.23
+    },
+    {
+     "type": "Lovačko oružje",
+     "name": "Chapuis",
+     "value": 4645.3
+    },
+    {
+     "type": "Lovačko oružje",
+     "name": "Fratelli Poli",
+     "value": 5308.91
+    },
+    {
+     "type": "Sat",
+     "name": "Chopard",
+     "value": 9290.6
+    }
+   ]
+  },
+  "sipic": {
+   "page": "ivan-sipic-plhf9lmc",
+   "filed": "2026-01-29",
+   "net_monthly": 4829.2,
+   "gross_monthly": 6810.59,
+   "other_annual": 125.81,
+   "savings": 4000,
+   "debt": 67287.97,
+   "debt_payment": 596.4,
+   "property_total": 217000,
+   "property": [
+    {
+     "type": "Kuća s okućnicom",
+     "area": 483,
+     "value": 217000,
+     "how": [
+      "darovanje"
+     ]
+    }
+   ],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "VW Passat",
+     "year": 2017,
+     "value": 14000
+    }
+   ]
+  },
+  "obuljen-korzinek": {
+   "page": "nina-obuljen-korzinek-pkpqixg2",
+   "filed": "2026-01-30",
+   "net_monthly": 4426.98,
+   "gross_monthly": 6962.62,
+   "other_annual": 0,
+   "savings": 295000,
+   "debt": 0,
+   "debt_payment": 0,
+   "property_total": 170000,
+   "property": [
+    {
+     "type": "Stan",
+     "area": 62.21,
+     "value": 170000,
+     "how": [
+      "darovanje"
+     ]
+    }
+   ],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "Škoda Kodiaq",
+     "year": 2023,
+     "value": 32000
+    },
+    {
+     "type": "Umjetnine",
+     "name": "slike, skulpture i glazbeni instrumenti",
+     "value": 120000
+    }
+   ]
+  },
+  "glavina": {
+   "page": "tonci-glavina-pjzlixgt",
+   "filed": "2026-01-28",
+   "net_monthly": 4386.55,
+   "gross_monthly": 6628.17,
+   "other_annual": 56685.83,
+   "savings": 0,
+   "debt": 250844.56,
+   "debt_payment": 1394.16,
+   "property_total": 628732,
+   "property": [
+    {
+     "type": "Kuća s okućnicom",
+     "area": 731,
+     "value": 598732,
+     "how": [
+      "darovanje",
+      "kupnja od plaće",
+      "kupnja od kapitala",
+      "nasljedstvo",
+      "pozajmica",
+      "prodaja druge imovine",
+      "kredit",
+      "kupnja od štednje"
+     ]
+    },
+    {
+     "type": "Poljoprivredno zemljište i šume",
+     "count": 1,
+     "area": 1370,
+     "value": 30000,
+     "how": [
+      "kupnja od plaće"
+     ]
+    }
+   ],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "Toyota Highlander",
+     "year": 2003,
+     "value": 6000
+    },
+    {
+     "type": "Čamac",
+     "name": "Maestral 5.70",
+     "year": 1999,
+     "value": 12000
+    },
+    {
+     "type": "Automobil",
+     "name": "Škoda Superb",
+     "year": 2009,
+     "value": 5500
+    }
+   ]
+  },
+  "mikus-zigman": {
+   "page": "natasa-mikus-zigman-plx2g90l",
+   "filed": "2026-01-29",
+   "net_monthly": 4527.75,
+   "gross_monthly": 7145.06,
+   "other_annual": 124.65,
+   "savings": 32203.7,
+   "debt": 208300.75,
+   "debt_payment": 1281.83,
+   "property_total": 542130,
+   "property": [
+    {
+     "type": "Kuća s okućnicom",
+     "area": 713,
+     "value": 250000,
+     "how": [
+      "darovanje",
+      "kupnja od plaće"
+     ]
+    },
+    {
+     "type": "Vikendica",
+     "area": 145,
+     "value": 75000,
+     "share": 50,
+     "how": [
+      "darovanje",
+      "kupnja od plaće"
+     ]
+    },
+    {
+     "type": "Stan",
+     "area": 85.56,
+     "value": 200000,
+     "how": [
+      "kredit",
+      "kupnja od štednje"
+     ]
+    },
+    {
+     "type": "Poljoprivredno zemljište i šume",
+     "count": 2,
+     "area": 1714,
+     "value": 17130,
+     "how": [
+      "darovanje",
+      "kupnja od plaće"
+     ]
+    }
+   ],
+   "movables": []
+  },
+  "ruzic": {
+   "page": "alen-ruzic-plosgetv",
+   "filed": "2026-03-19",
+   "filed_as": "ministar, pri stupanju na dužnost",
+   "net_monthly": 5025.15,
+   "gross_monthly": 7285.5,
+   "other_annual": 0,
+   "savings": 0,
+   "debt": 0,
+   "debt_payment": 0,
+   "property_total": 397875,
+   "property": [
+    {
+     "type": "Stan",
+     "area": 115.66,
+     "value": 190000,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Kuća s okućnicom",
+     "area": 4659,
+     "value": 7875,
+     "share": 17.5,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Kuća s okućnicom",
+     "area": 62,
+     "value": 175000,
+     "share": 50,
+     "how": [
+      "nasljedstvo"
+     ]
+    },
+    {
+     "type": "Poljoprivredno zemljište i šume",
+     "count": 1,
+     "area": 1310,
+     "value": 25000,
+     "how": [
+      "kredit"
+     ]
+    }
+   ],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "BMW 318d",
+     "year": 2020,
+     "value": 16000
+    }
+   ]
+  },
+  "hrstic": {
+   "page": "irena-hrstic-pleigjpl",
+   "filed": "2026-01-30",
+   "net_monthly": 4296.83,
+   "gross_monthly": 6187.68,
+   "other_annual": 300,
+   "savings": 27875.77,
+   "debt": 83939.8,
+   "debt_payment": 1480.9,
+   "property_total": 283164.11,
+   "property": [
+    {
+     "type": "Kuća s okućnicom",
+     "area": 315,
+     "value": 283164.11,
+     "share": 42.67,
+     "how": [
+      "nasljedstvo"
+     ]
+    }
+   ],
+   "movables": [
+    {
+     "type": "Automobil",
+     "name": "VW Tiguan",
+     "year": 2023,
+     "value": 27970.88
+    }
+   ]
+  }
+ }
+}

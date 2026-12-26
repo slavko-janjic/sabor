@@ -164,6 +164,7 @@ The weekly workflow runs all three. Hand-kept files:
 - `mp_lifetime.json`: cost since the first day and benefits after office, current MPs only; totals are estimates. Method and wording rules in `mp_lifetime.README.md`.
 - `mp_promises.json`: MPs' own promises with grades, and party promises next to each MP's vote. Rules in `mp_promises.README.md`; reader texts and scores come from the file.
 - `officials.json`: president, government and Sabor leaders for the "Vlada" page, loaded when it opens. Sources and what is left out: `officials.README.md`.
+- `assets.json`, `proceedings.json`: asset declarations, and court cases and ethics fines, for those officials and former ministers. Wording rules in `records.README.md`; read them before adding a name.
 
 A "za" vote is not always support: the Sabor often votes on a conclusion *not* to accept a proposal (`reversed: true`).
 

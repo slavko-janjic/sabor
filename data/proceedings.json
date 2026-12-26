@@ -1,0 +1,712 @@
+{
+ "checked": "2026-12-26",
+ "people": {
+  "938": [
+   {
+    "kind": "etika",
+    "date": "2015-06",
+    "title": "Prijenos upravljačkih prava na člana obitelji",
+    "stage": "Kazna 6.000 kn",
+    "text": "Povjerenstvo je tadašnjeg zastupnika kaznilo jer je upravljanje svojim udjelom u tvrtki prenio na člana obitelji, što zakon ne dopušta.",
+    "response": "Rekao je da je to formalni propust, da tvrtka nije poslovala i da je sve prijavio u karticama. Prijenos je prekinuo 2013.",
+    "sources": [
+     {
+      "url": "https://dnevnik.hr/vijesti/hrvatska/jandrokovic-i-popijac-kaznjeni-sa-6000-i-12-000-kuna---389820.html",
+      "label": "Dnevnik Nove TV, 18. 6. 2015."
+     }
+    ]
+   }
+  ],
+  "milanovic": [
+   {
+    "kind": "etika",
+    "date": "2025-09",
+    "title": "Pogreške u imovinskoj kartici",
+    "stage": "Kazna 530 €",
+    "text": "Povjerenstvo je utvrdilo da je u kartici iz veljače 2024. prihod supružnika prijavljen niže nego što pokazuju dokumenti, a jedan je prihod izostavljen.",
+    "response": "Ispravio je karticu nakon obavijesti Povjerenstva.",
+    "sources": [
+     {
+      "url": "https://www.tportal.hr/vijesti/clanak/povjerenstvo-kaznilo-plenkoviceve-ministre-i-milanovica-najveca-kazna-butkovicu-20250911",
+      "label": "tportal, 11. 9. 2025."
+     },
+     {
+      "url": "https://net.hr/danas/vijesti/butkovic-zbog-josipe-rimac-mora-platiti-paprenu-kaznu-kaznili-i-milanovica-7da7e085-8f08-11f0-aa13-9600040c8f8e",
+      "label": "Net.hr, 11. 9. 2025."
+     }
+    ]
+   },
+   {
+    "kind": "etika",
+    "date": "2017-03",
+    "title": "Istodobno zastupnik i direktor tvrtke",
+    "stage": "Opomena",
+    "text": "Povjerenstvo je opomenulo tadašnjeg zastupnika jer je 15 dana istodobno vodio privatnu tvrtku, što zakon ne dopušta. Opomena je najblaža mjera.",
+    "response": "Izjavu nismo pronašli.",
+    "sources": [
+     {
+      "url": "https://total-croatia-news.com/?p=33560",
+      "label": "Total Croatia News, 23. 3. 2017."
+     }
+    ]
+   }
+  ],
+  "plenkovic": [
+   {
+    "kind": "etika",
+    "date": "2021-06",
+    "title": "Put u Helsinki i imenovanje veleposlanika",
+    "stage": "Odluka poništena na sudu",
+    "text": "Povjerenstvo je 2018. zaključilo da je prekršio načela obnašanja dužnosti. Upravni sud u Zagrebu tu je odluku poništio, a Visoki upravni sud odbio je žalbu Povjerenstva. Odluka zato ne vrijedi.",
+    "response": "Osporio je odluku na sudu i uspio.",
+    "sources": [
+     {
+      "url": "https://www.telegram.hr/politika-kriminal/genijalno-hrvatsko-pravosude-ok-je-sto-je-plenkovic-presutio-kuma-veleposlanika-i-vodio-hdz-ovce-u-helsinki/",
+      "label": "Telegram, 21. 6. 2021."
+     }
+    ]
+   },
+   {
+    "kind": "etika",
+    "date": "2021-09",
+    "title": "Javne izjave o zakonu za Agrokor",
+    "stage": "Postupak obustavljen",
+    "text": "Povjerenstvo je obustavilo postupak jer su sudovi presudili da ne može odlučivati samo o načelima ponašanja dužnosnika. Povreda nije utvrđena.",
+    "response": "Izjavu nismo pronašli.",
+    "sources": [
+     {
+      "url": "https://www.novilist.hr/novosti/povjerenstvo-za-sukob-interesa-obustavilo-predmete-protiv-plenkovica-i-drugih-duznosnika/",
+      "label": "Novi list, 17. 9. 2021."
+     }
+    ]
+   }
+  ],
+  "medved": [
+   {
+    "kind": "etika",
+    "date": "2024-03",
+    "title": "Neprijavljene naslijeđene nekretnine",
+    "stage": "Kazna 600 €",
+    "text": "Povjerenstvo je utvrdilo da suvlasništvo 15 naslijeđenih nekretnina kod Slunja nije na vrijeme upisano u imovinsku karticu.",
+    "response": "Rekao je da je pogreška bila nenamjerna i da je mislio da ostavinski postupak još traje. Karticu je ispravio prije pokretanja postupka.",
+    "sources": [
+     {
+      "url": "https://www.telegram.hr/politika-kriminal/povjerenstvo-za-sukob-interesa-ipak-nece-kazniti-kontroverznog-milica-ministar-medved-mora-platiti-600-eura/",
+      "label": "Telegram, 8. 3. 2024."
+     }
+    ]
+   }
+  ],
+  "anusic": [
+   {
+    "kind": "etika",
+    "date": "2024-12",
+    "title": "Nepotpuna imovinska kartica",
+    "stage": "Kazna 1.000 €",
+    "text": "Povjerenstvo je utvrdilo da u kartici nisu prijavljene nekretnine koje je obitelj naslijedila.",
+    "response": "Rekao je da je do propusta došlo u vrijeme epidemije, kada je pristup ustanovama bio otežan.",
+    "sources": [
+     {
+      "url": "https://www.index.hr/vijesti/clanak/anusic-krivo-ispunio-imovinsku-karticu-povjerenstvo-ga-kaznilo-s-1000-eura/2621610.aspx",
+      "label": "Index, 5. 12. 2024."
+     },
+     {
+      "url": "https://www.nacional.hr/nepotpuna-imovinska-kartica-ministar-anusic-kaznjen-s-1000-eura-presutio-suprugine-oranice/",
+      "label": "Nacional"
+     }
+    ]
+   }
+  ],
+  "butkovic": [
+   {
+    "kind": "etika",
+    "date": "2025-09",
+    "title": "Posredovanje pri zapošljavanju",
+    "stage": "Kazna 3.000 €",
+    "text": "Povjerenstvo je zaključilo da je zlouporabio posebna prava dužnosnika kada je 2019. posredovao pri zapošljavanju u Institutu IGH. Postupak je pokrenut nakon objave Viber poruka.",
+    "response": "Rekao je da odluka ima nelogičnosti i najavio da će iskoristiti sve pravne lijekove. Ishod nismo pronašli.",
+    "sources": [
+     {
+      "url": "https://www.tportal.hr/vijesti/clanak/povjerenstvo-kaznilo-plenkoviceve-ministre-i-milanovica-najveca-kazna-butkovicu-20250911",
+      "label": "tportal, 11. 9. 2025."
+     },
+     {
+      "url": "https://www.nacional.hr/sukob-interesa-butkovic-reagirao-na-odluku-povjerenstva-ima-odredenih-nelogicnosti-i-nedosljednosti/",
+      "label": "Nacional, 11. 9. 2025."
+     }
+    ]
+   }
+  ],
+  "grlic-radman": [
+   {
+    "kind": "etika",
+    "date": "2023-12",
+    "title": "Neprijavljene dividende",
+    "stage": "Kazna 5.300 €",
+    "text": "Povjerenstvo ga je kaznilo jer u imovinske kartice nije upisao dividende iz tvrtke Agroproteinka i druge prihode.",
+    "response": "Rekao je da je to tehnički propust i njegova pogreška, da mu je žao i da će platiti kaznu.",
+    "sources": [
+     {
+      "url": "https://www.tportal.hr/vijesti/clanak/grlic-radman-kaznjen-jer-nije-prijavio-dividendu-otkriveno-mu-jos-neprijavljenih-primanja-foto-20231221",
+      "label": "tportal, 21. 12. 2023."
+     },
+     {
+      "url": "https://vlada.gov.hr/vijesti/grlic-radman-neazuriranje-imovinske-kartice-propust-je-zbog-kojeg-mi-je-zao/39005",
+      "label": "odgovor na vlada.gov.hr"
+     }
+    ]
+   }
+  ],
+  "obuljen-korzinek": [
+   {
+    "kind": "etika",
+    "date": "2025-09",
+    "title": "Pogreške u imovinskoj kartici",
+    "stage": "Kazna 530 €",
+    "text": "Povjerenstvo je utvrdilo da se kartica iz 2023. ne slaže sa zemljišnim knjigama: pogrešna površina stana, izostavljeno parkirno mjesto i spremišta te obveznice upisane kao štednja.",
+    "response": "Ispravila je karticu. Ranijih povreda nije imala.",
+    "sources": [
+     {
+      "url": "https://www.tportal.hr/vijesti/clanak/povjerenstvo-kaznilo-plenkoviceve-ministre-i-milanovica-najveca-kazna-butkovicu-20250911",
+      "label": "tportal, 11. 9. 2025."
+     },
+     {
+      "url": "https://net.hr/danas/vijesti/butkovic-zbog-josipe-rimac-mora-platiti-paprenu-kaznu-kaznili-i-milanovica-7da7e085-8f08-11f0-aa13-9600040c8f8e",
+      "label": "Net.hr, 11. 9. 2025."
+     }
+    ]
+   }
+  ]
+ },
+ "former": [
+  {
+   "slug": "zalac",
+   "name": "Gabrijela Žalac",
+   "g": "f",
+   "role": "Ministrica regionalnoga razvoja i fondova EU-a",
+   "left": "2019-07",
+   "how": "Razriješena",
+   "status": "Osuđena",
+   "cases": [
+    {
+     "kind": "kazneni",
+     "date": "2026-11",
+     "title": "Vjetroelektrane",
+     "stage": "Osuđena na godinu dana zatvora",
+     "text": "Optužnica ju je teretila da je pomagala da investitor u vjetroelektrane dobije kredit HBOR-a od 130 milijuna eura.",
+     "response": "Priznala je krivnju i nagodila se s tužiteljstvom.",
+     "sources": [
+      {
+       "url": "https://www.novilist.hr/novosti/crna-kronika/josipi-rimac-uvjetna-kazna-zbog-afere-vjetroelektrane-zalac-ide-u-zatvor-na-godinu-dana",
+       "label": "Novi list, 26. 11. 2026."
+      },
+      {
+       "url": "https://faktograf.hr/2026/11/27/cetiri-deset-cetrnaest-petnaest-trideset-ili-trideset-i-osam/",
+       "label": "Faktograf, 27. 11. 2026."
+      }
+     ]
+    },
+    {
+     "kind": "kazneni",
+     "date": "2025-09",
+     "title": "Privatni računi plaćeni novcem EU-a",
+     "stage": "Osuđena na sedam mjeseci zatvora",
+     "text": "Privatne račune u restoranima, 9.732 eura, plaćala je novcem iz fondova EU-a.",
+     "response": "Priznala je krivnju i vratila cijeli iznos.",
+     "sources": [
+      {
+       "url": "https://www.maxportal.hr/vijesti/gabrijela-zalac-priznala-krivnju-osudena-je-na-zatvor/",
+       "label": "Maxportal, 2. 9. 2025."
+      },
+      {
+       "url": "https://dnevnik.hr/vijesti/hrvatska/premijer-u-dnevniku-nove-tv-rekao-da-ce-odmah-dati-ostavku-ako-mu-se-nabroji-deset-ministara-s-problemima-sa-zakonom-evo-popisa---1016202.html",
+       "label": "Dnevnik Nove TV"
+      }
+     ]
+    },
+    {
+     "kind": "kazneni",
+     "date": "2025-06",
+     "title": "Softver",
+     "stage": "Osuđena na dvije godine zatvora",
+     "text": "Zlouporaba položaja i trgovanje utjecajem pri nabavi preplaćenog informatičkog sustava za ministarstvo 2017.",
+     "response": "Priznala je krivnju i platila 200.000 eura odštete.",
+     "sources": [
+      {
+       "url": "https://www.maxportal.hr/vijesti/gabrijela-zalac-priznala-krivnju-osudena-je-na-zatvor/",
+       "label": "Maxportal, 2. 9. 2025."
+      },
+      {
+       "url": "https://dnevnik.hr/vijesti/hrvatska/premijer-u-dnevniku-nove-tv-rekao-da-ce-odmah-dati-ostavku-ako-mu-se-nabroji-deset-ministara-s-problemima-sa-zakonom-evo-popisa---1016202.html",
+       "label": "Dnevnik Nove TV"
+      }
+     ]
+    },
+    {
+     "kind": "kazneni",
+     "date": "2025-05",
+     "title": "Državni ispit",
+     "stage": "Uvjetna kazna, godina dana zatvora",
+     "text": "Tražila je da se članu obitelji pomogne na državnom ispitu. Kazna se ne izvršava ako tri godine ne počini novo djelo.",
+     "response": "Priznala je krivnju.",
+     "sources": [
+      {
+       "url": "https://www.index.hr/vijesti/clanak/bivsa-ministrica-zalac-jos-sluzi-zatvorsku-kaznu-kako-je-na-sud-dosla-sa-slobode/2861265.aspx",
+       "label": "Index"
+      },
+      {
+       "url": "https://dnevnik.hr/vijesti/hrvatska/premijer-u-dnevniku-nove-tv-rekao-da-ce-odmah-dati-ostavku-ako-mu-se-nabroji-deset-ministara-s-problemima-sa-zakonom-evo-popisa---1016202.html",
+       "label": "Dnevnik Nove TV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "beros",
+   "name": "Vili Beroš",
+   "g": "m",
+   "role": "Ministar zdravstva",
+   "left": "2024-11",
+   "how": "Razriješen nakon uhićenja",
+   "status": "Optužnica potvrđena",
+   "cases": [
+    {
+     "kind": "kazneni",
+     "date": "2026-09",
+     "title": "Nabava medicinske opreme",
+     "stage": "Optužnica potvrđena, čeka suđenje",
+     "text": "USKOK ga tereti da je primio 75.000 eura mita te za trgovanje utjecajem i zlouporabu položaja pri nabavi medicinskih uređaja.",
+     "response": "Nije priznao krivnju.",
+     "sources": [
+      {
+       "url": "https://www.novilist.hr/novosti/hrvatska/potvrdena-optuznica-za-korupciju-protiv-bivseg-ministra-vilija-berosa/",
+       "label": "Novi list, 22. 9. 2026."
+      },
+      {
+       "url": "https://dnevnik.hr/vijesti/hrvatska/premijer-u-dnevniku-nove-tv-rekao-da-ce-odmah-dati-ostavku-ako-mu-se-nabroji-deset-ministara-s-problemima-sa-zakonom-evo-popisa---1016202.html",
+       "label": "Dnevnik Nove TV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dabro",
+   "pid": "1384",
+   "name": "Josip Dabro",
+   "g": "m",
+   "role": "Potpredsjednik Vlade i ministar poljoprivrede",
+   "left": "2025-01",
+   "how": "Podnio ostavku",
+   "status": "Sudi mu se",
+   "cases": [
+    {
+     "kind": "kazneni",
+     "date": "2026-09",
+     "title": "Oružje i prava djeteta",
+     "stage": "Suđenje traje",
+     "text": "Tereti ga se za nedopušteno posjedovanje oružja i eksploziva te za kršenje prava djeteta. Suđenje u Osijeku počelo je u svibnju 2026. i zatvoreno je za javnost.",
+     "response": "Rekao je da se ne smatra krivim.",
+     "sources": [
+      {
+       "url": "https://www.novilist.hr/novosti/crna-kronika/polako-polako-vidjet-cemo-dabri-pocelo-sudenju-u-osijeku-javnost-iskljucena-s-rasprave/",
+       "label": "Novi list"
+      },
+      {
+       "url": "https://www.index.hr/vijesti/clanak/nemojte-zaboraviti-sto-ceka-covjeka-koji-ce-plenkovicu-spasiti-vlast/2870708.aspx",
+       "label": "Index"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "banozic",
+   "name": "Mario Banožić",
+   "g": "m",
+   "role": "Ministar obrane",
+   "left": "2023-11",
+   "how": "Razriješen",
+   "status": "Sudi mu se",
+   "cases": [
+    {
+     "kind": "kazneni",
+     "date": "2026-11",
+     "title": "Prometna nesreća kod Vinkovaca",
+     "stage": "Suđenje traje",
+     "text": "Tereti ga se za izazivanje prometne nesreće u kojoj je 11. studenoga 2023. poginuo jedan vozač. Suđenje je počelo u svibnju 2025.",
+     "response": "Izjasnio se da nije kriv.",
+     "sources": [
+      {
+       "url": "https://www.index.hr/vijesti/clanak/banozic-prije-tri-godine-usmrtio-oca-dvije-curice-i-dalje-nije-osudjen/2855620.aspx",
+       "label": "Index, 11. 11. 2026."
+      },
+      {
+       "url": "https://dnevnik.hr/vijesti/hrvatska/premijer-u-dnevniku-nove-tv-rekao-da-ce-odmah-dati-ostavku-ako-mu-se-nabroji-deset-ministara-s-problemima-sa-zakonom-evo-popisa---1016202.html",
+       "label": "Dnevnik Nove TV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "horvat",
+   "name": "Darko Horvat",
+   "g": "m",
+   "role": "Ministar gospodarstva, poslije graditeljstva",
+   "left": "2022-02",
+   "how": "Razriješen nakon uhićenja",
+   "status": "Sudi mu se",
+   "cases": [
+    {
+     "kind": "kazneni",
+     "date": "2026-09",
+     "title": "Po babi i stričevima",
+     "stage": "Suđenje traje",
+     "text": "Tereti ga se da je 2018. nezakonito dodijelio 2,6 milijuna kuna potpora.",
+     "response": "Izjavu nismo pronašli.",
+     "sources": [
+      {
+       "url": "https://www.tportal.hr/vijesti/clanak/na-sudenju-bivsim-ministrima-pojavio-se-samo-milosevic-svjedoci-opisali-put-do-novca-20260909",
+       "label": "tportal, 9. 9. 2026."
+      },
+      {
+       "url": "https://dnevnik.hr/vijesti/hrvatska/premijer-u-dnevniku-nove-tv-rekao-da-ce-odmah-dati-ostavku-ako-mu-se-nabroji-deset-ministara-s-problemima-sa-zakonom-evo-popisa---1016202.html",
+       "label": "Dnevnik Nove TV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "tolusic",
+   "name": "Tomislav Tolušić",
+   "g": "m",
+   "role": "Potpredsjednik Vlade i ministar poljoprivrede",
+   "left": "2019-07",
+   "how": "Razriješen",
+   "status": "Sudi mu se",
+   "cases": [
+    {
+     "kind": "kazneni",
+     "date": "2026-09",
+     "title": "Po babi i stričevima",
+     "stage": "Suđenje traje",
+     "text": "Tereti ga se za poticanje na nezakonitu dodjelu državnih potpora.",
+     "response": "Poriče krivnju.",
+     "sources": [
+      {
+       "url": "https://www.tportal.hr/vijesti/clanak/na-sudenju-bivsim-ministrima-pojavio-se-samo-milosevic-svjedoci-opisali-put-do-novca-20260909",
+       "label": "tportal, 9. 9. 2026."
+      },
+      {
+       "url": "https://dnevnik.hr/vijesti/hrvatska/premijer-u-dnevniku-nove-tv-rekao-da-ce-odmah-dati-ostavku-ako-mu-se-nabroji-deset-ministara-s-problemima-sa-zakonom-evo-popisa---1016202.html",
+       "label": "Dnevnik Nove TV"
+      }
+     ]
+    },
+    {
+     "kind": "kazneni",
+     "date": "2025-07",
+     "title": "Vinska omotnica",
+     "stage": "Sud vratio optužnicu tužiteljima",
+     "text": "Europski tužitelji terete ga za subvencijsku prijevaru od gotovo 400.000 eura. Sud je optužnicu vratio na doradu 2024. i ponovno 2025. Noviju odluku suda nismo pronašli.",
+     "response": "Poriče krivnju.",
+     "sources": [
+      {
+       "url": "https://net.hr/danas/vijesti/sud-vratio-europskim-tuziteljima-optuznicu-protiv-tolusica-evo-sto-se-dogada-3d5ed509-66f4-11f0-b249-9600040c8f8e",
+       "label": "Net.hr, 22. 7. 2025."
+      },
+      {
+       "url": "https://dnevnik.hr/vijesti/hrvatska/premijer-u-dnevniku-nove-tv-rekao-da-ce-odmah-dati-ostavku-ako-mu-se-nabroji-deset-ministara-s-problemima-sa-zakonom-evo-popisa---1016202.html",
+       "label": "Dnevnik Nove TV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "aladrovic",
+   "name": "Josip Aladrović",
+   "g": "m",
+   "role": "Ministar rada i mirovinskoga sustava",
+   "left": "2022-04",
+   "how": "Razriješen",
+   "status": "Sudi mu se",
+   "cases": [
+    {
+     "kind": "kazneni",
+     "date": "2026-09",
+     "title": "Po babi i stričevima",
+     "stage": "Suđenje traje",
+     "text": "Tereti ga se za dva nezakonita zapošljavanja 2018. i 2019., kada je vodio Hrvatski zavod za mirovinsko osiguranje.",
+     "response": "Izjavu nismo pronašli.",
+     "sources": [
+      {
+       "url": "https://www.tportal.hr/vijesti/clanak/na-sudenju-bivsim-ministrima-pojavio-se-samo-milosevic-svjedoci-opisali-put-do-novca-20260909",
+       "label": "tportal, 9. 9. 2026."
+      },
+      {
+       "url": "https://dnevnik.hr/vijesti/hrvatska/premijer-u-dnevniku-nove-tv-rekao-da-ce-odmah-dati-ostavku-ako-mu-se-nabroji-deset-ministara-s-problemima-sa-zakonom-evo-popisa---1016202.html",
+       "label": "Dnevnik Nove TV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "milosevic",
+   "name": "Boris Milošević",
+   "g": "m",
+   "role": "Potpredsjednik Vlade",
+   "left": "2022-04",
+   "how": "Razriješen",
+   "status": "Sudi mu se",
+   "cases": [
+    {
+     "kind": "kazneni",
+     "date": "2026-09",
+     "title": "Po babi i stričevima",
+     "stage": "Suđenje traje",
+     "text": "Tereti ga se za poticanje na nezakonitu dodjelu državnih potpora.",
+     "response": "Izjavu nismo pronašli.",
+     "sources": [
+      {
+       "url": "https://www.tportal.hr/vijesti/clanak/na-sudenju-bivsim-ministrima-pojavio-se-samo-milosevic-svjedoci-opisali-put-do-novca-20260909",
+       "label": "tportal, 9. 9. 2026."
+      },
+      {
+       "url": "https://dnevnik.hr/vijesti/hrvatska/premijer-u-dnevniku-nove-tv-rekao-da-ce-odmah-dati-ostavku-ako-mu-se-nabroji-deset-ministara-s-problemima-sa-zakonom-evo-popisa---1016202.html",
+       "label": "Dnevnik Nove TV"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "kuscevic",
+   "name": "Lovro Kuščević",
+   "g": "m",
+   "role": "Ministar uprave",
+   "left": "2019-07",
+   "how": "Podnio ostavku",
+   "status": "Sudi mu se",
+   "cases": [
+    {
+     "kind": "kazneni",
+     "date": "2026-11",
+     "title": "Zemljište na Braču",
+     "stage": "Suđenje traje",
+     "text": "Tereti ga se za zlouporabu položaja dok je bio načelnik Nerežišća, prije ulaska u Vladu. Suđenje u Splitu počelo je u ožujku 2023.",
+     "response": "Poriče krivnju.",
+     "sources": [
+      {
+       "url": "https://dnevnik.hr/vijesti/hrvatska/premijer-u-dnevniku-nove-tv-rekao-da-ce-odmah-dati-ostavku-ako-mu-se-nabroji-deset-ministara-s-problemima-sa-zakonom-evo-popisa---1016202.html",
+       "label": "Dnevnik Nove TV"
+      },
+      {
+       "url": "https://www.morski.hr/pocelo-sudenje-bivsem-ministru-lovri-kuscevicu-zbog-muljanja-sa-zemljistem-na-bracu/",
+       "label": "Morski.hr, 9. 3. 2023."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "paladina",
+   "name": "Ivan Paladina",
+   "g": "m",
+   "role": "Ministar prostornoga uređenja, graditeljstva i državne imovine",
+   "left": "2023-01",
+   "how": "Razriješen",
+   "status": "Pod istragom",
+   "cases": [
+    {
+     "kind": "kazneni",
+     "date": "2024-01",
+     "title": "Prodaja nekretnina IGH-a",
+     "stage": "Istraga",
+     "text": "Istraga ispituje prodaju nekretnina Instituta IGH ispod vrijednosti dok ga je vodio, prije ulaska u Vladu. Tužiteljstvo je prijavu odbacilo, a sud je istragu otvorio na zahtjev IGH-a. Optužnicu nismo pronašli.",
+     "response": "Izjavu nismo pronašli.",
+     "sources": [
+      {
+       "url": "https://dnevnik.hr/vijesti/hrvatska/premijer-u-dnevniku-nove-tv-rekao-da-ce-odmah-dati-ostavku-ako-mu-se-nabroji-deset-ministara-s-problemima-sa-zakonom-evo-popisa---1016202.html",
+       "label": "Dnevnik Nove TV"
+      },
+      {
+       "url": "https://faktograf.hr/2026/11/27/cetiri-deset-cetrnaest-petnaest-trideset-ili-trideset-i-osam/",
+       "label": "Faktograf, 27. 11. 2026."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "vlajcic",
+   "name": "David Vlajčić",
+   "g": "m",
+   "role": "Ministar poljoprivrede",
+   "left": "2026-12",
+   "how": "Razriješen",
+   "status": "Kazna Povjerenstva",
+   "cases": [
+    {
+     "kind": "etika",
+     "date": "2026-04",
+     "title": "Zapošljavanje rođakinje",
+     "stage": "Kazna 2.000 €",
+     "text": "Povjerenstvo je zaključilo da je zlouporabio posebna prava dužnosnika pri premještaju rođakinje u svoje ministarstvo.",
+     "response": "Nije osporio rodbinsku vezu. Drugu izjavu nismo pronašli.",
+     "sources": [
+      {
+       "url": "https://www.tportal.hr/vijesti/clanak/vlajcic-kaznjen-s-2000-eura-zbog-zaposljavanja-rodakinje-saricu-najveca-moguca-kazna-od-5309-eura-20260429",
+       "label": "tportal, 29. 4. 2026."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "g-maric",
+   "name": "Goran Marić",
+   "g": "m",
+   "role": "Ministar državne imovine",
+   "left": "2019-07",
+   "how": "Podnio ostavku",
+   "status": "Kazna Povjerenstva",
+   "cases": [
+    {
+     "kind": "etika",
+     "date": "2021",
+     "title": "Propusti u imovinskoj kartici",
+     "stage": "Kazna 4.000 kn",
+     "text": "Otišao je nakon napisa o nekretninama. Mediji su pisali o izvidima USKOK-a, ali optužnice nije bilo.",
+     "response": "Izjavu nismo pronašli.",
+     "sources": [
+      {
+       "url": "https://www.index.hr/vijesti/clanak/plenkovic-trazi-deset-ministara-koji-su-otisli-zbog-zakona-evo-ih-14/2860165.aspx",
+       "label": "Index"
+      },
+      {
+       "url": "https://faktograf.hr/2026/11/27/cetiri-deset-cetrnaest-petnaest-trideset-ili-trideset-i-osam/",
+       "label": "Faktograf, 27. 11. 2026."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dalic",
+   "name": "Martina Dalić",
+   "g": "f",
+   "role": "Potpredsjednica Vlade i ministrica gospodarstva",
+   "left": "2018-05",
+   "how": "Podnijela ostavku",
+   "status": "Prijave odbačene",
+   "cases": [
+    {
+     "kind": "kazneni",
+     "date": null,
+     "title": "Afera Borg",
+     "stage": "Prijave odbačene",
+     "text": "Otišla je nakon objave poruka o pisanju zakona za Agrokor. USKOK je kaznene prijave odbacio. Odluka Povjerenstva poništena je na sudu, a ponovljeni postupak obustavljen.",
+     "response": "Izjavu nismo pronašli.",
+     "sources": [
+      {
+       "url": "https://www.index.hr/vijesti/clanak/plenkovic-trazi-deset-ministara-koji-su-otisli-zbog-zakona-evo-ih-14/2860165.aspx",
+       "label": "Index"
+      },
+      {
+       "url": "https://faktograf.hr/2026/11/27/cetiri-deset-cetrnaest-petnaest-trideset-ili-trideset-i-osam/",
+       "label": "Faktograf, 27. 11. 2026."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "filipovic",
+   "name": "Davor Filipović",
+   "g": "m",
+   "role": "Ministar gospodarstva",
+   "left": "2023-12",
+   "how": "Razriješen",
+   "status": "Nije optužen",
+   "cases": [
+    {
+     "kind": "odlazak",
+     "date": null,
+     "title": "Snimke savjetnika",
+     "stage": "Nije optužen",
+     "text": "Otišao je nakon objave snimki njegova savjetnika. Savjetnik je poslije optužen, a Filipović nije.",
+     "response": "Izjavu nismo pronašli.",
+     "sources": [
+      {
+       "url": "https://www.index.hr/vijesti/clanak/plenkovic-trazi-deset-ministara-koji-su-otisli-zbog-zakona-evo-ih-14/2860165.aspx",
+       "label": "Index"
+      },
+      {
+       "url": "https://faktograf.hr/2026/11/27/cetiri-deset-cetrnaest-petnaest-trideset-ili-trideset-i-osam/",
+       "label": "Faktograf, 27. 11. 2026."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "kujundzic",
+   "name": "Milan Kujundžić",
+   "g": "m",
+   "role": "Ministar zdravstva",
+   "left": "2020-01",
+   "how": "Razriješen",
+   "status": "Bez postupka",
+   "cases": [
+    {
+     "kind": "odlazak",
+     "date": null,
+     "title": "Nekretnine",
+     "stage": "Bez kaznenog postupka",
+     "text": "Otišao je nakon napisa o nekretninama. Faktograf navodi da se protiv njega ne vodi postupak.",
+     "response": "Izjavu nismo pronašli.",
+     "sources": [
+      {
+       "url": "https://faktograf.hr/2026/11/27/cetiri-deset-cetrnaest-petnaest-trideset-ili-trideset-i-osam/",
+       "label": "Faktograf, 27. 11. 2026."
+      },
+      {
+       "url": "https://www.index.hr/vijesti/clanak/plenkovic-trazi-deset-ministara-koji-su-otisli-zbog-zakona-evo-ih-14/2860165.aspx",
+       "label": "Index"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "barisic",
+   "name": "Pavo Barišić",
+   "g": "m",
+   "role": "Ministar znanosti i obrazovanja",
+   "left": "2017-06",
+   "how": "Razriješen",
+   "status": "Bez postupka",
+   "cases": [
+    {
+     "kind": "odlazak",
+     "date": null,
+     "title": "Optužbe za plagijat",
+     "stage": "Bez kaznenog postupka",
+     "text": "Otišao je nakon optužbi za plagijat. Kazneni postupak se ne spominje.",
+     "response": "Izjavu nismo pronašli.",
+     "sources": [
+      {
+       "url": "https://faktograf.hr/2026/11/27/cetiri-deset-cetrnaest-petnaest-trideset-ili-trideset-i-osam/",
+       "label": "Faktograf, 27. 11. 2026."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
