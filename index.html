@@ -610,6 +610,7 @@
   .seg.layer-bar button { flex: 1 0 auto; min-height: 44px; padding: 6px clamp(10px, 1.4vw, 18px); border: none; }
   .seg.layer-bar button:not(.active, :hover) { background: var(--bg); }
   [data-k][hidden] { display: none; }
+  html { overflow-x: clip; }      /* 100vw includes the scroll bar on Windows */
   /* The map fills the window from edge to edge; the panel and the legend lie on it. */
   .map-stage { position: relative; margin: 0 calc(50% - 50vw) 20px; background: var(--map-sea); border-block: 1px solid var(--fg); overflow: hidden; }
   .izb-map { position: relative; height: clamp(520px, calc(100vh - 290px), 920px); --side: max(var(--page-pad-x), calc(50vw - var(--maxw) / 2 + var(--page-pad-x))); padding: 16px calc(var(--side) + 410px) 16px var(--side); }
