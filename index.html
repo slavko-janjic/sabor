@@ -39,6 +39,7 @@
     --badge-unk-bg: #e3ddd0;  --badge-unk-fg: #6f6a5d;
     --cell-sep: rgba(255, 255, 255, 0.45);
     --scrim: rgba(17, 17, 17, 0.32);
+    --map-sea: color-mix(in oklab, #7fb0c0 26%, var(--bg)); --map-line: #6d9aa9; --map-ink: #14506a; --map-shadow: var(--fg);
     color-scheme: light;
     --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%232b2926' stroke-width='1.75' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E");
     --radius: 4px;
@@ -64,7 +65,7 @@
 
   /* ── Dark theme — warm, never pure black/white. Explicit dark + auto follows the OS. ── */
   :root[data-theme="dark"] {
-    color-scheme: dark; --bg: #1e1c19;
+    color-scheme: dark; --map-line: #4d7886; --map-ink: #8fd0e6; --map-shadow: #0e0d0b; --bg: #1e1c19;
     --fg: #e9e4d8;
     --gray-1: #2a2723;
     --gray-2: #3a352e;
@@ -83,7 +84,7 @@
   }
   @media (prefers-color-scheme: dark) {
     :root[data-theme="auto"] {
-      color-scheme: dark; --bg: #1e1c19;
+      color-scheme: dark; --map-line: #4d7886; --map-ink: #8fd0e6; --map-shadow: #0e0d0b; --bg: #1e1c19;
       --fg: #e9e4d8;
       --gray-1: #2a2723;
       --gray-2: #3a352e;
@@ -595,6 +596,7 @@
 
   /* ── Izbori: map, panel and place page ── */
   .izb-tools { display: grid; grid-template-columns: minmax(0, 1.3fr) repeat(3, minmax(0, 1fr)); gap: 10px; margin-bottom: 18px; }
+  .izb-tools:has([data-k="sloj"][hidden]) { grid-template-columns: minmax(0, 1.3fr) repeat(2, minmax(0, 1fr)); }
   .place-search { position: relative; }
   .place-hits { position: absolute; z-index: 5; top: 100%; left: 0; right: 0; list-style: none; background: var(--bg); border: 1px solid var(--gray-4); border-top: none; }
   .place-hits button { display: block; width: 100%; min-height: 44px; padding: 8px 14px; font: inherit; font-weight: 600; text-align: left; color: var(--fg); background: none; border: none; border-bottom: 1px solid var(--gray-2); cursor: pointer; }
@@ -602,18 +604,54 @@
   .place-hits button:focus-visible { outline-offset: -4px; }
   .place-hits button span { display: block; font-size: calc(0.75rem * var(--font-scale)); font-weight: 400; color: var(--gray-4); }
   .place-hits .no-hit { padding: 12px 14px; color: var(--gray-4); }
-  .izb-map-layout { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 32px; align-items: start; }
-  .izb-map { position: relative; border: 1px solid var(--gray-2); }
-  .izb-map svg { display: block; width: 100%; height: min(66vh, 700px); }
+  .map-top { display: flex; flex-wrap: wrap; gap: 12px 16px; margin-bottom: 12px; }
+  .map-top .seg.subnav { margin-bottom: 0; min-width: 0; }
+  .seg.layer-bar { display: flex; flex-wrap: wrap; gap: 1px; background: var(--gray-2); }
+  .seg.layer-bar button { flex: 1 0 auto; min-height: 44px; padding: 6px clamp(10px, 1.4vw, 18px); border: none; }
+  .seg.layer-bar button:not(.active, :hover) { background: var(--bg); }
+  [data-k][hidden] { display: none; }
+  /* The map fills the window from edge to edge; the panel and the legend lie on it. */
+  .map-stage { position: relative; margin: 0 calc(50% - 50vw) 20px; background: var(--map-sea); border-block: 1px solid var(--fg); overflow: hidden; }
+  .izb-map { position: relative; height: clamp(520px, calc(100vh - 290px), 920px); --side: max(var(--page-pad-x), calc(50vw - var(--maxw) / 2 + var(--page-pad-x))); padding: 16px calc(var(--side) + 410px) 16px var(--side); }
+  .izb-map svg { display: block; width: 100%; height: 100%; overflow: visible; }
   .izb-map path { vector-effect: non-scaling-stroke; stroke-linejoin: round; }
-  .izb-map .places path { stroke: var(--bg); stroke-width: 0.5; cursor: pointer; }
-  .izb-map .places path.outside { fill: var(--gray-1) !important; }
-  .izb-map .places path:hover { stroke: var(--fg); stroke-width: 1.5; }
+  .izb-map .coast path { fill: none; stroke: var(--map-line); opacity: 0.32; }
+  @media (max-width: 600px) { .izb-map .coast path:nth-child(1) { display: none; } }
+  .izb-map .cutout { fill: var(--map-shadow); stroke: var(--map-shadow); stroke-width: 1.5; }
+  .izb-map .places path { stroke: var(--bg); stroke-width: 0.6; cursor: pointer; }
+  .izb-map .part .places path.outside, .izb-map svg.part .places path.outside { fill: var(--map-sea) !important; stroke: var(--map-line); }
+  .izb-map svg.part .coast { display: none; }
+  .izb-map .places path:hover { stroke: var(--fg); stroke-width: 1.8; }
   .izb-map .hatched path { fill: url(#hatch); pointer-events: none; }
-  .izb-map .counties path { fill: none; stroke: var(--fg); stroke-width: 0.7; pointer-events: none; }
-  .izb-map .picked { fill: none; stroke: var(--fg); stroke-width: 3; pointer-events: none; }
+  .izb-map .counties path { fill: none; stroke: var(--fg); stroke-width: 0.9; pointer-events: none; }
+  .izb-map svg.part .counties path { stroke: var(--map-line); }
+  .izb-map .picked { fill: none; stroke: var(--fg); stroke-width: 2; pointer-events: none; }
+  .izb-map .towns { pointer-events: none; }
+  .izb-map .towns circle { fill: var(--fg); stroke: var(--bg); stroke-width: 1.5; }
+  .izb-map .towns text { font: 700 calc(12px * var(--font-scale)) var(--font-mono); fill: var(--fg); stroke: var(--bg); stroke-width: 3.5px; paint-order: stroke; stroke-linejoin: round; }
+  .map-stage .izb-panel { position: absolute; top: 16px; right: max(var(--page-pad-x), calc(50vw - var(--maxw) / 2 + var(--page-pad-x))); width: 380px; max-height: calc(100% - 32px); overflow: auto; padding: 18px 20px; background: var(--bg); border: 1px solid var(--fg); }
+  @media (max-width: 600px) { .year-table :is(th, td):is(:nth-child(2), :nth-child(3)) { display: none; } :root[data-fontsize="xlarge"] .year-table :is(th, td):nth-child(4) { display: none; } }
+  .panel-back { margin-bottom: 10px; }
+  .panel-title { display: flex; gap: 14px; align-items: center; }
+  .panel-title > div { min-width: 0; }
+  .panel-title h3:focus { outline: none; }
+  .locator { flex: none; width: 60px; height: 60px; }
+  .locator path { fill: var(--gray-2); stroke: var(--gray-3); stroke-width: 1; vector-effect: non-scaling-stroke; }
+  .locator circle { fill: var(--vote-protiv); }
+  .panel-mayor { margin-top: 8px; font-size: calc(0.9375rem * var(--font-scale)); }
+  .panel-mayor span { color: var(--gray-4); }
+  .panel-head { margin: 16px 0 4px; padding-top: 12px; border-top: 1px solid var(--gray-2); font-family: var(--font-display); font-size: calc(1rem * var(--font-scale)); }
+  .fact-rows > div { display: grid; grid-template-columns: minmax(0, 1fr); padding: 7px 0; }
+  .fact-rows > div + div { border-top: 1px solid var(--gray-2); }
+  .fact-rows dt { font-size: calc(0.8125rem * var(--font-scale)); color: var(--gray-4); }
+  .fact-rows dd { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 12px; }
+  .fact-rows strong { min-width: 5.5ch; font-family: var(--font-mono); font-size: calc(1rem * var(--font-scale)); }
+  .fact-rows small { font-size: calc(0.8125rem * var(--font-scale)); }
+  .spark { width: 64px; height: 22px; overflow: visible; }
+  .spark polyline { fill: none; stroke: var(--gray-4); stroke-width: 1.75; }
+  .spark circle { fill: var(--fg); }
   .map-tip { position: absolute; z-index: 4; max-width: 260px; padding: 6px 10px; background: var(--fg); color: var(--bg); font-size: calc(0.8125rem * var(--font-scale)); line-height: 1.35; pointer-events: none; }
-  #izb-legend { gap: 6px 16px; margin-top: 12px; }
+  .map-legend { position: absolute; left: max(var(--page-pad-x), calc(50vw - var(--maxw) / 2 + var(--page-pad-x))); bottom: 16px; display: grid; gap: 5px; max-width: 250px; padding: 12px 14px; background: var(--bg); border: 1px solid var(--fg); }
   .legend-title { width: 100%; font-size: calc(0.75rem * var(--font-scale)); font-weight: 600; }
   #izb-legend .legend-dot { border: 1px solid var(--gray-3); }
   .legend-hatch { background: repeating-linear-gradient(135deg, var(--gray-4) 0 2px, var(--bg) 2px 4px); }
@@ -625,7 +663,6 @@
   .result-list.with-change small { display: inline-block; min-width: 6ch; }
   .result-list small { color: var(--gray-4); font-size: 1em; }
   .panel-link { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 14px; border: 1px solid var(--fg); font-weight: 600; font-size: calc(0.875rem * var(--font-scale)); text-decoration: none; text-align: center; }
-  .izb-map-layout + .mp-subnote { margin-top: 20px; }
   .mp-table.res-table + .mp-subnote { margin-top: 12px; }
   .agree-list.result-list.with-change li { grid-template-columns: minmax(0, 1fr) 48px auto; }
   .panel-link:hover { background: var(--fg); color: var(--bg); }
@@ -634,11 +671,19 @@
   .res-table th:not(:first-child), .res-table td:not(:first-child) { text-align: right; white-space: nowrap; }
   .res-table td:not(:first-child) { font-family: var(--font-mono); font-size: calc(0.8125rem * var(--font-scale)); }
   .res-partners { display: block; font-weight: 400; font-size: calc(0.75rem * var(--font-scale)); color: var(--gray-4); }
-  @media (max-width: 900px) { .izb-map-layout { grid-template-columns: minmax(0, 1fr); gap: 20px; } }
+  @media (max-width: 900px) {
+    .izb-map { height: auto; aspect-ratio: 1; max-height: 80vh; width: 100%; padding: 14px; overflow: hidden; }
+    .map-stage { display: flex; flex-direction: column; }
+    .map-stage .izb-panel, .map-legend { position: static; width: auto; max-width: none; max-height: none; border-width: 1px 0 0; padding: 16px var(--page-pad-x); }
+    .map-legend { order: 1; display: flex; flex-wrap: wrap; gap: 6px 14px; }
+    .map-stage .izb-panel { order: 2; }
+    .map-stage:has(.alone) .map-legend { order: 3; }
+    .map-top .seg { width: 100%; }
+  }
   @media (max-width: 760px) {
     .izb-tools { grid-template-columns: minmax(0, 3fr) minmax(0, 4fr); }
+    .izb-tools:has([data-k="sloj"][hidden]) { grid-template-columns: minmax(0, 1fr); }
     .place-search, .izb-tools [data-k="zupanija"] { grid-column: 1 / -1; }
-    .izb-map svg { height: auto; aspect-ratio: 1; }
   }
   @media (max-width: 600px) {
     .agree-list.result-list li, .agree-list.result-list.with-change li { grid-template-columns: minmax(0, 1fr) auto; }
@@ -748,7 +793,7 @@
       <a class="nav-link" data-section="zastupnici" href="#/zastupnici">Zastupnici</a>
       <a class="nav-link" data-section="klubovi" href="#/klubovi">Klubovi</a>
       <a class="nav-link" data-section="vlada" href="#/vlada">Vlada</a>
-      <a class="nav-link" data-section="izbori" href="#/izbori">Izbori</a>
+      <a class="nav-link" data-section="karta" href="#/karta">Karta</a>
     </nav>
     <button class="settings-btn" id="settings-btn" aria-label="Postavke i pristupačnost" title="Postavke i pristupačnost" aria-haspopup="dialog"></button>
   </div>
@@ -826,12 +871,12 @@
   </div>
 
   <!-- IZBORI SECTION (Sabor elections by town and municipality) + one place's page -->
-  <div id="izbori-view" style="display:none">
+  <div id="karta-view" style="display:none">
     <h2 class="sr-only" tabindex="-1" data-focus>Izbori za Sabor po gradovima i općinama</h2>
-    <div id="izbori-content"></div>
+    <div id="karta-content"></div>
   </div>
   <div id="mjesto-view" style="display:none">
-    <button class="back-btn" id="mjesto-back-btn"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg> Natrag na izbore</button>
+    <button class="back-btn" id="mjesto-back-btn"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg> Natrag na kartu</button>
     <div id="mjesto-content"></div>
   </div>
 
@@ -1546,12 +1591,12 @@ document.getElementById('skip-link').addEventListener('click', e => {
 });
 
 const VIEWS = { glasanja: 'list-view', glasanje: 'detail-view', zastupnici: 'zastupnici-view', zastupnik: 'mp-view',
-  klubovi: 'klubovi-view', klub: 'klub-view', vlada: 'vlada-view', duznosnik: 'duznosnik-view', izbori: 'izbori-view', mjesto: 'mjesto-view' };
+  klubovi: 'klubovi-view', klub: 'klub-view', vlada: 'vlada-view', duznosnik: 'duznosnik-view', karta: 'karta-view', mjesto: 'mjesto-view' };
 const govData = { ready: () => officials, load: () => Promise.all([getJson('data/officials.json'), loadRecords()]).then(([d]) => { officials = d; }),
   render: { vlada: () => renderGovernment(), duznosnik: id => renderOfficial(id) } };
-const electionData = { ready: () => elections, load: () => Promise.all([getJson('data/elections.json'), getJson('data/map.json')]).then(([e, m]) => initElections(e, m)),
-  render: { izbori: () => renderElections(), mjesto: id => renderPlace(id) } };
-const SECTION_DATA = { vlada: govData, duznosnik: govData, izbori: electionData, mjesto: electionData };
+const electionData = { ready: () => elections, load: () => Promise.all([getJson('data/elections.json'), getJson('data/map.json'), getJson('data/places.json')]).then(d => initElections(...d)),
+  render: { karta: () => renderElections(), mjesto: id => renderPlace(id) } };
+const SECTION_DATA = { vlada: govData, duznosnik: govData, karta: electionData, mjesto: electionData };
 function render() {
   const { name, id, params } = parseHash();
   const st = history.state || {};
@@ -1561,7 +1606,7 @@ function render() {
     node.style.display = k === view ? 'block' : 'none';
     node.classList.toggle('view-on', k === view);
   }
-  const section = view.startsWith('zastupni') ? 'zastupnici' : view.startsWith('klub') ? 'klubovi' : view === 'vlada' || view === 'duznosnik' ? 'vlada' : view === 'izbori' || view === 'mjesto' ? 'izbori' : 'glasanja';
+  const section = view.startsWith('zastupni') ? 'zastupnici' : view.startsWith('klub') ? 'klubovi' : view === 'vlada' || view === 'duznosnik' ? 'vlada' : view === 'karta' || view === 'mjesto' ? 'karta' : 'glasanja';
   document.querySelectorAll('.nav-link').forEach(b => {
     const on = b.dataset.section === section;
     b.classList.toggle('active', on);
@@ -1652,7 +1697,7 @@ document.getElementById('back-btn').addEventListener('click', () => backTo('glas
 document.getElementById('mp-back-btn').addEventListener('click', () => history.state?.from === 'vlada' ? history.back() : backTo('zastupnici', '#/zastupnici'));
 document.getElementById('klub-back-btn').addEventListener('click', () => backTo('klubovi', '#/klubovi'));
 document.getElementById('duznosnik-back-btn').addEventListener('click', () => backTo('vlada', '#/vlada'));
-document.getElementById('mjesto-back-btn').addEventListener('click', () => backTo('izbori', '#/izbori'));
+document.getElementById('mjesto-back-btn').addEventListener('click', () => backTo('karta', '#/karta'));
 document.getElementById('mp-return-go').addEventListener('click', () => backTo('glasanje', '#/glasanje/' + history.state.vote));
 document.getElementById('mp-return-x').addEventListener('click', () => {
   history.replaceState({ ...history.state, vote: null }, '');
@@ -2537,10 +2582,10 @@ function renderOfficial(id) {
 // Data and limits: data/elections.README.md. A place's year is
 // [voters, voted, valid ballots, minority ballots, districts, [[list, votes], …]].
 
-let elections = null;
+let elections = null, facts = null;            // facts: data/places.json, one row per place and year
 const YEARS = ['2024', '2020'];
 const LAYERS = { '': 'Pobjednik', izlaznost: 'Izlaznost', hdz: 'HDZ', sdp: 'SDP', dp: 'Domovinski pokret', most: 'Most', mozemo: 'Možemo!' };
-const DEFAULT_IZB = { godina: '2024', sloj: '', zupanija: '', mjesto: '', q: '' };
+const DEFAULT_IZB = { tema: '', godina: '2024', sloj: '', zupanija: '', mjesto: '', q: '' };
 const izb = { ...DEFAULT_IZB };
 let placeSort = { key: 'name', dir: 1 }, placeRows = 60;
 const NO_CLUB_COLOR = { ids: '#8a5a00' };          // lists that win places but have no club in the Sabor
@@ -2557,26 +2602,61 @@ const winnerOf = r => tied(r) ? null : r[5][0][0];
 const winnerText = r => tied(r) ? 'Izjednačeno' : listInfo(r[5][0][0]).name;
 const manyMinority = r => r[3] >= r[2] / 2;        // the map can't show how those voters chose
 
-function initElections(data, topo) {
+// Layers besides the election. get(place figures, year index); change() compares with the year before.
+const rate = (n, d) => 1000 * n / d;
+const dec1 = x => x.toLocaleString('hr-HR', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+const signed = (x, f) => (x > 0 ? '+' : x < 0 ? '−' : '') + f(Math.abs(x));
+const LAST = -1, PREV = -2;
+const net = (d, i) => d.arrived.at(i) - d.left.at(i);
+const growth = (d, key) => 100 * (d[key].at(LAST) / d[key].at(PREV) - 1);
+const METRICS = {
+  stanovnici: { tab: 'Stanovnici', title: 'Broj stanovnika', get: (d, i) => d.people.at(i), text: num, breaks: [1500, 3000, 6000, 15000],
+    change: d => growth(d, 'people'), changeTitle: 'Promjena broja stanovnika, u postocima', changeText: x => signed(x, dec1) + '%', changeBreaks: [-2, -0.5, 0.5, 2] },
+  doseljavanje: { tab: 'Doseljavanje', title: 'Doseljeni iz inozemstva na 1.000 stanovnika', get: (d, i) => rate(d.fromAbroad.at(i), d.people.at(i)), text: dec1,
+    changeTitle: 'Doseljeni iz inozemstva na 1.000 stanovnika, promjena', changeBreaks: [-5, -1, 1, 5] },
+  migracije: { tab: 'Migracije', title: 'Doseljeni minus odseljeni na 1.000 stanovnika', get: (d, i) => rate(net(d, i), d.people.at(i)), text: x => signed(x, dec1), breaks: [-10, -2, 2, 10], diverging: true,
+    changeTitle: 'Doseljeni minus odseljeni na 1.000 stanovnika, promjena', changeBreaks: [-10, -3, 3, 10] },
+  zaposleni: { tab: 'Zaposlenost', title: 'Ljudi koji su primali plaću, na 100 stanovnika', get: (d, i) => 100 * d.workers.at(i) / d.people.at(i), text: dec1,
+    change: d => growth(d, 'workers'), changeTitle: 'Promjena broja ljudi koji su primali plaću, u postocima', changeText: x => signed(x, dec1) + '%', changeBreaks: [-2, -0.5, 0.5, 2] },
+};
+const metricChange = (m, d) => m.change ? m.change(d) : m.get(d, LAST) - m.get(d, PREV);
+const factYear = i => facts.years.at(i);
+
+function initElections(data, topo, placeFacts) {
+  facts = placeFacts;
   const { scale: [sx, sy], translate: [tx, ty] } = topo.transform;
   const arcs = topo.arcs.map(a => { let x = 0, y = 0; return a.map(([dx, dy]) => [(x += dx) * sx + tx, -((y += dy) * sy + ty)]); });
   const arc = i => i < 0 ? arcs[~i].slice().reverse() : arcs[i];
   const shape = g => {
     const box = [Infinity, Infinity, -Infinity, -Infinity];
-    const d = (g.type === 'Polygon' ? [g.arcs] : g.arcs ?? []).flat().map(ring => 'M' + ring.flatMap((a, i) => arc(a).slice(i ? 1 : 0)).map(([x, y]) => {
+    let main = [0, 0, 0];                          // the largest part, for the name on the map
+    const d = (g.type === 'Polygon' ? [g.arcs] : g.arcs ?? []).flat().map(ring => 'M' + ring.flatMap((a, i) => arc(a).slice(i ? 1 : 0)).map(([x, y], i, all) => {
+      if (!i) {
+        const xs = all.map(v => v[0]), ys = all.map(v => v[1]), [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+        if ((x1 - x0) * (y1 - y0) > main[0]) main = [(x1 - x0) * (y1 - y0), (x0 + x1) / 20, (y0 + y1) / 20];
+      }
       box[0] = Math.min(box[0], x); box[1] = Math.min(box[1], y); box[2] = Math.max(box[2], x); box[3] = Math.max(box[3], y);
       return Math.round(x / 10) + ' ' + Math.round(y / 10);
     }).join('L') + 'Z').join('');
-    return { d, box: box.map(v => v / 10) };
+    return { d, box: box.map(v => v / 10), at: main.slice(1) };
   };
-  const places = topo.objects.places.geometries.map(g => ({ id: g.properties.id, ...data.places[g.properties.id], ...shape(g) }))
+  const places = topo.objects.places.geometries.map(g => ({ id: g.properties.id, ...data.places[g.properties.id], facts: facts.places[g.properties.id], ...shape(g) }))
     .sort((a, b) => a.name.localeCompare(b.name, 'hr'));
   for (const p of places) p.search = fold(p.name);
   const counties = topo.objects.counties.geometries.map(g => ({ name: g.properties.county, ...shape(g) })).sort((a, b) => a.name.localeCompare(b.name, 'hr'));
-  elections = { ...data, places, counties, byId: new Map(places.map(p => [p.id, p])) };
+  const all = counties.map(c => c.box), low = i => Math.min(...all.map(b => b[i])), high = i => Math.max(...all.map(b => b[i]));
+  const frame = [low(0), low(1), high(2) - low(0), high(3) - low(1)];
+  const towns = ['Zagreb', 'Split', 'Rijeka', 'Osijek', 'Zadar', 'Dubrovnik', 'Pula - Pola', 'Varaždin', 'Slavonski Brod', 'Karlovac', 'Gospić'].map(n => places.find(p => p.name === n));
+  elections = { ...data, places, counties, towns, frame: frame.map(Math.round), outline: counties.map(c => c.d).join(''), byId: new Map(places.map(p => [p.id, p])) };
 }
 
 // Votes added up for the whole country (with votes from abroad) or one county.
+function areaFacts() {
+  if (!izb.zupanija) return facts.total;
+  const sum = {};
+  for (const p of elections.places) if (p.county === izb.zupanija) for (const [k, v] of Object.entries(p.facts)) if (Array.isArray(v)) sum[k] = v.map((n, i) => n == null ? null : n + (sum[k]?.[i] ?? 0));
+  return sum;
+}
 function areaResult(year) {
   const t = elections.years[year].total;
   if (!izb.zupanija) return [t.roll + t.minority, t.voted + t.minority, t.valid, t.minority, [], t.votes];
@@ -2590,6 +2670,12 @@ function areaResult(year) {
 
 // What the map and the table show for a place: { v: number to colour and sort by, text }.
 function layerValue(p) {
+  const m = METRICS[izb.tema];
+  if (m) {
+    if (izb.godina !== 'promjena') { const v = m.get(p.facts, LAST); return { v, text: m.text(v) }; }
+    const v = metricChange(m, p.facts);
+    return { v, text: (m.changeText ?? (x => signed(x, dec1)))(v) };
+  }
   const get = r => izb.sloj === 'izlaznost' ? turnout(r) : share(r, izb.sloj || r[5][0][0]);
   if (izb.godina !== 'promjena') { const v = get(p[izb.godina]); return { v, text: pct1(v) }; }
   if (!izb.sloj) return { v: winnerOf(p['2024']) === winnerOf(p['2020']) ? 0 : 1, text: '' };
@@ -2602,6 +2688,17 @@ const legendKey = r => { const w = winnerOf(r); return !w ? '=' : listInfo(w).cl
 // → { fill(place), legend: [[colour, label], …] }
 function mapScale() {
   const { godina, sloj } = izb, change = godina === 'promjena', mix = (c, p) => `color-mix(in oklab, ${c} ${p}%, var(--bg))`;
+  const DOWN_UP = ['var(--vote-protiv)', mix('var(--vote-protiv)', 45), 'var(--gray-1)', mix('var(--vote-za)', 45), 'var(--vote-za)'];
+  const m = METRICS[izb.tema];
+  if (m) {
+    const split = change || m.diverging, get = p => layerValue(p).v, unit = change ? (m.changeText ? '%' : '') : m.unit ?? '';
+    const rounded = v => +v.toPrecision(2);
+    const breaks = (change ? m.changeBreaks : m.breaks) ?? [...new Set([0.2, 0.4, 0.6, 0.8].map(q => rounded(elections.places.map(get).sort((a, b) => a - b)[Math.floor(q * (elections.places.length - 1))])))];
+    const n = v => (split ? signed(v, num) : num(v));
+    const colors = split ? DOWN_UP : [10, 30, 52, 76, 100].slice(-breaks.length - 1).map(p => mix('var(--map-ink)', p));
+    return { fill: p => colors[breaks.filter(b => get(p) >= b).length],
+      legend: colors.map((c, i) => [c, i === 0 ? `ispod ${n(breaks[0])}${unit}` : i === breaks.length ? `${n(breaks[i - 1])}${unit} i više` : `${n(breaks[i - 1])} do ${n(breaks[i])}${unit}`]) };
+  }
   if (!sloj) {
     const year = change ? '2024' : godina, won = {};
     const changed = p => winnerOf(p['2024']) !== winnerOf(p['2020']);
@@ -2618,7 +2715,7 @@ function mapScale() {
   const whole = x => Math.round(100 * x);
   const between = unit => (a, b) => a == null ? `ispod ${whole(b)}${unit}` : b == null ? `${whole(a)}${unit} i više` : `${whole(a)} – ${whole(b)}${unit}`;
   if (change && sloj !== 'izlaznost') return scale([-0.1, -0.03, 0.03, 0.1],
-    ['var(--vote-protiv)', mix('var(--vote-protiv)', 45), 'var(--gray-1)', mix('var(--vote-za)', 45), 'var(--vote-za)'],
+    DOWN_UP,
     (a, b) => ({ [-0.1]: 'pad veći od 10', [-0.03]: 'pad 3 – 10', 0.03: 'do 3 u oba smjera', 0.1: 'rast 3 – 10' }[b] ?? 'rast veći od 10'));
   // The same steps for both elections, so the two maps can be compared.
   const get = r => sloj === 'izlaznost' ? turnout(r) : share(r, sloj);
@@ -2630,78 +2727,115 @@ function mapScale() {
 function izbHash(list = parseHash().params.get('prikaz') === 'popis') {
   const q = new URLSearchParams(list ? { prikaz: 'popis' } : {});
   for (const [k, v] of Object.entries(izb)) if (v !== DEFAULT_IZB[k]) q.set(k, v);
-  return '#/izbori' + (q.size ? '?' + q : '');
+  return '#/karta' + (q.size ? '?' + q : '');
 }
 
 function renderElections() {
-  const { params } = parseHash(), content = document.getElementById('izbori-content');
+  const { params } = parseHash(), content = document.getElementById('karta-content');
   for (const k of Object.keys(izb)) izb[k] = params.get(k) ?? DEFAULT_IZB[k];
-  if (![...YEARS, 'promjena'].includes(izb.godina)) izb.godina = '2024';
+  if (!['2024', 'promjena'].includes(izb.godina)) izb.godina = '2024';
+  if (!Object.hasOwn(METRICS, izb.tema)) izb.tema = '';
   if (!Object.hasOwn(LAYERS, izb.sloj)) izb.sloj = '';
   if (!elections.counties.some(c => c.name === izb.zupanija)) izb.zupanija = '';
   if (!elections.byId.has(izb.mjesto)) izb.mjesto = '';
   const tabs = [['', 'Karta'], ['popis', 'Popis']], tab = pickTab(tabs), list = tab[0] === 'popis';
   const opt = (v, label, cur) => `<option value="${esc(v)}"${v === cur ? ' selected' : ''}>${label}</option>`;
   content.innerHTML = `
-    ${subnav(tabs, tab)}
+    <div class="map-top">${subnav(tabs, tab)}
+      <div class="seg layer-bar" role="group" aria-label="Što karta prikazuje">${[['', 'Izbori'], ...Object.entries(METRICS).map(([k, m]) => [k, m.tab])].map(([k, l]) => `<button type="button" data-tema="${k}">${l}</button>`).join('')}</div></div>
     <div class="izb-tools">
       <div class="place-search"><input class="field" id="izb-q" type="search" placeholder="Pronađi grad ili općinu" aria-label="Pronađi grad ili općinu" autocomplete="off" value="${list ? esc(izb.q) : ''}">
         <ul class="place-hits" id="place-hits" hidden></ul></div>
       <select class="field" data-k="zupanija" aria-label="Županija">${opt('', 'Cijela Hrvatska', izb.zupanija)}${elections.counties.map(c => opt(c.name, esc(c.name), izb.zupanija)).join('')}</select>
-      <select class="field" data-k="godina" aria-label="Izbori">${opt('2024', '2024.', izb.godina)}${opt('2020', '2020.', izb.godina)}${opt('promjena', 'Promjena', izb.godina)}</select>
-      <select class="field" data-k="sloj" aria-label="Što se prikazuje">${Object.entries(LAYERS).map(([v, l]) => opt(v, l, izb.sloj)).join('')}</select>
+      <select class="field" data-k="godina" aria-label="Razdoblje"></select>
+      <select class="field" data-k="sloj" aria-label="Izborni rezultat">${Object.entries(LAYERS).map(([v, l]) => opt(v, l, izb.sloj)).join('')}</select>
     </div>
     <span class="sr-only" id="izb-status" role="status"></span>
-    <div class="scorecard-summary" id="izb-summary"></div>
-    ${list ? '<div id="place-table"></div>' : `
-    <div class="izb-map-layout">
-      <div>
-        <div class="izb-map" id="izb-map">
-          <svg role="img" aria-label="Karta Hrvatske po gradovima i općinama. Isti podaci su u kartici Popis." preserveAspectRatio="xMidYMid meet">
-            <defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="7" fill="var(--bg)"/></pattern></defs>
-            <g class="places">${elections.places.map(p => `<path data-id="${p.id}" d="${p.d}"/>`).join('')}</g>
-            <g class="hatched"></g>
-            <g class="counties">${elections.counties.map(c => `<path d="${c.d}"/>`).join('')}</g>
-            <path class="picked" d=""/>
-          </svg>
-          <div class="map-tip" id="map-tip" hidden></div>
-        </div>
-        <div class="total-bar-legend" id="izb-legend"></div>
+    ${list ? '<div class="scorecard-summary" id="izb-summary"></div><div id="place-table"></div>' : `
+    <div class="map-stage">
+      <div class="izb-map" id="izb-map">
+        <svg role="img" aria-label="Karta Hrvatske po gradovima i općinama. Isti podaci su u kartici Popis.">
+          <defs><pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="3" height="7" fill="var(--bg)"/></pattern></defs>
+          <g class="coast">${[34, 22, 11].map(w => `<path d="${elections.outline}" style="stroke-width:${w}"/>`).join('')}</g>
+          <path class="cutout" d="${elections.outline}"/>
+          <g class="places">${elections.places.map(p => `<path data-id="${p.id}" d="${p.d}"/>`).join('')}</g>
+          <g class="hatched"></g>
+          <g class="counties">${elections.counties.map(c => `<path d="${c.d}"/>`).join('')}</g>
+          <path class="picked" d=""/>
+          <g class="towns" aria-hidden="true"></g>
+        </svg>
+        <div class="map-tip" id="map-tip" hidden></div>
       </div>
       <div class="izb-panel" id="izb-panel"></div>
+      <div class="map-legend" id="izb-legend"></div>
     </div>`}
-    <p class="mp-subnote measures">Ime stranke označava cijelu njezinu listu, zajedno s partnerima. ${list ? '' : 'Veličina na karti pokazuje površinu, a ne broj birača. '}Glasovi iz inozemstva i s posebnih biračkih mjesta (bolnice, zatvori, vojska) ubrojeni su samo u ukupni rezultat Hrvatske.</p>
-    <p class="mp-subnote cost-sources">Izvori: ${sourceLink('https://www.izbori.hr/arhiva-izbora/index.html#/app/parlament-2024', 'rezultati 2024.')} ${sourceLink('https://www.izbori.hr/arhiva-izbora/index.html#/app/parlament-2020', 'rezultati 2020.')} ${sourceLink('https://data.gov.hr/ckan/en/dataset/upravne-jedinice-inspire', 'granice: Državna geodetska uprava, 20. 12. 2026., pojednostavljeno')}</p>`;
+    <p class="mp-subnote measures" id="izb-note"></p>
+    <p class="mp-subnote cost-sources" id="izb-sources"></p>`;
   updateElections();
-  return 'Izbori';
+  return 'Karta';
 }
 
 function updateElections() {
   // Karta and Popis keep the same choices.
-  for (const a of document.querySelectorAll('#izbori-content [data-tab]')) a.setAttribute('href', izbHash(/prikaz=popis/.test(a.getAttribute('href'))));
-  const on = y => fmt(elections.years[y].date);
-  document.getElementById('izb-summary').textContent = `Izbori za Sabor ${izb.godina === 'promjena' ? `${on('2020')} i ${on('2024')}` : on(izb.godina)}`;
-  if (document.getElementById('izb-map')) { updateMap(); updatePanel(); } else renderPlaceTable();
+  for (const a of document.querySelectorAll('#karta-content [data-tab]')) a.setAttribute('href', izbHash(/prikaz=popis/.test(a.getAttribute('href'))));
+  const m = METRICS[izb.tema], on = y => fmt(elections.years[y].date), period = document.querySelector('.izb-tools [data-k="godina"]');
+  for (const b of document.querySelectorAll('[data-tema]')) { const cur = b.dataset.tema === izb.tema; b.classList.toggle('active', cur); b.setAttribute('aria-pressed', cur); }
+  document.querySelector('.izb-tools [data-k="sloj"]').hidden = !!m;
+  period.innerHTML = [['2024', m ? `${factYear(LAST)}.` : '2024.'], ['promjena', m ? `Promjena od ${factYear(PREV)}.` : 'Promjena od 2020.']].map(([v, l]) => `<option value="${v}"${v === izb.godina ? ' selected' : ''}>${l}</option>`).join('');
+  const summary = document.getElementById('izb-summary');
+  if (summary) summary.textContent = m ? `${izb.godina === 'promjena' ? m.changeTitle : m.title}, ${factYear(LAST)}.` : `Izbori za Sabor ${izb.godina === 'promjena' ? `${on('2020')} i ${on('2024')}` : on(izb.godina)}`;
+  document.getElementById('izb-note').textContent = {
+    '': `Ime stranke označava cijelu njezinu listu, zajedno s partnerima. Glasovi iz inozemstva i s posebnih biračkih mjesta (bolnice, zatvori, vojska) ubrojeni su samo u ukupni rezultat Hrvatske.`,
+    stanovnici: 'Procjena Državnog zavoda za statistiku na dan 31. prosinca. U malim mjestima nekoliko ljudi vidljivo mijenja postotak.',
+    doseljavanje: 'Samo prijavljena preseljenja iz druge države, i hrvatskih i stranih državljana. U malim mjestima nekoliko ljudi vidljivo mijenja brojku.',
+    migracije: 'Računaju se preseljenja iz inozemstva i u inozemstvo te između mjesta u Hrvatskoj. U malim mjestima nekoliko ljudi vidljivo mijenja brojku.',
+    zaposleni: 'Ljudi s prebivalištem u mjestu koji su barem jednom u godini primili plaću, bez obzira na to gdje rade. Nije broj radnih mjesta ni stanje na određeni dan. Broj može biti veći od broja stanovnika jer se broje svi koji su tijekom godine radili, i ako su se odselili.',
+  }[izb.tema];
+  document.getElementById('izb-sources').innerHTML = 'Izvori: ' + placeSources(izb.tema).join(' ');
+  if (document.getElementById('izb-map')) { mapSize.observe(document.getElementById('izb-map')); updateMap(); updatePanel(); } else renderPlaceTable();
 }
 
+const SOURCES = {
+  '2024': () => sourceLink('https://www.izbori.hr/arhiva-izbora/index.html#/app/parlament-2024', 'rezultati 2024.'),
+  '2020': () => sourceLink('https://www.izbori.hr/arhiva-izbora/index.html#/app/parlament-2020', 'rezultati 2020.'),
+  stanovnici: () => sourceLink('https://podaci.dzs.hr/hr/podaci/stanovnistvo/procjena-stanovnistva/', 'broj stanovnika: Državni zavod za statistiku'),
+  migracije: () => sourceLink('https://podaci.dzs.hr/hr/podaci/stanovnistvo/migracija-stanovnistva/', 'migracije: Državni zavod za statistiku'),
+  zaposleni: () => sourceLink('https://data.gov.hr/ckan/dataset/https-porezna-uprava-gov-hr-hr-porez-na-dohodak-4763-4763', 'plaće: Porezna uprava'),
+  vlast: () => sourceLink('https://data.gov.hr/ckan/dataset/imenik-tijela-lokalne-i-podrucne-regionalne-samouprave-rh', `čelnici: državni imenik, ${fmt(facts.generated_at)}`),
+  granice: () => sourceLink('https://data.gov.hr/ckan/en/dataset/upravne-jedinice-inspire', 'granice: Državna geodetska uprava, 20. 12. 2026., pojednostavljeno'),
+};
+const placeSources = tema => (tema ? [...new Set(['stanovnici', tema === 'doseljavanje' ? 'migracije' : tema])] : ['2024', '2020']).concat('vlast', 'granice').map(k => SOURCES[k]());
+
+// Names, stripes and the edge keep their size on screen, so they are redrawn when the map changes size.
+const mapSize = new ResizeObserver(() => { if (document.getElementById('izb-map')) updateMap(); });
 function updateMap() {
   const box = document.getElementById('izb-map'), svg = box.querySelector('svg'), scale = mapScale(), year = izb.godina === 'promjena' ? '2024' : izb.godina;
-  const inside = p => !izb.zupanija || p.county === izb.zupanija;
-  const areas = izb.zupanija ? elections.counties.filter(c => c.name === izb.zupanija) : elections.counties;
+  const alone = elections.byId.get(izb.mjesto);
+  const inside = p => alone ? p === alone : !izb.zupanija || p.county === izb.zupanija;
+  const areas = alone ? [alone] : izb.zupanija ? elections.counties.filter(c => c.name === izb.zupanija) : elections.counties;
   const b = areas.reduce((a, c) => [Math.min(a[0], c.box[0]), Math.min(a[1], c.box[1]), Math.max(a[2], c.box[2]), Math.max(a[3], c.box[3])], [Infinity, Infinity, -Infinity, -Infinity]);
-  const pad = 0.02 * Math.max(b[2] - b[0], b[3] - b[1]);
-  svg.setAttribute('viewBox', [b[0] - pad, b[1] - pad, b[2] - b[0] + 2 * pad, b[3] - b[1] + 2 * pad].map(Math.round).join(' '));
+  const pad = (alone ? 0.14 : 0.02) * Math.max(b[2] - b[0], b[3] - b[1]), size = [b[2] - b[0] + 2 * pad, b[3] - b[1] + 2 * pad];
+  svg.setAttribute('viewBox', [b[0] - pad, b[1] - pad, ...size].map(Math.round).join(' '));
+  if (!svg.clientWidth || !svg.clientHeight) return;      // not laid out yet: the size observer calls again
+  svg.setAttribute('preserveAspectRatio', alone || izb.zupanija || innerWidth <= 900 ? 'xMidYMid' : 'xMaxYMid');   // leaves room for the legend
+  svg.classList.toggle('alone', !!alone);
+  svg.classList.toggle('part', !!(alone || izb.zupanija));
+  const unit = Math.max(size[0] / svg.clientWidth, size[1] / svg.clientHeight);    // map units per pixel
+  const small = svg.clientWidth < 500, lift = alone ? 7 : small ? 1.5 : izb.zupanija ? 5 : 3;
+  svg.querySelector('.cutout').setAttribute('transform', `translate(${lift * unit} ${1.3 * lift * unit})`);
+  svg.querySelector('.cutout').setAttribute('d', areas.length < elections.counties.length ? areas[0].d : elections.outline);
+  svg.querySelector('.towns').innerHTML = alone ? '' : elections.towns.slice(0, small && !izb.zupanija ? 6 : 99).filter(inside).map(p => `<g transform="translate(${p.at.map(Math.round).join(' ')}) scale(${unit})"><circle r="3"/><text x="7" y="4">${esc(p.name.split(' - ')[0])}</text></g>`).join('');
   svg.querySelectorAll('.places path').forEach(el => {
     const p = elections.byId.get(el.dataset.id);
     el.style.fill = scale.fill(p);
     el.classList.toggle('outside', !inside(p));
   });
-  const hatched = izb.sloj === 'izlaznost' ? [] : elections.places.filter(p => inside(p) && manyMinority(p[year]));
-  const unit = (b[2] - b[0]) / 1000;
-  svg.querySelector('pattern').setAttribute('patternTransform', `rotate(45) scale(${Math.max(unit, 0.6) * 1.4})`);
+  const hatched = izb.tema || izb.sloj === 'izlaznost' ? [] : elections.places.filter(p => inside(p) && manyMinority(p[year]));
+  svg.querySelector('pattern').setAttribute('patternTransform', `rotate(45) scale(${1.2 * unit})`);
   svg.querySelector('.hatched').innerHTML = hatched.map(p => `<path d="${p.d}"/>`).join('');
-  svg.querySelector('.picked').setAttribute('d', elections.byId.get(izb.mjesto)?.d ?? '');
-  const title = izb.godina === 'promjena' ? (izb.sloj ? `${LAYERS[izb.sloj]}, promjena u postotnim bodovima` : 'Novi pobjednik, broj mjesta') : izb.sloj ? `${LAYERS[izb.sloj]}, ${izb.godina}.` : 'Pobjednik, broj mjesta';
+  svg.querySelector('.picked').setAttribute('d', alone?.d ?? '');
+  const m = METRICS[izb.tema];
+  const title = m ? `${izb.godina === 'promjena' ? m.changeTitle : m.title}, ${izb.godina === 'promjena' ? `${factYear(PREV)}. – ` : ''}${factYear(LAST)}.` : izb.godina === 'promjena' ? (izb.sloj ? `${LAYERS[izb.sloj]}, promjena u postotnim bodovima` : 'Novi pobjednik, broj mjesta') : izb.sloj ? `${LAYERS[izb.sloj]}, ${izb.godina}.` : 'Pobjednik, broj mjesta';
   document.getElementById('izb-legend').innerHTML = `<span class="legend-title">${title}</span>`
     + scale.legend.map(([c, l]) => `<span class="legend-item"><span class="legend-dot" style="background:${c}"></span><span>${l}</span></span>`).join('')
     + (hatched.length ? '<span class="legend-item"><span class="legend-dot legend-hatch"></span>Mnogo glasova za manjinske zastupnike</span>' : '');
@@ -2713,18 +2847,41 @@ const shortCounty = p => p.county.replace(/ županija$/, '');
 const placeMeta = p => p.county === 'Grad Zagreb' ? 'Glavni grad' : `${capitalize(p.type)} · ${esc(p.county)}`;
 const minorityNote = r => `Još ${num(r[3])} birača glasovalo je za zastupnike manjina. Ti se glasovi broje posebno i nisu u postocima lista.`;
 
+const mayorLine = p => p.facts.mayor
+  ? `<span>${p.type === 'grad' ? 'Grad' : 'Općinu'} vodi</span> <strong>${esc(p.facts.mayor.name)}</strong> <span>od ${fmt(p.facts.mayor.since.split('.').slice(0, 3).reverse().join('-'))}</span>`
+  : `<span>${p.type === 'grad' ? 'Gradonačelnik' : 'Načelnik'} nije naveden u državnom imeniku.</span>`;
+const spark = values => {
+  const v = values.filter(n => n != null), lo = Math.min(...v), hi = Math.max(...v), at = v.map((n, i) => [3 + i * 58 / (v.length - 1), hi === lo ? 11 : 19 - 16 * (n - lo) / (hi - lo)]);
+  return `<svg class="spark" viewBox="0 0 64 22" aria-hidden="true"><polyline points="${at.map(a => a.map(n => n.toFixed(1)).join()).join(' ')}"/><circle cx="${at.at(-1)[0]}" cy="${at.at(-1)[1].toFixed(1)}" r="2.6"/></svg>`;
+};
+const FACT_ROWS = [['Stanovnici', d => d.people, true], ['Doseljeni iz inozemstva', d => d.fromAbroad], ['Odseljeni u inozemstvo', d => d.toAbroad],
+  ['Svi doseljeni minus odseljeni', d => d.arrived.map((n, i) => n - d.left[i]), false, true], ['Primali plaću', d => d.workers, true]];
+// Latest figure, change from the year before, and the line since the first year we have.
+const factRows = d => `<dl class="fact-rows">${FACT_ROWS.map(([label, get, percent, sign]) => {
+  const v = get(d), now = v.at(LAST), diff = now - v.at(PREV), first = v.findIndex(n => n != null);
+  return `<div><dt>${label}</dt><dd><strong>${sign ? signed(now, num) : num(now)}</strong>${spark(v)}<small>${signed(diff, num) || '0'}${percent ? ` (${signed(100 * diff / v.at(PREV), dec1)}%)` : ''} od ${factYear(PREV)}.</small><span class="sr-only">, ${factYear(first)}.: ${num(v[first])}</span></dd></div>`;
+}).join('')}</dl>`;
+
 function updatePanel() {
   const p = elections.byId.get(izb.mjesto), change = izb.godina === 'promjena', year = change ? '2024' : izb.godina;
   const r = p ? p[year] : areaResult(year), old = p ? p['2020'] : areaResult('2020');
   const name = p ? p.name : izb.zupanija || 'Hrvatska';
+  const d = p ? p.facts : areaFacts(), m = METRICS[izb.tema];
+  const election = `
+    <h4 class="panel-head">Izbori za Sabor 2024.</h4>
+    <p class="mp-subnote">${change && !m ? 'Uz promjenu od 2020. u postotnim bodovima. ' : ''}Izlaznost <strong>${pct1(turnout(r))}</strong>${change && !m ? ` (${points(turnout(r) - turnout(old))})` : ''}</p>
+    <ul class="agree-list result-list${change && !m ? ' with-change' : ''}">${r[5].slice(0, m ? 3 : 5).map(([id]) => resultRow(id, r, change && !m ? ` <small>${old[5].some(v => v[0] === id) ? points(share(r, id) - share(old, id)) : 'nova'}</small>` : '')).join('')}</ul>
+    ${p && manyMinority(r) ? `<p class="mp-subnote">${minorityNote(r)}</p>` : ''}`;
+  const figures = `<h4 class="panel-head">Ljudi i posao ${factYear(LAST)}.</h4>${factRows(d)}`;
   document.getElementById('izb-panel').innerHTML = `
-    <div class="detail-meta">${p ? `${placeMeta(p)}` : izb.zupanija ? plural(elections.places.filter(x => x.county === izb.zupanija).length, 'mjesto', 'mjesta') : 'Ukupno, s glasovima iz inozemstva'}</div>
-    <h3 class="section-label">${esc(name)}</h3>
-    <p class="mp-subnote">${change ? 'Izbori 2024., uz promjenu od 2020. u postotnim bodovima' : `Izbori ${year}.`} · izlaznost <strong>${pct1(turnout(r))}</strong>${change ? ` (${points(turnout(r) - turnout(old))})` : ''}</p>
-    <ul class="agree-list result-list${change ? ' with-change' : ''}">${r[5].slice(0, 5).map(([id]) => resultRow(id, r, change ? ` <small>${old[5].some(v => v[0] === id) ? points(share(r, id) - share(old, id)) : 'nova'}</small>` : '')).join('')}</ul>
-    ${p && manyMinority(r) ? `<p class="mp-subnote">${minorityNote(r)}</p>` : ''}
-    ${p ? `<a class="panel-link" href="#/mjesto/${p.id}">Svi rezultati za ${esc(p.name)}</a>` : '<p class="mp-subnote">Odaberite mjesto na karti ili ga potražite po imenu. Odabir županije približava kartu.</p>'}`;
-  document.getElementById('izb-status').textContent = `${name}: ${winnerText(r)} ${pct1(share(r, r[5][0][0]))}, izlaznost ${pct1(turnout(r))}`;
+    ${p || izb.zupanija ? `<button type="button" class="back-btn panel-back" data-out><svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M10 12L6 8l4-4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg> ${p && izb.zupanija ? esc(izb.zupanija) : 'Cijela Hrvatska'}</button>` : ''}
+    <div class="panel-title">${p ? `<svg class="locator" viewBox="${elections.frame.join(' ')}" aria-hidden="true"><path d="${elections.outline}"/><circle cx="${p.at[0]}" cy="${p.at[1]}" r="${elections.frame[2] / 22}"/></svg>` : ''}
+      <div><div class="detail-meta">${p ? placeMeta(p) : izb.zupanija ? plural(elections.places.filter(x => x.county === izb.zupanija).length, 'mjesto', 'mjesta') : '556 gradova i općina'}</div>
+      <h3 class="section-label" tabindex="-1" id="panel-name">${esc(name)}</h3></div></div>
+    ${p ? `<p class="panel-mayor">${mayorLine(p)}</p>` : ''}
+    ${m ? figures + election : election + figures}
+    ${p ? `<a class="panel-link" href="#/mjesto/${p.id}">Sve o mjestu ${esc(p.name)}</a>` : '<p class="mp-subnote">Odaberite mjesto na karti ili ga potražite po imenu.</p>'}`;
+  document.getElementById('izb-status').textContent = `${name}: ${winnerText(r)} ${pct1(share(r, r[5][0][0]))}, izlaznost ${pct1(turnout(r))}, stanovnika ${num(d.people.at(LAST))}`;
 }
 
 function pickPlace(id) {
@@ -2733,21 +2890,22 @@ function pickPlace(id) {
     izb.zupanija = '';
     document.querySelector('.izb-tools [data-k="zupanija"]').value = '';
   }
-  history.replaceState(history.state, '', izbHash());
+  history.pushState({}, '', izbHash());
   updateElections();
+  document.getElementById('panel-name').focus({ preventScroll: true });
 }
 
 function renderPlaceTable() {
   const { key, dir } = placeSort, th = sortHeader(placeSort), change = izb.godina === 'promjena', year = change ? '2024' : izb.godina;
   const rows = elections.places.filter(p => (!izb.zupanija || p.county === izb.zupanija) && matches(p.search, izb.q)).map(p => ({ p, ...layerValue(p) }));
-  const winner = p => change && winnerOf(p['2020']) !== winnerOf(p['2024']) ? `${winnerText(p['2020'])} → ${winnerText(p['2024'])}` : winnerText(p[year]);
+  const winner = p => change && !izb.tema && winnerOf(p['2020']) !== winnerOf(p['2024']) ? `${winnerText(p['2020'])} → ${winnerText(p['2024'])}` : winnerText(p[year]);
   const val = { name: x => x.p.name, county: x => x.p.county, winner: x => winner(x.p), v: x => x.v }[key];
   rows.sort((a, b) => { const x = val(a), y = val(b); return (typeof x === 'string' ? x.localeCompare(y, 'hr') : x - y) * dir; });
-  const label = change ? (izb.sloj ? `${LAYERS[izb.sloj]}, promjena` : 'Pobjednik') : izb.sloj ? LAYERS[izb.sloj] : 'Udio glasova';
+  const m = METRICS[izb.tema], label = m ? m.tab + (change ? ', promjena' : '') : change ? (izb.sloj ? `${LAYERS[izb.sloj]}, promjena` : 'Pobjednik') : izb.sloj ? LAYERS[izb.sloj] : 'Udio glasova';
   const dot = p => winnerOf(p[year]) ? listDot(winnerOf(p[year])) : '';
-  const showValue = !change || izb.sloj;
-  const count = `${plural(rows.length, 'mjesto', 'mjesta')}${change ? ` · novi pobjednik u ${rows.filter(x => winnerOf(x.p['2020']) !== winnerOf(x.p['2024'])).length}` : ''}`;
-  document.getElementById('izb-summary').textContent += ` · ${count}${change && izb.sloj ? ' · promjena je u postotnim bodovima' : ''}`;
+  const showValue = !change || izb.sloj || m;
+  const count = `${plural(rows.length, 'mjesto', 'mjesta')}${change && !m ? ` · novi pobjednik u ${rows.filter(x => winnerOf(x.p['2020']) !== winnerOf(x.p['2024'])).length}` : ''}`;
+  document.getElementById('izb-summary').textContent += ` · ${count}${change && izb.sloj && !m ? ' · promjena je u postotnim bodovima' : ''}`;
   document.getElementById('izb-status').textContent = count;
   document.getElementById('place-table').innerHTML = rows.length ? `
     <table class="mp-table place-table">
@@ -2760,7 +2918,7 @@ function renderPlaceTable() {
 }
 
 (() => {
-  const root = document.getElementById('izbori-content');
+  const root = document.getElementById('karta-content');
   const save = () => history.replaceState(history.state, '', izbHash());
   const hits = q => q.trim() ? elections.places.filter(p => matches(p.search, q)).sort((a, b) => b.search.startsWith(fold(q)) - a.search.startsWith(fold(q))).slice(0, 6) : [];
   const showHits = q => {
@@ -2768,12 +2926,12 @@ function renderPlaceTable() {
     list.hidden = !q.trim();
     list.innerHTML = found.map(p => `<li><button type="button" data-place="${p.id}">${esc(p.name)} <span>${esc(p.county)}</span></button></li>`).join('') || '<li class="no-hit">Nema takvog mjesta</li>';
   };
+  const showStage = () => document.querySelector('.map-stage').scrollIntoView({ block: innerWidth > 900 ? 'nearest' : 'start' });
   const choose = id => {
     document.getElementById('izb-q').value = '';
     showHits('');
     pickPlace(id);
-    document.querySelector('.panel-link').focus({ preventScroll: true });
-    document.getElementById('izb-panel').scrollIntoView({ block: 'nearest' });
+    showStage();
   };
   root.addEventListener('input', e => {
     if (e.target.id !== 'izb-q') return;
@@ -2800,7 +2958,14 @@ function renderPlaceTable() {
     if (place) return choose(place.dataset.place);
     if (path) {
       pickPlace(path.dataset.id);
-      return document.getElementById('izb-panel').scrollIntoView({ block: 'nearest' });   // on a phone it sits below the map
+      return showStage();
+    }
+    const tema = e.target.closest('[data-tema]');
+    if (tema) { izb.tema = tema.dataset.tema; save(); return updateElections(); }
+    if (e.target.closest('[data-out]')) {
+      if (izb.mjesto) izb.mjesto = ''; else { izb.zupanija = ''; document.querySelector('.izb-tools [data-k="zupanija"]').value = ''; }
+      save(); updateElections();
+      return document.getElementById('panel-name').focus({ preventScroll: true });
     }
     if (e.target.id === 'places-more') { placeRows += 120; return updateElections(); }
     const key = e.target.closest('.sc-sort')?.dataset.key;
@@ -2820,7 +2985,7 @@ function renderPlaceTable() {
     if (tip.hidden) return;
     const p = elections.byId.get(path.dataset.id), { text } = layerValue(p), box = document.getElementById('izb-map').getBoundingClientRect();
     const r = p[izb.godina === 'promjena' ? '2024' : izb.godina];
-    tip.innerHTML = `<strong>${esc(p.name)}</strong> ${izb.sloj ? esc(LAYERS[izb.sloj]) : izb.godina === 'promjena' && winnerOf(p['2020']) !== winnerOf(r) ? `${esc(winnerText(p['2020']))} → ${esc(winnerText(r))}` : esc(winnerText(r))} ${text}`;
+    tip.innerHTML = `<strong>${esc(p.name)}</strong> ${izb.tema ? '' : izb.sloj ? esc(LAYERS[izb.sloj]) : izb.godina === 'promjena' && winnerOf(p['2020']) !== winnerOf(r) ? `${esc(winnerText(p['2020']))} → ${esc(winnerText(r))}` : esc(winnerText(r))} ${text}`;
     const x = e.clientX - box.left, right = x > box.width / 2;
     tip.style.cssText = `top:${e.clientY - box.top + 16}px;${right ? `right:${box.width - x}px` : `left:${x + 12}px`}`;
   });
@@ -2829,7 +2994,7 @@ function renderPlaceTable() {
 
 function renderPlace(id) {
   const el = document.getElementById('mjesto-content'), p = elections.byId.get(id);
-  if (!p) { el.innerHTML = '<div class="empty-state"><strong tabindex="-1" data-focus>Mjesto nije pronađeno</strong>Potražite ga na stranici Izbori.</div>'; return 'Izbori'; }
+  if (!p) { el.innerHTML = '<div class="empty-state"><strong tabindex="-1" data-focus>Mjesto nije pronađeno</strong>Potražite ga na karti.</div>'; return 'Karta'; }
   const [now, old] = YEARS.map(y => p[y]), ids = [...new Set([...now[5], ...old[5]].map(v => v[0]))].filter(l => share(now, l) >= 0.03 || share(old, l) >= 0.03);
   const ran = (r, l) => r[5].some(v => v[0] === l);
   const partners = (y, l) => { const all = p[y][4].map(d => elections.years[y].districts[d][l]); return p[y][4].length === 1 && all[0] ? all[0].join(', ') : ''; };
@@ -2851,16 +3016,25 @@ function renderPlace(id) {
         <thead><tr><th class="sc-th" scope="col">Lista</th><th class="sc-th" scope="col">Glasova</th><th class="sc-th" scope="col">Udio</th></tr></thead>
         <tbody>${r[5].map(([l, n]) => `<tr><td>${listDot(l)}${esc(listInfo(l).name)}${partners(y, l) ? `<span class="res-partners">${esc(partners(y, l))}</span>` : ''}</td><td>${num(n)}</td><td>${pct1(n / r[2])}</td></tr>`).join('')}</tbody>
       </table></div>`; };
-  const tabs = [['', 'Pregled', overview], ...YEARS.map(y => [y, `Izbori ${y}.`, full(y)])], tab = pickTab(tabs);
+  const years = facts.years, cell = (n, f = num) => n == null ? '—' : f(n), row = (label, v, f) => `<tr><td>${label}</td>${v.map(n => `<td>${cell(n, f)}</td>`).join('')}</tr>`, d = p.facts;
+  const people = `
+    <div class="section"><h3 class="section-label">Kretanje po godinama</h3>
+      <table class="mp-table res-table year-table">
+        <thead><tr><th class="sc-th" scope="col"><span class="sr-only">Podatak</span></th>${years.map(y => `<th class="sc-th" scope="col">${y}.</th>`).join('')}</tr></thead>
+        <tbody>${row('Stanovnici 31. prosinca', d.people)}${row('Doseljeni iz inozemstva', d.fromAbroad)}${row('Odseljeni u inozemstvo', d.toAbroad)}${row('Svi doseljeni', d.arrived)}${row('Svi odseljeni', d.left)}${row('Doseljeni minus odseljeni', d.arrived.map((n, i) => n - d.left[i]), n => signed(n, num) || '0')}${row('Primali plaću', d.workers)}</tbody>
+      </table>
+      <p class="mp-subnote measures">Svi doseljeni i odseljeni uključuju i preseljenja unutar Hrvatske. „Primali plaću” su ljudi s prebivalištem u mjestu koji su barem jednom u godini primili plaću; za 2021. nema podatka.</p></div>`;
+  const tabs = [['', 'Pregled', overview], ['ljudi', 'Ljudi i posao', people], ...YEARS.map(y => [y, `Izbori ${y}.`, full(y)])], tab = pickTab(tabs);
   const src = y => sourceLink(`https://www.izbori.hr/arhiva-izbora/index.html#/app/parlament-${y}`, `rezultati ${y}.`);
   el.innerHTML = `
     <div class="detail-header">
       <div class="detail-meta">${placeMeta(p)} · ${now[4].map(d => d + '.').join(', ')} izborna jedinica</div>
       <h2 class="detail-title" tabindex="-1" data-focus>${esc(p.name)}</h2>
+      <p class="panel-mayor">${mayorLine(p)}</p>
     </div>
     ${subnav(tabs, tab)}
     ${tab[2]}
-    <p class="mp-subnote cost-sources">Bez glasova iz inozemstva i s posebnih biračkih mjesta. Izvori: ${tab[0] ? src(tab[0]) : YEARS.map(src).join(' ')}</p>`;
+    <p class="mp-subnote cost-sources">${tab[0] === 'ljudi' ? `Izvori: ${['stanovnici', 'migracije', 'zaposleni', 'vlast'].map(k => SOURCES[k]()).join(' ')}` : `Bez glasova iz inozemstva i s posebnih biračkih mjesta. Izvori: ${tab[0] ? src(tab[0]) : YEARS.map(src).join(' ')} ${SOURCES.vlast()}`}</p>`;
   return p.name;
 }
 
