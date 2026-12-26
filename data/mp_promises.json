@@ -4,7 +4,7 @@
  "listed_count": 44,
  "provisional": true,
  "rules": {
-  "what_counts": "Osobno izrečeno, dovoljno konkretno za provjeru, s datumom i poveznicom na izvor. Obećanje u ime stranke broji se samo ako ga je zastupnik/ca izrekao/la osobno. Klupski prijedlozi i amandmani računaju se kao pokušaj. Različite stvari obećane u istoj rečenici broje se zasebno.",
+  "what_counts": "Osobno izrečeno, dovoljno konkretno za provjeru, s datumom i poveznicom na izvor. Obećanje u ime stranke broji se samo ako ga je zastupnik/ca izrekao/la osobno. Klupski prijedlozi i amandmani računaju se kao pokušaj. Različita obećanja iz iste rečenice broje se zasebno. Najava amandmana broji se kao jedno obećanje, bez obzira na broj projekata.",
   "wording": "Obećanja su sažeta, nisu doslovni citati.",
   "min_judged": 3,
   "no_promise_text": "Nije pronađeno obećanje koje se može provjeriti. To ne znači da ga nije bilo.",
@@ -336,8 +336,8 @@
   },
   "1393-veselko-gabricevic": {
    "grade": 4,
-   "average": 75.0,
-   "judged_count": 3,
+   "average": 75,
+   "judged_count": 4,
    "no_grade_reason": null,
    "note": null,
    "promises": [
@@ -358,13 +358,27 @@
      ]
     },
     {
-     "text": "Mirovine veće za 30 %, prosjek od 750 eura",
+     "text": "Mirovine veće za 30 %",
      "date": "2024-04-12",
      "said_for_party": true,
      "source": "https://www.index.hr/clanak.aspx?id=2555857",
      "outcome": "on_track",
      "score": 75,
-     "what_happened": "Prosječna mirovina veća je za 26 %: sa 577 na 729 eura, bez uračunate inflacije.",
+     "what_happened": "Od ožujka 2024. do lipnja 2026. prosječna mirovina porasla je za 26 %, bez uračunate inflacije.",
+     "evidence": [
+      "https://www.mirovinsko.hr/UserDocsImages/statistika/Osnovni-podatci-2024/osnovni-podatci-2024-4-HR.pdf",
+      "https://www.mirovinsko.hr/UserDocsImages/statistika/Osnovni-podatci-2026/osnovni-podatci-2026-7-HR.pdf"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Prosječna mirovina od 750 eura",
+     "date": "2024-04-12",
+     "said_for_party": true,
+     "source": "https://www.index.hr/clanak.aspx?id=2555857",
+     "outcome": "on_track",
+     "score": 75,
+     "what_happened": "Sa 577 eura u ožujku 2024. narasla je na 729 eura u lipnju 2026., bez uračunate inflacije.",
      "evidence": [
       "https://www.mirovinsko.hr/UserDocsImages/statistika/Osnovni-podatci-2024/osnovni-podatci-2024-4-HR.pdf",
       "https://www.mirovinsko.hr/UserDocsImages/statistika/Osnovni-podatci-2026/osnovni-podatci-2026-7-HR.pdf"
@@ -388,7 +402,7 @@
   },
   "1401-sanda-livia-maduna": {
    "grade": 4,
-   "average": 75.0,
+   "average": 75,
    "judged_count": 3,
    "no_grade_reason": null,
    "note": null,
@@ -669,8 +683,8 @@
   },
   "1373-armin-hodzic": {
    "grade": 3,
-   "average": 56.2,
-   "judged_count": 4,
+   "average": 55,
+   "judged_count": 5,
    "no_grade_reason": null,
    "note": "Program je na mrežnoj stranici datiran nakon izbora, a dio dokaza objavila je sama zajednica.",
    "promises": [
@@ -688,13 +702,26 @@
      "vote_ids": []
     },
     {
-     "text": "Medijski centar i radio",
+     "text": "Medijski centar",
      "date": null,
      "said_for_party": false,
      "source": "https://www.arminhodzic.hr/program-en/",
-     "outcome": "partly",
-     "score": 50,
-     "what_happened": "Prostor je kupljen, a radio još ne radi.",
+     "outcome": "on_track",
+     "score": 75,
+     "what_happened": "Prostor je kupljen.",
+     "evidence": [
+      "https://bosna.hr/prije-godinu-dana-rekli-smo-sto-zelimo-postici-danas-pokazujemo-sto-smo-ostvarili/"
+     ],
+     "vote_ids": []
+    },
+    {
+     "text": "Radio",
+     "date": null,
+     "said_for_party": false,
+     "source": "https://www.arminhodzic.hr/program-en/",
+     "outcome": "behind",
+     "score": 25,
+     "what_happened": "Radio još ne radi.",
      "evidence": [
       "https://bosna.hr/prije-godinu-dana-rekli-smo-sto-zelimo-postici-danas-pokazujemo-sto-smo-ostvarili/"
      ],
@@ -733,7 +760,7 @@
    "average": 83.3,
    "judged_count": 3,
    "no_grade_reason": null,
-   "note": null,
+   "note": "Tri obećanja izrečena su u jednoj rečenici, ali svako ima svoj ishod pa se broji zasebno.",
    "promises": [
     {
      "text": "Gradnja dječjih vrtića",
