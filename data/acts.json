@@ -3608,6 +3608,16 @@
   "outcome": "Zakon je donesen na 13. sjednici, 15. prosinca 2026. (141 glas \"za\", 2 \"suzdržana\").",
   "result": "prihvaceno"
  },
+ "137292": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-odgovornosti-pravnih-osoba?t=163914&tid=215013",
+  "outcome": "Zakon je donesen na 13. sjednici, 15. prosinca 2026. (115 glasova \"za\", 17 \"suzdržanih\").",
+  "result": "prihvaceno"
+ },
+ "137293": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-kaznenom-postupku-drugo-13?t=163912&tid=215012",
+  "outcome": "Zakon je donesen na 13. sjednici, 15. prosinca 2026. (86 glasova \"za\", 47 \"suzdržanih\").",
+  "result": "prihvaceno"
+ },
  "137294": {
   "url": "https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-rodiljnim-i-roditeljskim-potporama-5?t=163902&tid=215007",
   "outcome": "Zakon je donesen na 13. sjednici, 15. prosinca 2026. (jednoglasno, 143 glasa \"za\").",
@@ -3746,6 +3756,117 @@
    97,
    0,
    46
+  ]
+ },
+ "137317": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-pravima-iz-mirovinskog?t=163906&tid=215009",
+  "outcome": "Zakon je donesen na 13. sjednici, 15. prosinca 2026. (88 glasova \"za\", 55 \"suzdržanih\").",
+  "result": "prihvaceno",
+  "tally": [
+   88,
+   0,
+   55
+  ]
+ },
+ "137318": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-izvrsavanju-kazne-3?t=163916&tid=215014",
+  "outcome": "Zakon je donesen na 13. sjednici, 15. prosinca 2026. (81 glas \"za\", 50 \"suzdržanih\").",
+  "result": "prihvaceno",
+  "tally": [
+   81,
+   0,
+   50
+  ]
+ },
+ "137319": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-zakona-o-kazalistima-s-konacnim-prijedlogom-zakona-3?t=163900&tid=215006",
+  "outcome": "Zakon je donesen na 13. sjednici, 15. prosinca 2026. (141 glas \"za\", 2 \"suzdržana\").",
+  "result": "prihvaceno",
+  "tally": [
+   141,
+   0,
+   2
+  ]
+ },
+ "137320": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopuni-zakona-o-doprinosima-drugo-citanje-pz?t=163147&tid=214991",
+  "outcome": "Zakon je donesen na 13. sjednici, 1. prosinca 2026. (79 glasova \"za\", 57 \"suzdržanih\").",
+  "result": "prihvaceno"
+ },
+ "137321": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-provedbi-uredbe-eu-2023?t=163924&tid=215018",
+  "outcome": "Zakon je donesen na 13. sjednici, 15. prosinca 2026. (126 glasova \"za\", 5 \"suzdržanih\").",
+  "result": "prihvaceno",
+  "tally": [
+   126,
+   0,
+   5
+  ]
+ },
+ "137322": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjeni-i-dopunama-zakona-o-probaciji-drugo-citanje-pz?t=163920&tid=215016",
+  "outcome": "Zakon je donesen na 13. sjednici, 15. prosinca 2026. (87 glasova \"za\", 48 \"suzdržanih\").",
+  "result": "prihvaceno",
+  "tally": [
+   87,
+   0,
+   48
+  ]
+ },
+ "137323": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-kaznenom-postupku-drugo-13?t=163912&tid=215012",
+  "outcome": "Zakon je donesen na 13. sjednici, 15. prosinca 2026. (86 glasova \"za\", 47 \"suzdržanih\").",
+  "result": "prihvaceno",
+  "tally": [
+   86,
+   0,
+   47
+  ]
+ },
+ "137324": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-zakona-o-gospodarenju-kemikalijama-sadrzanim-u?t=163149&tid=214992",
+  "outcome": "Na 13. sjednici, 1. prosinca 2026. donesen je zaključak da se prihvaća Prijedlog zakona. Sve primjedbe, prijedlozi i mišljenja uputit će se predlagatelju radi pripreme Konačnog prijedloga zakona (133 glasa \"za\", jednoglasno).",
+  "result": "prihvaceno"
+ },
+ "137325": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-dopunama-zakona-o-sudovima-za-mladez-drugo-citanje-pz-br?t=163918&tid=215015",
+  "outcome": "Zakon je donesen na 13. sjednici, 15. prosinca 2026. (82 glasa \"za\", 46 \"suzdržanih\").",
+  "result": "prihvaceno"
+ },
+ "137326": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-tretmanu-i-smjestaju-osoba-po-punom-izvrsenju-kazne?t=163922&tid=215017",
+  "outcome": "Zakon je donesen na 13. sjednici, 15. prosinca 2026. (80 glasova \"za\", 33 \"protiv\", 10 \"suzdržanih\").",
+  "result": "prihvaceno"
+ },
+ "137327": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/prijedlog-odluke-o-razrjesenju-clana-vijeca-za-gradanski-nadzor-sigurnosno?t=164160&tid=215033",
+  "outcome": "Odluka je donesena na 13. sjednici, 15. prosinca 2026. (136 glasova \"za\", 1 \"suzdržan\").",
+  "result": "prihvaceno",
+  "tally": [
+   136,
+   0,
+   1
+  ]
+ },
+ "137328": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/prijedlog-zakona-o-izmjenama-i-dopunama-zakona-o-zakladi-vojne-solidarnosti-prvo?t=164154&tid=215030",
+  "outcome": "Na 13. sjednici, 15. prosinca 2026. donesen je zaključak da se prihvaća Prijedlog zakona. Sve primjedbe, prijedlozi i mišljenja uputit će se predlagatelju radi pripreme Konačnog prijedloga zakona (136 glasova \"za\", 2 \"suzdržana\").",
+  "result": "prihvaceno",
+  "tally": [
+   136,
+   0,
+   2
+  ]
+ },
+ "137329": {
+  "url": "https://www.sabor.hr/hr/sjednice-sabora/konacni-prijedlog-zakona-o-izmjenama-i-dopunama-kaznenog-zakona-drugo-citanje-12?t=163910&tid=215011",
+  "outcome": "Zaključak Kluba zastupnika Možemo! nije donesen na 13. sjednici, 15. prosinca 2026. (44 glasa \"za\", 78 \"protiv\").",
+  "result": "odbijeno",
+  "conclusion_by": "Klub zastupnika Možemo!",
+  "tally": [
+   44,
+   78,
+   0
   ]
  }
 }
